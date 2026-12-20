@@ -1,0 +1,1175 @@
+{
+	"h75XelAbFury": {
+		"type": "ability",
+		"sounds": { "cast": "BLOODLUS" },
+		// Warrior Fury
+		"name": "Warrior Fury",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"rising": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbFury/Book",
+			"iconScroll": "h75/spells/h75XelAbFury/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbFury/Scenario",
+			"iconEffect": "h75/spells/h75XelAbFury/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"heal": {
+						"type": "h75XelFury",
+						"pct": 30,
+						"turns": 3
+					},
+					"count": {
+						"type": "xelH7AbUse",
+						"key": "h75XelAbFury",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Warrior Fury}\n\nOnce per battle, without using the turn: Alpha Beetles heal 30% of their health and attack twice for 3 rounds."
+			},
+			"basic": {
+				"description": "{Warrior Fury}\n\nOnce per battle, without using the turn: Alpha Beetles heal 30% of their health and attack twice for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Warrior Fury}\n\nOnce per battle, without using the turn: Alpha Beetles heal 30% of their health and attack twice for 3 rounds."
+			},
+			"expert": {
+				"description": "{Warrior Fury}\n\nOnce per battle, without using the turn: Alpha Beetles heal 30% of their health and attack twice for 3 rounds."
+			}
+		},
+		"canCastWithoutSkip": true
+	},
+	"h75XelAbSeizure": {
+		"type": "ability",
+		"sounds": { "cast": "DISRUPTR" },
+		// Epileptic Seizure
+		"name": "Epileptic Seizure",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbSeizure/Book",
+			"iconScroll": "h75/spells/h75XelAbSeizure/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbSeizure/Scenario",
+			"iconEffect": "h75/spells/h75XelAbSeizure/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"quake": {
+						"type": "h75XelSeizure",
+						"min": 7,
+						"max": 22,
+						"cripple": false
+					},
+					"count": {
+						"type": "xelH7AbUse",
+						"key": "h75XelAbSeizure",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit on the field (friend or foe, except Xel) takes 7-22 × Monstrosity count Earth damage."
+			},
+			"basic": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit on the field (friend or foe, except Xel) takes 7-22 × Monstrosity count Earth damage."
+			},
+			"advanced": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit on the field (friend or foe, except Xel) takes 7-22 × Monstrosity count Earth damage."
+			},
+			"expert": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit on the field (friend or foe, except Xel) takes 7-22 × Monstrosity count Earth damage."
+			}
+		}
+	},
+	"h75XelAbSeizure2": {
+		"type": "ability",
+		"sounds": { "cast": "DISRUPTR" },
+		// Epileptic Seizure
+		"name": "Epileptic Seizure",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbSeizure2/Book",
+			"iconScroll": "h75/spells/h75XelAbSeizure2/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbSeizure2/Scenario",
+			"iconEffect": "h75/spells/h75XelAbSeizure2/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"quake": {
+						"type": "h75XelSeizure",
+						"min": 17,
+						"max": 27,
+						"cripple": true,
+						"spellKey": "h75XelAbSeizure2"
+					},
+					"count": {
+						"type": "xelH7AbUse",
+						"key": "h75XelAbSeizure2",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit (friend or foe, except Xel) takes 17-27 × Abomination count Earth damage; enemies hit get -50% Defense and Speed for 2 rounds."
+			},
+			"basic": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit (friend or foe, except Xel) takes 17-27 × Abomination count Earth damage; enemies hit get -50% Defense and Speed for 2 rounds."
+			},
+			"advanced": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit (friend or foe, except Xel) takes 17-27 × Abomination count Earth damage; enemies hit get -50% Defense and Speed for 2 rounds."
+			},
+			"expert": {
+				"description": "{Epileptic Seizure}\n\nOnce per battle: every one-hex unit (friend or foe, except Xel) takes 17-27 × Abomination count Earth damage; enemies hit get -50% Defense and Speed for 2 rounds."
+			}
+		}
+	},
+	"h75XelAbVoidShield": {
+		"type": "ability",
+		"sounds": { "cast": "SHIELD" },
+		// Shield of the Void
+		"name": "Shield of the Void",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"rising": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbVoidShield/Book",
+			"iconScroll": "h75/spells/h75XelAbVoidShield/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbVoidShield/Scenario",
+			"iconEffect": "h75/spells/h75XelAbVoidShield/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"shield": {
+						"type": "h75XelVoidShield",
+						"buff": "h75-xel:h75XelAbVoidShieldBuff",
+						"turns": 3
+					},
+					"count": {
+						"type": "xelH7AbUse",
+						"key": "h75XelAbVoidShield",
+						"uses": 1
+					}
+				}
+			},
+			"none": {
+				"description": "{Shield of the Void}\n\nOnce per battle: automatically shields one allied stack (the one with the most harmful effects first; not war machines): immune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"basic": {
+				"description": "{Shield of the Void}\n\nOnce per battle: automatically shields one allied stack (the one with the most harmful effects first; not war machines): immune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Shield of the Void}\n\nOnce per battle: automatically shields one allied stack (the one with the most harmful effects first; not war machines): immune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"expert": {
+				"description": "{Shield of the Void}\n\nOnce per battle: automatically shields one allied stack (the one with the most harmful effects first; not war machines): immune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			}
+		}
+	},
+	"h75XelAbVoidShieldBuff": {
+		"type": "ability",
+		// Shield of the Void
+		"name": "Shield of the Void",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"rising": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbVoidShield/Book",
+			"iconScroll": "h75/spells/h75XelAbVoidShield/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbVoidShield/Scenario",
+			"iconEffect": "h75/spells/h75XelAbVoidShield/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {
+					"shield": {
+						"type": "core:timed",
+						"bonus": {
+							"h75VoidImmune": {
+								"type": "NEGATIVE_EFFECTS_IMMUNITY",
+								"subtype": "any",
+								"val": 0,
+								"duration": "N_TURNS",
+								"turns": 3
+							},
+							"h75VoidMorale": {
+								"type": "MORALE",
+								"val": 2,
+								"duration": "N_TURNS",
+								"turns": 3
+							},
+							"h75VoidLuck": {
+								"type": "LUCK",
+								"val": 2,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					}
+				},
+				"targetModifier": {
+					"smart": true
+				}
+			},
+			"none": {
+				"description": "{Shield of the Void}\n\nImmune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"basic": {
+				"description": "{Shield of the Void}\n\nImmune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Shield of the Void}\n\nImmune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			},
+			"expert": {
+				"description": "{Shield of the Void}\n\nImmune to harmful spells, +2 Morale and +2 Luck for 3 rounds."
+			}
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"h75/fx/h75VoidShield"
+			]
+		}
+	},
+	"h75XelAbSacrifice": {
+		"type": "ability",
+		"sounds": { "cast": "SACRIF1" },
+		// Astral Sacrifice
+		"name": "Astral Sacrifice",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"rising": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconBook": "h75/spells/h75XelAbSacrifice/Book",
+			"iconScroll": "h75/spells/h75XelAbSacrifice/Scroll",
+			"iconScenarioBonus": "h75/spells/h75XelAbSacrifice/Scenario",
+			"iconEffect": "h75/spells/h75XelAbSacrifice/Effect"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "X",
+				"battleEffects": {
+					"sacrifice": {
+						"type": "h75XelSacrifice",
+						"amount": 100,
+						"perPower": 10
+					}
+				}
+			},
+			"none": {
+				"description": "{Astral Sacrifice}\n\nThe Wormor sacrifices itself: every allied stack (except undead, war machines and summoned units; constructs included) restores 100 + hero Spell Power × 10 health, resurrecting if needed (healing only while a Ring of Oblivion is in play)."
+			},
+			"basic": {
+				"description": "{Astral Sacrifice}\n\nThe Wormor sacrifices itself: every allied stack (except undead, war machines and summoned units; constructs included) restores 100 + hero Spell Power × 10 health, resurrecting if needed (healing only while a Ring of Oblivion is in play)."
+			},
+			"advanced": {
+				"description": "{Astral Sacrifice}\n\nThe Wormor sacrifices itself: every allied stack (except undead, war machines and summoned units; constructs included) restores 100 + hero Spell Power × 10 health, resurrecting if needed (healing only while a Ring of Oblivion is in play)."
+			},
+			"expert": {
+				"description": "{Astral Sacrifice}\n\nThe Wormor sacrifices itself: every allied stack (except undead, war machines and summoned units; constructs included) restores 100 + hero Spell Power × 10 health, resurrecting if needed (healing only while a Ring of Oblivion is in play)."
+			}
+		}
+	},
+	"h75XelSummonSwampDemon": {
+		"type": "combat",
+		// Summon Swamp Demons
+		"name": "Summon Swamp Demons",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"targetType": "NO_TARGET",
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelSummonSwampDemon_book",
+			"iconScroll": "h75/xel/spells/h75XelSummonSwampDemon_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelSummonSwampDemon_bonus",
+			"iconEffect": "h75/xel/spells/h75XelSummonSwampDemon_effect"
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "SUMNELM"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"power": 1,
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"summon": {
+						"type": "core:summon",
+						"id": "h75-xel:h75XelSwampDemon",
+						"permanent": false,
+						"exclusive": false,
+						"summonSameUnit": true
+					}
+				}
+			},
+			"none": {
+				"cost": 30,
+				"description": "{Summon Swamp Demons}\n\nSummons a stack of Swamp Demons equal to your Spell Power; they vanish after combat. Casting it again adds the new demons to the same stack."
+			},
+			"basic": {
+				"cost": 30,
+				"description": "{Summon Swamp Demons}\n\nSummons a stack of Swamp Demons equal to your Spell Power; they vanish after combat. Casting it again adds the new demons to the same stack."
+			},
+			"advanced": {
+				"cost": 27,
+				"description": "{Summon Swamp Demons}\n\nSummons a stack of Swamp Demons equal to your Spell Power; they vanish after combat. Casting it again adds the new demons to the same stack."
+			},
+			"expert": {
+				"cost": 24,
+				"description": "{Summon Swamp Demons}\n\nSummons a stack of Swamp Demons equal to your Spell Power; they vanish after combat. Casting it again adds the new demons to the same stack."
+			}
+		}
+	},
+	// Marker spells for status icons (description only, no effect; h75XelLib.syncIcon adds and removes them with the shown bonuses)
+	"h75XelStPrey": {
+		"type": "ability",
+		// Prey
+		"name": "Prey",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStPrey"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Prey}\n\nMarked as prey by the Xel; Xel elites and champions get extra effects against it."
+			},
+			"basic": {
+				"description": "{Prey}\n\nMarked as prey by the Xel; Xel elites and champions get extra effects against it."
+			},
+			"advanced": {
+				"description": "{Prey}\n\nMarked as prey by the Xel; Xel elites and champions get extra effects against it."
+			},
+			"expert": {
+				"description": "{Prey}\n\nMarked as prey by the Xel; Xel elites and champions get extra effects against it."
+			}
+		}
+	},
+	"h75XelStRoar": {
+		"type": "ability",
+		// Terrified
+		"name": "Terrified",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStRoar"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Terrified}\n\nFrightened by the Terrifying Roar: Morale -2."
+			},
+			"basic": {
+				"description": "{Terrified}\n\nFrightened by the Terrifying Roar: Morale -2."
+			},
+			"advanced": {
+				"description": "{Terrified}\n\nFrightened by the Terrifying Roar: Morale -2."
+			},
+			"expert": {
+				"description": "{Terrified}\n\nFrightened by the Terrifying Roar: Morale -2."
+			}
+		}
+	},
+	"h75XelStAcid": {
+		"type": "ability",
+		// Acid
+		"name": "Acid",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStAcid"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Acid}\n\nCorroded by acid: Defense -3."
+			},
+			"basic": {
+				"description": "{Acid}\n\nCorroded by acid: Defense -3."
+			},
+			"advanced": {
+				"description": "{Acid}\n\nCorroded by acid: Defense -3."
+			},
+			"expert": {
+				"description": "{Acid}\n\nCorroded by acid: Defense -3."
+			}
+		}
+	},
+	"h75XelStExhausted": {
+		"type": "ability",
+		// Exhausted
+		"name": "Exhausted",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStExhausted"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Exhausted}\n\nBioplasma was just triggered and needs a few rounds to recover."
+			},
+			"basic": {
+				"description": "{Exhausted}\n\nBioplasma was just triggered and needs a few rounds to recover."
+			},
+			"advanced": {
+				"description": "{Exhausted}\n\nBioplasma was just triggered and needs a few rounds to recover."
+			},
+			"expert": {
+				"description": "{Exhausted}\n\nBioplasma was just triggered and needs a few rounds to recover."
+			}
+		}
+	},
+	"h75XelStCocoon": {
+		"type": "ability",
+		// Self-destruct
+		"name": "Self-destruct",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStCocoon"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Self-destruct}\n\nExplodes when the countdown ends, hurting adjacent non-Xel stacks."
+			},
+			"basic": {
+				"description": "{Self-destruct}\n\nExplodes when the countdown ends, hurting adjacent non-Xel stacks."
+			},
+			"advanced": {
+				"description": "{Self-destruct}\n\nExplodes when the countdown ends, hurting adjacent non-Xel stacks."
+			},
+			"expert": {
+				"description": "{Self-destruct}\n\nExplodes when the countdown ends, hurting adjacent non-Xel stacks."
+			}
+		}
+	},
+	"h75XelStEnrage": {
+		"type": "ability",
+		// Enraged
+		"name": "Enraged",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStEnrage"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Enraged}\n\nEach stack: +6 Attack, +3 damage, +1 Speed."
+			},
+			"basic": {
+				"description": "{Enraged}\n\nEach stack: +6 Attack, +3 damage, +1 Speed."
+			},
+			"advanced": {
+				"description": "{Enraged}\n\nEach stack: +6 Attack, +3 damage, +1 Speed."
+			},
+			"expert": {
+				"description": "{Enraged}\n\nEach stack: +6 Attack, +3 damage, +1 Speed."
+			}
+		}
+	},
+	"h75XelStPathogen": {
+		"type": "ability",
+		// Pathogen Field
+		"name": "Pathogen Field",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStPathogen"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Pathogen Field}\n\nInside a friendly Pathogen Field: Attack and Defense raised."
+			},
+			"basic": {
+				"description": "{Pathogen Field}\n\nInside a friendly Pathogen Field: Attack and Defense raised."
+			},
+			"advanced": {
+				"description": "{Pathogen Field}\n\nInside a friendly Pathogen Field: Attack and Defense raised."
+			},
+			"expert": {
+				"description": "{Pathogen Field}\n\nInside a friendly Pathogen Field: Attack and Defense raised."
+			}
+		}
+	},
+	"h75XelStPathogenBad": {
+		"type": "ability",
+		// Pathogen Field
+		"name": "Pathogen Field",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStPathogenBad"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Pathogen Field}\n\nInside a hostile Pathogen Field: Attack and Defense lowered."
+			},
+			"basic": {
+				"description": "{Pathogen Field}\n\nInside a hostile Pathogen Field: Attack and Defense lowered."
+			},
+			"advanced": {
+				"description": "{Pathogen Field}\n\nInside a hostile Pathogen Field: Attack and Defense lowered."
+			},
+			"expert": {
+				"description": "{Pathogen Field}\n\nInside a hostile Pathogen Field: Attack and Defense lowered."
+			}
+		}
+	},
+	"h75XelStSeizure": {
+		"type": "ability",
+		// Seizure
+		"name": "Seizure",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStSeizure"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Seizure}\n\nDefense and Speed -50%."
+			},
+			"basic": {
+				"description": "{Seizure}\n\nDefense and Speed -50%."
+			},
+			"advanced": {
+				"description": "{Seizure}\n\nDefense and Speed -50%."
+			},
+			"expert": {
+				"description": "{Seizure}\n\nDefense and Speed -50%."
+			}
+		}
+	},
+	"h75XelStPlague": {
+		"type": "ability",
+		// Pathology
+		"name": "Pathology",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStPlague"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Pathology}\n\nInfected by Pathology: takes Earth damage at the start of each round."
+			},
+			"basic": {
+				"description": "{Pathology}\n\nInfected by Pathology: takes Earth damage at the start of each round."
+			},
+			"advanced": {
+				"description": "{Pathology}\n\nInfected by Pathology: takes Earth damage at the start of each round."
+			},
+			"expert": {
+				"description": "{Pathology}\n\nInfected by Pathology: takes Earth damage at the start of each round."
+			}
+		}
+	},
+	"h75XelStRiftCape": {
+		"type": "ability",
+		// Rift Cape
+		"name": "Rift Cape",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStRiftCape"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Rift Cape}\n\nA cape from the Rift Gate that absorbs damage for 3 rounds."
+			},
+			"basic": {
+				"description": "{Rift Cape}\n\nA cape from the Rift Gate that absorbs damage for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Rift Cape}\n\nA cape from the Rift Gate that absorbs damage for 3 rounds."
+			},
+			"expert": {
+				"description": "{Rift Cape}\n\nA cape from the Rift Gate that absorbs damage for 3 rounds."
+			}
+		}
+	},
+	"h75XelStTotem": {
+		"type": "ability",
+		// Protection Ritual
+		"name": "Protection Ritual",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStTotem"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Protection Ritual}\n\nBlessed by the Protection Totem: Defense raised for 3 rounds."
+			},
+			"basic": {
+				"description": "{Protection Ritual}\n\nBlessed by the Protection Totem: Defense raised for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Protection Ritual}\n\nBlessed by the Protection Totem: Defense raised for 3 rounds."
+			},
+			"expert": {
+				"description": "{Protection Ritual}\n\nBlessed by the Protection Totem: Defense raised for 3 rounds."
+			}
+		}
+	},
+	"h75XelStSurvivor": {
+		"type": "ability",
+		// Survivalist
+		"name": "Survivalist",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStSurvivor"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Survivalist}\n\nAfter an allied stack falls, the others gain Health."
+			},
+			"basic": {
+				"description": "{Survivalist}\n\nAfter an allied stack falls, the others gain Health."
+			},
+			"advanced": {
+				"description": "{Survivalist}\n\nAfter an allied stack falls, the others gain Health."
+			},
+			"expert": {
+				"description": "{Survivalist}\n\nAfter an allied stack falls, the others gain Health."
+			}
+		}
+	},
+	"h75XelStKettle": {
+		"type": "ability",
+		// Pox Kettle
+		"name": "Pox Kettle",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"negative": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStKettle"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Pox Kettle}\n\nPoisoned by the Pox Kettle during the siege: Attack and Defense lowered for the whole battle."
+			},
+			"basic": {
+				"description": "{Pox Kettle}\n\nPoisoned by the Pox Kettle during the siege: Attack and Defense lowered for the whole battle."
+			},
+			"advanced": {
+				"description": "{Pox Kettle}\n\nPoisoned by the Pox Kettle during the siege: Attack and Defense lowered for the whole battle."
+			},
+			"expert": {
+				"description": "{Pox Kettle}\n\nPoisoned by the Pox Kettle during the siege: Attack and Defense lowered for the whole battle."
+			}
+		}
+	},
+	"h75XelStSupport": {
+		"type": "ability",
+		// Military Support
+		"name": "Military Support",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStSupport"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Military Support}\n\nSupported by an adjacent Xel elite: damage raised."
+			},
+			"basic": {
+				"description": "{Military Support}\n\nSupported by an adjacent Xel elite: damage raised."
+			},
+			"advanced": {
+				"description": "{Military Support}\n\nSupported by an adjacent Xel elite: damage raised."
+			},
+			"expert": {
+				"description": "{Military Support}\n\nSupported by an adjacent Xel elite: damage raised."
+			}
+		}
+	},
+	"h75XelStCloak": {
+		"type": "ability",
+		// Absorption Cloak
+		"name": "Absorption Cloak",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStCloak"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Absorption Cloak}\n\nA cloak that absorbs damage for 3 rounds."
+			},
+			"basic": {
+				"description": "{Absorption Cloak}\n\nA cloak that absorbs damage for 3 rounds."
+			},
+			"advanced": {
+				"description": "{Absorption Cloak}\n\nA cloak that absorbs damage for 3 rounds."
+			},
+			"expert": {
+				"description": "{Absorption Cloak}\n\nA cloak that absorbs damage for 3 rounds."
+			}
+		}
+	},
+	"h75XelStWalker": {
+		"type": "ability",
+		// Dimensional Walker
+		"name": "Dimensional Walker",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "NO_TARGET",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"graphics": {
+			"iconEffect": "h75/xel/spells/status/h75XelStWalker"
+		},
+		"levels": {
+			"base": {
+				"cost": 0,
+				"power": 0,
+				"range": "0",
+				"battleEffects": {}
+			},
+			"none": {
+				"description": "{Dimensional Walker}\n\nMoved this round: takes less attack damage."
+			},
+			"basic": {
+				"description": "{Dimensional Walker}\n\nMoved this round: takes less attack damage."
+			},
+			"advanced": {
+				"description": "{Dimensional Walker}\n\nMoved this round: takes less attack damage."
+			},
+			"expert": {
+				"description": "{Dimensional Walker}\n\nMoved this round: takes less attack damage."
+			}
+		}
+	}
+}

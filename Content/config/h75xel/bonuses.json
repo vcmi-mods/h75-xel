@@ -1,0 +1,213 @@
+{
+	"H75_XEL_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_PATHOGEN_SRC_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_FALLOUT_SEEN_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_FALLOUT_TICK_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_REACTOR_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_HERO_LEVEL_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_SEALSTONE_ROUND_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_STATUS_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_LOG_H75C": {
+		"creatureNature": false,
+		"hidden": true,
+		"valueDescriptions": {
+			"1": "Terrifying Roar: %s Morale -%d.",
+			"2": "%s's Ancient Miasma corrodes adjacent enemies.",
+			"3": "%s's Devouring Miasma corrodes enemies and heals adjacent Xel allies.",
+			"4": "%s fires a Toxic Shot at the prey %s for %d damage.",
+			"5": "%s punishes the prey %s for %d extra damage.",
+			"6": "%s unleashes a Xenostorm.",
+			"7": "%s's Heart of the Void strikes %s for %d Prime damage.",
+			"8": "%s releases Bioplasma and becomes Exhausted.",
+			"9": "%s's Absorption Cloak absorbs %d damage.",
+			"10": "%s becomes Enraged (stack %d).",
+			"11": "Poisoned Skin hits %s for %d Earth damage.",
+			"12": "Putrid Proliferation: %s gains %d creatures.",
+			"13": "%s spawns %d Cocoons.",
+			"14": "%s bursts; adjacent units take %d Earth damage in total.",
+			"15": "%s has an Epileptic Seizure that shakes the battlefield.",
+			"16": "Radioactive Fallout corrodes %d enemy units.",
+			"17": "%s releases an Overload: %d enemy units are afflicted.",
+			"18": "Parasitism: Cocoons grow from the remains of %s (%d).",
+			"19": "Pathology corrodes %s for %d Earth damage.",
+			"20": "Nuclear Power Plant: %s is wiped out, and %d Xel Colossi join the battle.",
+			"21": "The Xenostorm hits %s for %d Air damage.",
+			"22": "%s is marked as prey (%d rounds).",
+			"23": "Acid corrodes %s: Defense -%d.",
+			"24": "%s's secret ability takes effect.",
+			"25": "%s hits its prey: Morale +%d.",
+			"26": "%s's Rift Cape absorbs %d damage.",
+			"27": "%s dons a Rift Cape that absorbs %d damage.",
+			"28": "Protection Totem: %s gets Defense +%d for 3 rounds.",
+			"29": "Pox Kettle: %d besieging enemy stacks get Attack and Defense -%d.",
+			"30": "Survivalist: %s has fallen; the other stacks gain %d percent Health for 2 rounds.",
+			"31": "Gene Link: %s receives the same mutation."
+		}
+	},
+	"H75_PREY_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelPrey"
+		},
+		"description": "{Prey}\n${val} rounds left; Xel elites get bonuses."
+	},
+	"H75_ROAR_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelRoar"
+		},
+		"description": "{Terrified}\nMorale -2, ${val} rounds left."
+	},
+	"H75_SECRET_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelSecret"
+		},
+		"description": "{Secret Ability}\nHero meets the requirement: ability active."
+	},
+	"H75_WALKER_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelWalker"
+		},
+		"description": "{Dimensional Walker}\nMoved this round: attack damage taken -${val}%."
+	},
+	"H75_CLOAK_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelCloak"
+		},
+		"description": "{Absorption Cloak}\nAbsorbs ${val} more damage."
+	},
+	"H75_ACID_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelAcid"
+		},
+		"description": "{Acid}\nDefense -3, ${val} rounds left."
+	},
+	"H75_EXHAUSTED_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelExhausted"
+		},
+		"description": "{Exhausted}\nBioplasma ready again in ${val} rounds."
+	},
+	"H75_COCOON_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelUnstable"
+		},
+		"description": "{Self-destruct}\n${val} rounds left; hurts adjacent non-Xel."
+	},
+	"H75_ENRAGE_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelEnrage"
+		},
+		"description": "{Enraged}\n${val} stacks: each +6 Attack, +3 dmg, +1 Speed."
+	},
+	"H75_PATHOGEN_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelPathogen"
+		},
+		"description": "{Pathogen Field}\nAttack and Defense +${val}."
+	},
+	"H75_PATHOGEN_BAD_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelPathogen"
+		},
+		"description": "{Pathogen Field}\nAttack and Defense -${val}."
+	},
+	"H75_SEIZURE_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelSeizure"
+		},
+		"description": "{Seizure}\nDefense and Speed -${val}%."
+	},
+	"H75_PARASITE_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_PARASITE_N_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_BURST_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_GENELINK_H75C": {
+		"creatureNature": false,
+		"hidden": true
+	},
+	"H75_PLAGUE_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelPlague"
+		},
+		"description": "{Pathology}\nTakes ${val} Earth damage at each round start."
+	},
+	"H75_RIFTCAPE_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelRiftCape"
+		},
+		"description": "{Rift Cape}\nAbsorbs ${val} more damage."
+	},
+	"H75_TOTEM_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelTotem"
+		},
+		"description": "{Protection Ritual}\nDefense +${val}."
+	},
+	"H75_SURVIVOR_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelSurvivor"
+		},
+		"description": "{Survivalist}\nHealth +${val}%."
+	},
+	"H75_KETTLE_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelPoxKettle"
+		},
+		"description": "{Pox Kettle}\nAttack and Defense -${val}."
+	},
+	"H75_SUPPORT_H75C": {
+		"creatureNature": false,
+		"graphics": {
+			"icon": "h75/abilities/h75XelSupport"
+		},
+		"description": "{Military Support}\nDamage +${val}%."
+	}
+}

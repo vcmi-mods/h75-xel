@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelRiftGate_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelRiftGate_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelRiftGate_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelRiftGate_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelRiftGate_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelRiftGate_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelRiftGate_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelRiftGate_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelRiftGate_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelRiftGate_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelRiftGate_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelRiftGate_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelRiftGate_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelRiftGate_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelRiftGate_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelRiftGate_15.png"
+		}
+	]
+}

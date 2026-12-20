@@ -1,0 +1,32 @@
+{
+	"core:boat": {
+		"types": {
+			"boatH75Xel": {
+				"actualAnimation": "h75/xel/boat/h75XelBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"h75/xel/boat/h75XelBoatFL",
+					"h75/xel/boat/h75XelBoatFG",
+					"h75/xel/boat/h75XelBoatFR",
+					"h75/xel/boat/h75XelBoatFD",
+					"h75/xel/boat/h75XelBoatFB",
+					"h75/xel/boat/h75XelBoatFP",
+					"h75/xel/boat/h75XelBoatFW",
+					"h75/xel/boat/h75XelBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "h75/xel/boat/h75XelBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,9 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "dwellingLvl7_00.png"
+		}
+	]
+}

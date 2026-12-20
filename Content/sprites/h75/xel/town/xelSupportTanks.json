@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelSupportTanks_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelSupportTanks_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelSupportTanks_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelSupportTanks_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelSupportTanks_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelSupportTanks_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelSupportTanks_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelSupportTanks_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelSupportTanks_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelSupportTanks_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelSupportTanks_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelSupportTanks_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelSupportTanks_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelSupportTanks_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelSupportTanks_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelSupportTanks_15.png"
+		}
+	]
+}

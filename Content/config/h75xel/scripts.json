@@ -1,0 +1,947 @@
+{
+	"h75XelTick": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelTick",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPrey": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelPrey",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"ranged": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelToxicMark": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelPrey",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"ranged": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelRoar": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelRoar",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelMiasma": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelMiasma",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mana": {
+					"type": "number"
+				},
+				"devour": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelDevour": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelMiasma",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mana": {
+					"type": "number"
+				},
+				"devour": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelChem": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelSecret",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"shoot": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelToxicShot": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelSecret",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"stat": {
+					"type": "string"
+				},
+				"need": {
+					"type": "number"
+				},
+				"hp": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"shoot": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelAccuracy": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelHunt",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelTrackAttack": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelHunt",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPunish": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelHunt",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelMotivate": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelHunt",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelXenostorm": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelSupport": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelAcid": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelWalker": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelVoidHeart": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelCloak": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelEnrage": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelBioplasma": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPoisonSkin": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPutrid": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelElite",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"chance": {
+					"type": "number"
+				},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"atk": {
+					"type": "number"
+				},
+				"dmg": {
+					"type": "number"
+				},
+				"spd": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPathogen": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelPathogen",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"debuff": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelProliferation": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelCocoon",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"per": {
+					"type": "number"
+				},
+				"rounds": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelUnstable": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelCocoon",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"per": {
+					"type": "number"
+				},
+				"rounds": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelFallout": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelFallout",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"small": {
+					"type": "number"
+				},
+				"big": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelSealstone": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelSealstone",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"charge": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelRegenFx": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelRegenFx",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelFanatic": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelSurvivor": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelParasite": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelGeneLink": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelPlague": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelRiftCape": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelTotem": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelKettle": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"h75XelSeizure": {
+		"implements": "spellEffect",
+		"script": "spells/h75XelSeizure",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"min": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				},
+				"cripple": {
+					"type": "boolean"
+				},
+				"spellKey": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75XelFury": {
+		"implements": "spellEffect",
+		"script": "spells/h75XelFury",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"pct": {
+					"type": "number"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75XelSacrifice": {
+		"implements": "spellEffect",
+		"script": "spells/h75XelSacrifice",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"amount": {
+					"type": "number"
+				},
+				"perPower": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75XelPathology": {
+		"implements": "spellEffect",
+		"script": "spells/h75XelPathology",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"base": {
+					"type": "number"
+				},
+				"perPower": {
+					"type": "number"
+				},
+				"spread": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75XelVoidShield": {
+		"implements": "spellEffect",
+		"script": "spells/h75XelVoidShield",
+		"patches": [],
+		"schema": {
+			"properties": {
+				"type": {},
+				"indirect": {},
+				"optional": {},
+				"buff": {
+					"type": "string"
+				},
+				"turns": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		}
+	},
+	"h75XelReactor": {
+		"implements": "battleEvent",
+		"script": "combat/h75XelExtra",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	}
+}

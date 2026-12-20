@@ -1,0 +1,303 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"h75XelDwell1": {
+				"name": "Monitoring Centre",
+				"creatures": [
+					[
+						"h75XelCreepingTracker"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPDEN"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell2": {
+				"name": "Incubator",
+				"creatures": [
+					[
+						"h75XelMineSoldier"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPMINE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell2.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell3": {
+				"name": "Dark Laboratory",
+				"creatures": [
+					[
+						"h75XelScavenger"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell3.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell3b": {
+				"name": "Nightmare Den",
+				"creatures": [
+					[
+						"h75XelToxicGargoyle"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell3b",
+				"sounds": {
+					"ambient": [
+						"LOOPSULF"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell3b.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell4": {
+				"name": "Xenostation",
+				"creatures": [
+					[
+						"h75XelAethermancer"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPMAGI"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell4.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell5": {
+				"name": "Hall of Pain",
+				"creatures": [
+					[
+						"h75XelEmbalmed"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPSKEL"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell5.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell6": {
+				"name": "Temple of Death",
+				"creatures": [
+					[
+						"h75XelMutantBeetle"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPMON1"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell6.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell7": {
+				"name": "Tower of Malice",
+				"creatures": [
+					[
+						"h75XelMonstrosity"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPBEHE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell7.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"h75XelDwell7b": {
+				"name": "Black Palace",
+				"creatures": [
+					[
+						"h75XelScorpionGiant"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/h75-xel/h75XelDwell7b",
+				"sounds": {
+					"ambient": [
+						"LOOPMON2"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelDwell7b.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			}
+		}
+	}
+}

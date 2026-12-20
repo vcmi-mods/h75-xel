@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelLookout_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelLookout_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelLookout_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelLookout_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelLookout_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelLookout_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelLookout_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelLookout_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelLookout_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelLookout_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelLookout_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelLookout_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelLookout_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelLookout_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelLookout_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelLookout_15.png"
+		}
+	]
+}

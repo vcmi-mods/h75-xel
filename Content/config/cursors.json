@@ -1,0 +1,5 @@
+// Xel spell-targeting cursor: Mutagenesis uses a mutagen syringe (drawn with OpenArt).
+// The engine merges config/cursors.json from all mods; a cursor is only shown by mods that switch cursors per spell.
+{
+	"h75CursorMutagen" : { "pivotX" : 1, "pivotY" : 1, "animation" : "h75/cursors/h75CursorMutagen", "frame" : 0 }
+}

@@ -1,0 +1,392 @@
+{
+	"h75XelMutagenesis": {
+		"name": "Mutagenesis",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"specialty": [],
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true,
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0,
+					"hidden": true
+				},
+				"comboEarth": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "knowledge",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "earthMagic"
+						}
+					]
+				},
+				"comboWisdom": {
+					"type": "MANA_REGENERATION",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "wisdom"
+						}
+					]
+				},
+				"comboColossus1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelColossus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboColossus2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelColossus",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboHeart": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "spellpower",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PRIMARY_SKILL",
+							"bonusSourceType": "ARTIFACT",
+							"bonusSourceID": "h75XelHeart"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen} on friendly units for 2 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelMutagenesis_basic_32",
+				"medium": "h75/xel/skills/h75XelMutagenesis_basic_44",
+				"large": "h75/xel/skills/h75XelMutagenesis_basic_82",
+				"scenarioBonus": "h75/xel/skills/h75XelMutagenesis_basic_82"
+			},
+			"effects": {
+				"spell0": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenPower",
+					"val": 1,
+					"addInfo": true
+				},
+				"spell1": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenToughness",
+					"val": 1,
+					"addInfo": true
+				},
+				"spell2": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenVigilance",
+					"val": 1,
+					"addInfo": true
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen} on friendly units for 3 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelMutagenesis_advanced_32",
+				"medium": "h75/xel/skills/h75XelMutagenesis_advanced_44",
+				"large": "h75/xel/skills/h75XelMutagenesis_advanced_82",
+				"scenarioBonus": "h75/xel/skills/h75XelMutagenesis_advanced_82"
+			},
+			"effects": {
+				"spell0": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenPower",
+					"val": 2,
+					"addInfo": true
+				},
+				"spell1": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenToughness",
+					"val": 2,
+					"addInfo": true
+				},
+				"spell2": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenVigilance",
+					"val": 2,
+					"addInfo": true
+				},
+				"spell3": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenAgility",
+					"val": 2,
+					"addInfo": true
+				},
+				"spell4": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenProtection",
+					"val": 2,
+					"addInfo": true
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen}, {#C5FFA5|Fury Mutagen} on friendly units for 4 rounds. The drawbacks no longer apply.\n{#C5FFA5|Gene Link}: from hero level 20, every mutagen also affects one adjacent Xel stack.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelMutagenesis_expert_32",
+				"medium": "h75/xel/skills/h75XelMutagenesis_expert_44",
+				"large": "h75/xel/skills/h75XelMutagenesis_expert_82",
+				"scenarioBonus": "h75/xel/skills/h75XelMutagenesis_expert_82"
+			},
+			"effects": {
+				"spell0": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenPower",
+					"val": 3,
+					"addInfo": true
+				},
+				"spell1": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenToughness",
+					"val": 3,
+					"addInfo": true
+				},
+				"spell2": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenVigilance",
+					"val": 3,
+					"addInfo": true
+				},
+				"spell3": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenAgility",
+					"val": 3,
+					"addInfo": true
+				},
+				"spell4": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenProtection",
+					"val": 3,
+					"addInfo": true
+				},
+				"spell5": {
+					"type": "SPELL",
+					"subtype": "h75XelMutagenFury",
+					"val": 3,
+					"addInfo": true
+				},
+				"geneLink": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelGeneLink",
+					"val": 20,
+					"hidden": true,
+					"addInfo": {
+						"kind": "genelink"
+					}
+				},
+				"geneLinkLevel": {
+					"type": "H75_GENELINK_H75C",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				}
+			}
+		}
+	},
+	"h75XelParasitism": {
+		"name": "Parasitism",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"specialty": [],
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true,
+			"spellSchool": true
+		},
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0,
+					"hidden": true
+				},
+				"comboMutagenesis": {
+					"type": "H75_PARASITE_H75C",
+					"val": 5,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SPELL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "h75XelMutagenesis"
+						}
+					]
+				},
+				"comboEarth": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "spellpower",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "earthMagic"
+						}
+					]
+				},
+				"comboScorpion1": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelScorpion",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboScorpion2": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelScorpion",
+							"includeUpgrades": false
+						}
+					]
+				},
+				"comboHeart": {
+					"type": "H75_PARASITE_H75C",
+					"val": 5,
+					"hidden": true,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PRIMARY_SKILL",
+							"bonusSourceType": "ARTIFACT",
+							"bonusSourceID": "h75XelHeart"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 5% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelParasitism_basic_32",
+				"medium": "h75/xel/skills/h75XelParasitism_basic_44",
+				"large": "h75/xel/skills/h75XelParasitism_basic_82",
+				"scenarioBonus": "h75/xel/skills/h75XelParasitism_basic_82"
+			},
+			"effects": {
+				"ratio": {
+					"type": "H75_PARASITE_H75C",
+					"val": 5,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelParasite",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "parasite"
+					}
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 10% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelParasitism_advanced_32",
+				"medium": "h75/xel/skills/h75XelParasitism_advanced_44",
+				"large": "h75/xel/skills/h75XelParasitism_advanced_82",
+				"scenarioBonus": "h75/xel/skills/h75XelParasitism_advanced_82"
+			},
+			"effects": {
+				"ratio": {
+					"type": "H75_PARASITE_H75C",
+					"val": 10,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelParasite",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "parasite"
+					}
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 15% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds. These Cocoons also explode if killed early.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"images": {
+				"small": "h75/xel/skills/h75XelParasitism_expert_32",
+				"medium": "h75/xel/skills/h75XelParasitism_expert_44",
+				"large": "h75/xel/skills/h75XelParasitism_expert_82",
+				"scenarioBonus": "h75/xel/skills/h75XelParasitism_expert_82"
+			},
+			"effects": {
+				"ratio": {
+					"type": "H75_PARASITE_H75C",
+					"val": 15,
+					"hidden": true
+				},
+				"trigger": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelParasite",
+					"val": 0,
+					"hidden": true,
+					"addInfo": {
+						"kind": "parasite"
+					}
+				},
+				"burst": {
+					"type": "H75_BURST_H75C",
+					"val": 1,
+					"hidden": true
+				}
+			}
+		}
+	}
+}

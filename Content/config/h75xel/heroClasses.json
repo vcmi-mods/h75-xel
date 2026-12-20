@@ -1,0 +1,168 @@
+{
+	"h75XelWarrior": {
+		"name": "Mutant Warrior",
+		"faction": "h75Xel",
+		"affinity": "might",
+		"commander": "h75XelCommander",
+		"primarySkills": {
+			"attack": 2,
+			"defence": 2,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 40,
+			"defence": 35,
+			"spellpower": 12,
+			"knowledge": 13
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 4,
+			"archery": 6,
+			"logistics": 6,
+			"scouting": 4,
+			"diplomacy": 3,
+			"navigation": 2,
+			"leadership": 6,
+			"wisdom": 2,
+			"mysticism": 2,
+			"luck": 3,
+			"ballistics": 5,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 4,
+			"fireMagic": 2,
+			"airMagic": 2,
+			"waterMagic": 2,
+			"earthMagic": 6,
+			"scholar": 2,
+			"tactics": 7,
+			"artillery": 4,
+			"learning": 4,
+			"offence": 8,
+			"armorer": 7,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 4,
+			"firstAid": 3,
+			"h75XelMutagenesis": 10,
+			"h75XelParasitism": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"h75Xel": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "h75/xel/heroes/warrior/battle.json",
+				"female": "h75/xel/heroes/warrior/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "h75/xel/heroes/warrior/map.json",
+					"editorAnimation": "h75/xel/heroes/warrior/mapE.json"
+				}
+			}
+		}
+	},
+	"h75XelProphet": {
+		"name": "Mutant Prophet",
+		"faction": "h75Xel",
+		"affinity": "magic",
+		"commander": "h75XelCommander",
+		"primarySkills": {
+			"attack": 1,
+			"defence": 0,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 10,
+			"spellpower": 40,
+			"knowledge": 40
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 4,
+			"archery": 1,
+			"logistics": 5,
+			"scouting": 4,
+			"diplomacy": 3,
+			"navigation": 2,
+			"leadership": 5,
+			"wisdom": 8,
+			"mysticism": 5,
+			"luck": 3,
+			"ballistics": 5,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 4,
+			"fireMagic": 2,
+			"airMagic": 2,
+			"waterMagic": 2,
+			"earthMagic": 9,
+			"scholar": 4,
+			"tactics": 2,
+			"artillery": 4,
+			"learning": 4,
+			"offence": 2,
+			"armorer": 2,
+			"intelligence": 6,
+			"sorcery": 6,
+			"resistance": 4,
+			"firstAid": 3,
+			"h75XelMutagenesis": 10,
+			"h75XelParasitism": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 5,
+			"rampart": 5,
+			"tower": 5,
+			"inferno": 5,
+			"necropolis": 5,
+			"dungeon": 5,
+			"stronghold": 5,
+			"fortress": 5,
+			"conflux": 5,
+			"h75Xel": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "h75/xel/heroes/prophet/battle.json",
+				"female": "h75/xel/heroes/prophet/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"default": {
+					"animation": "h75/xel/heroes/prophet/map.json",
+					"editorAnimation": "h75/xel/heroes/prophet/mapE.json"
+				}
+			}
+		}
+	}
+}

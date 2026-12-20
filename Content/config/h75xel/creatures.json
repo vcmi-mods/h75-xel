@@ -1,0 +1,5283 @@
+{
+	"h75XelCreepingTracker": {
+		"name": {
+			"singular": "Creeping Tracker",
+			"plural": "Creeping Trackers"
+		},
+		"description": "Creeping Trackers were the first creatures to fall under the control of the Xel symbiote. They kept their primitive form so they could still track prey in the darkness of the underground tunnels. Their bite infects the target and leaves it genetically marked.",
+		"faction": "h75Xel",
+		"level": 1,
+		"cost": {
+			"gold": 70
+		},
+		"speed": 6,
+		"hitPoints": 6,
+		"attack": 2,
+		"defense": 3,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 65,
+		"aiValue": 76,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 50
+		},
+		"upgrades": [
+			"h75XelScreamer"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelPrey": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPrey",
+				"val": 100,
+				"icon": "h75/abilities/h75XelPrey",
+				"description": "{Mark of the Researcher}\nEnemies it hits become Prey for 3 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h75/CreepingTracker/battle.json",
+			"map": "h75/CreepingTracker/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/CreepingTracker/map/atkL.png",
+			"mapAttackFromRight": "h75/CreepingTracker/map/atkR.png",
+			"iconLarge": "h75/CreepingTracker/iconLarge.png",
+			"iconSmall": "h75/CreepingTracker/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/CreepingTracker_attack",
+			"wince": "h75/xel/CreepingTracker_wince",
+			"killed": "h75/xel/CreepingTracker_killed",
+			"move": "h75/xel/CreepingTracker_move",
+			"shoot": "h75/xel/CreepingTracker_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelCreepingTrackerExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75XelCreepingTrackerExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		],
+		"horde": 7
+	},
+	"h75XelScreamer": {
+		"name": {
+			"singular": "Xel Screamer",
+			"plural": "Xel Screamers"
+		},
+		"description": "Screamers grew vocal cords that let out a terrifying sound able to scare off the bravest foe; they were among the first defenses the Xel entity raised to protect its nests. Their bite infects the target and leaves it genetically marked.",
+		"faction": "h75Xel",
+		"level": 1,
+		"cost": {
+			"gold": 90
+		},
+		"speed": 6,
+		"hitPoints": 7,
+		"attack": 5,
+		"defense": 3,
+		"damage": {
+			"min": 2,
+			"max": 2
+		},
+		"doubleWide": false,
+		"fightValue": 99,
+		"aiValue": 116,
+		"growth": 14,
+		"advMapAmount": {
+			"min": 20,
+			"max": 50
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelPrey": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPrey",
+				"val": 100,
+				"icon": "h75/abilities/h75XelPrey",
+				"description": "{Mark of the Researcher}\nEnemies it hits become Prey for 3 rounds."
+			},
+			"blockRetaliation": {
+				"type": "BLOCKS_RETALIATION",
+				"hidden": true
+			},
+			"h75XelRoar": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelRoar",
+				"val": 2,
+				"icon": "h75/abilities/h75XelRoar",
+				"description": "{Terrifying Roar}\nNo retaliation; hit living Morale -2, 3 rds"
+			}
+		},
+		"graphics": {
+			"animation": "h75/Screamer/battle.json",
+			"map": "h75/Screamer/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Screamer/map/atkL.png",
+			"mapAttackFromRight": "h75/Screamer/map/atkR.png",
+			"iconLarge": "h75/Screamer/iconLarge.png",
+			"iconSmall": "h75/Screamer/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/Screamer_attack",
+			"wince": "h75/xel/Screamer_wince",
+			"killed": "h75/xel/Screamer_killed",
+			"move": "h75/xel/Screamer_move",
+			"shoot": "h75/xel/Screamer_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelScreamerExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75XelScreamerExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		],
+		"horde": 7
+	},
+	"h75XelMineSoldier": {
+		"name": {
+			"singular": "Mine Soldier",
+			"plural": "Mine Soldiers"
+		},
+		"description": "Mine Soldiers were the first creatures the Xel entity controlled and reshaped to stand and think like humans. They quickly learned to wield weapons with uncommon skill and speed.",
+		"faction": "h75Xel",
+		"level": 2,
+		"cost": {
+			"gold": 170
+		},
+		"speed": 6,
+		"hitPoints": 19,
+		"attack": 6,
+		"defense": 7,
+		"damage": {
+			"min": 1,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 158,
+		"aiValue": 186,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 16,
+			"max": 40
+		},
+		"upgrades": [
+			"h75XelMineSentinel"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelMiasma": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelMiasma",
+				"val": 1,
+				"addInfo": {
+					"mana": 5
+				},
+				"icon": "h75/abilities/h75XelAncientMiasma",
+				"description": "{Ancient Miasma}\nLucky: adj. foes 1×count dmg; hero +5 mana"
+			}
+		},
+		"graphics": {
+			"animation": "h75/MineSoldier/battle.json",
+			"map": "h75/MineSoldier/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/MineSoldier/map/atkL.png",
+			"mapAttackFromRight": "h75/MineSoldier/map/atkR.png",
+			"iconLarge": "h75/MineSoldier/iconLarge.png",
+			"iconSmall": "h75/MineSoldier/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/MineSoldier_attack",
+			"wince": "h75/xel/MineSoldier_wince",
+			"killed": "h75/xel/MineSoldier_killed",
+			"move": "h75/xel/MineSoldier_move",
+			"shoot": "h75/xel/MineSoldier_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					10,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelMineSoldierExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelMineSoldierExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"horde": 4
+	},
+	"h75XelMineSentinel": {
+		"name": {
+			"singular": "Mine Sentinel",
+			"plural": "Mine Sentinels"
+		},
+		"description": "The strongest Mine Soldiers are chosen to guard the most important places of the Xel nest, earning the rank of Sentinel.",
+		"faction": "h75Xel",
+		"level": 2,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 6,
+		"hitPoints": 21,
+		"attack": 9,
+		"defense": 7,
+		"damage": {
+			"min": 2,
+			"max": 4
+		},
+		"doubleWide": false,
+		"fightValue": 168,
+		"aiValue": 198,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 16,
+			"max": 40
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelMiasma": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelMiasma",
+				"val": 1,
+				"addInfo": {
+					"mana": 5
+				},
+				"icon": "h75/abilities/h75XelAncientMiasma",
+				"description": "{Ancient Miasma}\nLucky: adj. foes 1×count dmg; hero +5 mana"
+			},
+			"h75XelDevour": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelDevour",
+				"val": 1,
+				"addInfo": {
+					"devour": true
+				},
+				"icon": "h75/abilities/h75XelDevouringMiasma",
+				"description": "{Devouring Miasma}\nMorale: adj. foes take, allies heal 1×count"
+			}
+		},
+		"graphics": {
+			"animation": "h75/MineSentinel/battle.json",
+			"map": "h75/MineSentinel/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/MineSentinel/map/atkL.png",
+			"mapAttackFromRight": "h75/MineSentinel/map/atkR.png",
+			"iconLarge": "h75/MineSentinel/iconLarge.png",
+			"iconSmall": "h75/MineSentinel/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/MineSentinel_attack",
+			"wince": "h75/xel/MineSentinel_wince",
+			"killed": "h75/xel/MineSentinel_killed",
+			"move": "h75/xel/MineSentinel_move",
+			"shoot": "h75/xel/MineSentinel_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					1,
+					2,
+					2,
+					2,
+					3,
+					3,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [10, 10, 15, 20, 25, 30, 35, 40, 45, 50]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelMineSentinelExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelMineSentinelExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		],
+		"horde": 4
+	},
+	"h75XelScavenger": {
+		"name": {
+			"singular": "Scavenger",
+			"plural": "Scavengers"
+		},
+		"description": "Xel knowledge made it possible to build a new weapon: a tank of powerful Earth magic, an old crank system and a metal tube that hurls magical projectiles at frightening speed. Working all this machinery takes two soldiers.",
+		"faction": "h75Xel",
+		"level": 3,
+		"cost": {
+			"gold": 210
+		},
+		"speed": 6,
+		"hitPoints": 22,
+		"attack": 6,
+		"defense": 10,
+		"damage": {
+			"min": 2,
+			"max": 6
+		},
+		"doubleWide": true,
+		"fightValue": 251,
+		"aiValue": 276,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"upgrades": [
+			"h75XelIronChewer"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelChem": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelChem",
+				"val": 0,
+				"addInfo": {
+					"stat": "knowledge",
+					"need": 10,
+					"hp": 3,
+					"dmg": 10
+				},
+				"icon": "h75/abilities/h75XelChem",
+				"description": "{Chemical Amplifications}\nSecret: hero Knowledge ≥10: +3 HP, +10% dmg."
+			}
+		},
+		"shots": 21,
+		"graphics": {
+			"animation": "h75/Scavenger/battle.json",
+			"map": "h75/Scavenger/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Scavenger/map/atkL.png",
+			"mapAttackFromRight": "h75/Scavenger/map/atkR.png",
+			"iconLarge": "h75/Scavenger/iconLarge.png",
+			"iconSmall": "h75/Scavenger/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 47,
+					"upperY": -121,
+					"middleX": 73,
+					"middleY": -57,
+					"lowerX": 44,
+					"lowerY": -38
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/Scavenger.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/Scavenger_attack",
+			"shoot": "h75/xel/Scavenger_shoot",
+			"defend": "h75/xel/Scavenger_defend",
+			"killed": "h75/xel/Scavenger_killed",
+			"move": "HARPMOVE.wav",
+			"wince": "h75/xel/Scavenger_defend"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelScavengerExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75XelScavengerExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h75XelIronChewer": {
+		"name": {
+			"singular": "Iron Chewer",
+			"plural": "Iron Chewers"
+		},
+		"description": "Iron Chewers are better protected: they make their armor from metal that they chew into shape beforehand.",
+		"faction": "h75Xel",
+		"level": 3,
+		"cost": {
+			"gold": 275
+		},
+		"speed": 9,
+		"hitPoints": 24,
+		"attack": 8,
+		"defense": 16,
+		"damage": {
+			"min": 3,
+			"max": 7
+		},
+		"doubleWide": true,
+		"fightValue": 428,
+		"aiValue": 470,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING"
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelChem": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelChem",
+				"val": 0,
+				"addInfo": {
+					"stat": "knowledge",
+					"need": 10,
+					"hp": 3,
+					"dmg": 10
+				},
+				"icon": "h75/abilities/h75XelChem",
+				"description": "{Chemical Amplifications}\nSecret: hero Knowledge ≥10: +3 HP, +10% dmg."
+			},
+			"forceArrows": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 25,
+				"icon": "h75/abilities/h75XelForceArrows",
+				"description": "{Force Arrows}\nShots and melee ignore 25% of target Defense."
+			}
+		},
+		"shots": 21,
+		"graphics": {
+			"animation": "h75/IronChewer/battle.json",
+			"map": "h75/IronChewer/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/IronChewer/map/atkL.png",
+			"mapAttackFromRight": "h75/IronChewer/map/atkR.png",
+			"iconLarge": "h75/IronChewer/iconLarge.png",
+			"iconSmall": "h75/IronChewer/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 48,
+					"upperY": -124,
+					"middleX": 75,
+					"middleY": -59,
+					"lowerX": 45,
+					"lowerY": -39
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/IronChewer.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/IronChewer_attack",
+			"shoot": "h75/xel/IronChewer_shoot",
+			"defend": "h75/xel/IronChewer_defend",
+			"killed": "h75/xel/IronChewer_killed",
+			"move": "HARPMOVE.wav",
+			"wince": "h75/xel/IronChewer_defend"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelIronChewerExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75XelIronChewerExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"stacking": "h75XelIronChewerExpNoDistancePenalty",
+					"description": "{Sharpshooter}\nNo damage loss at long range"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelToxicGargoyle": {
+		"name": {
+			"singular": "Toxic Gargoyle",
+			"plural": "Toxic Gargoyles"
+		},
+		"description": "An infiltration into the dragon's lair is a deadly mission even for such skilled scouts as Reapers, but only they can implement another insidious plan of the Xel entity. The death of a few servants, who will be quickly replaced, is an insignificant sacrifice compared to the possibility of getting at least some eggs. By exposing unborn dragon hatchlings to dangerous toxins and horrific mutations, the leaders of Xel hope to create an army of docile winged monsters and use them in a final invasion on the surface of Ashan.",
+		"faction": "h75Xel",
+		"level": 3,
+		"cost": {
+			"gold": 210
+		},
+		"speed": 6,
+		"hitPoints": 23,
+		"attack": 10,
+		"defense": 6,
+		"damage": {
+			"min": 4,
+			"max": 5
+		},
+		"doubleWide": true,
+		"fightValue": 296,
+		"aiValue": 325,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"upgrades": [
+			"h75XelContaminatedGargoyle"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelToxicMark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelToxicMark",
+				"val": 30,
+				"addInfo": {
+					"ranged": true
+				},
+				"icon": "h75/abilities/h75XelToxicShot",
+				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Secret: Atk ≥10."
+			},
+			"h75XelToxicShot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelToxicShot",
+				"val": 10,
+				"addInfo": {
+					"stat": "attack",
+					"need": 10,
+					"hp": 3,
+					"shoot": true
+				},
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"shots": 21,
+		"graphics": {
+			"animation": "h75/ToxicGargoyle/battle.json",
+			"map": "h75/ToxicGargoyle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/ToxicGargoyle/map/atkL.png",
+			"mapAttackFromRight": "h75/ToxicGargoyle/map/atkR.png",
+			"iconLarge": "h75/ToxicGargoyle/iconLarge.png",
+			"iconSmall": "h75/ToxicGargoyle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 76,
+					"upperY": -19,
+					"middleX": 80,
+					"middleY": -5,
+					"lowerX": 52,
+					"lowerY": 10
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/ToxicGargoyle.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/ToxicGargoyle_attack",
+			"shoot": "h75/xel/ToxicGargoyle_shoot",
+			"wince": "h75/xel/ToxicGargoyle_wince",
+			"killed": "h75/xel/ToxicGargoyle_killed",
+			"move": "h75/xel/ToxicGargoyle_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelToxicGargoyleExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75XelToxicGargoyleExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			}
+		]
+	},
+	"h75XelContaminatedGargoyle": {
+		"name": {
+			"singular": "Contaminated Gargoyle",
+			"plural": "Contaminated Gargoyles"
+		},
+		"description": "Despite all the experiments of the Xel, their dragons cannot compare with their noble cousins, and they live very short lives. As the young reptiles grow, their bodies can no longer bear the toxic blood, and their flesh begins to rot. What they lack in strength they make up for in numbers: a swarm of them limping across the field, spewing poisonous acid and bile, is still a threat to any enemy.",
+		"faction": "h75Xel",
+		"level": 3,
+		"cost": {
+			"gold": 275
+		},
+		"speed": 9,
+		"hitPoints": 25,
+		"attack": 14,
+		"defense": 10,
+		"damage": {
+			"min": 5,
+			"max": 6
+		},
+		"doubleWide": true,
+		"fightValue": 469,
+		"aiValue": 515,
+		"growth": 8,
+		"advMapAmount": {
+			"min": 12,
+			"max": 32
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelToxicMark": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelToxicMark",
+				"val": 30,
+				"addInfo": {
+					"ranged": true
+				},
+				"icon": "h75/abilities/h75XelToxicShot",
+				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Secret: Atk ≥10."
+			},
+			"h75XelToxicShot": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelToxicShot",
+				"val": 14,
+				"addInfo": {
+					"stat": "attack",
+					"need": 10,
+					"hp": 3,
+					"shoot": true
+				},
+				"hidden": true,
+				"description": "~"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"blockRetaliation": {
+				"type": "BLOCKS_RETALIATION"
+			}
+		},
+		"shots": 21,
+		"graphics": {
+			"animation": "h75/ContaminatedGargoyle/battle.json",
+			"map": "h75/ContaminatedGargoyle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/ContaminatedGargoyle/map/atkL.png",
+			"mapAttackFromRight": "h75/ContaminatedGargoyle/map/atkR.png",
+			"iconLarge": "h75/ContaminatedGargoyle/iconLarge.png",
+			"iconSmall": "h75/ContaminatedGargoyle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 80,
+					"upperY": -15,
+					"middleX": 84,
+					"middleY": 0,
+					"lowerX": 54,
+					"lowerY": 14
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/ContaminatedGargoyle.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/ContaminatedGargoyle_attack",
+			"shoot": "h75/xel/ContaminatedGargoyle_shoot",
+			"wince": "h75/xel/ContaminatedGargoyle_wince",
+			"killed": "h75/xel/ContaminatedGargoyle_killed",
+			"move": "h75/xel/ContaminatedGargoyle_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelContaminatedGargoyleExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75XelContaminatedGargoyleExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"stacking": "h75XelContaminatedGargoyleExpNoDistancePenalty",
+					"description": "{Sharpshooter}\nNo damage loss at long range"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelAethermancer": {
+		"name": {
+			"singular": "Aethermancer",
+			"plural": "Aethermancers"
+		},
+		"description": "Unlike their rat-like kin, Aethermancers were born from the mutation of bovine creatures: the Xel entity experimented on many species to find the best genetic stock for its future armies. Some say this is where the first minotaurs came from.",
+		"faction": "h75Xel",
+		"level": 4,
+		"cost": {
+			"gold": 230
+		},
+		"speed": 5,
+		"hitPoints": 30,
+		"attack": 12,
+		"defense": 10,
+		"damage": {
+			"min": 6,
+			"max": 8
+		},
+		"doubleWide": false,
+		"fightValue": 449,
+		"aiValue": 499,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 24
+		},
+		"upgrades": [
+			"h75XelAetherArchon"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelAccuracy": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelAccuracy",
+				"val": 0,
+				"addInfo": {
+					"kind": "accuracy"
+				},
+				"icon": "h75/abilities/h75XelAccuracy",
+				"description": "{Tracker Accuracy}\nNo range penalty when shooting Prey."
+			},
+			"h75XelXenostorm": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelXenostorm",
+				"val": 0,
+				"addInfo": {
+					"kind": "xenostorm",
+					"chance": 20,
+					"min": 3,
+					"max": 3
+				},
+				"icon": "h75/abilities/h75XelXenostorm",
+				"description": "{Xenostorm}\n20% chance each round: foes take 3×count Air."
+			},
+			"h75XelSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelSupport",
+				"val": 10,
+				"addInfo": {
+					"kind": "support"
+				},
+				"icon": "h75/abilities/h75XelSupport",
+				"description": "{Military Support}\nAllied war machines deal +10% damage."
+			}
+		},
+		"shots": 15,
+		"graphics": {
+			"animation": "h75/Aethermancer/battle.json",
+			"map": "h75/Aethermancer/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Aethermancer/map/atkL.png",
+			"mapAttackFromRight": "h75/Aethermancer/map/atkR.png",
+			"iconLarge": "h75/Aethermancer/iconLarge.png",
+			"iconSmall": "h75/Aethermancer/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 27,
+					"upperY": -72,
+					"middleX": 43,
+					"middleY": -58,
+					"lowerX": 21,
+					"lowerY": -27
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/Aethermancer.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/Aethermancer_attack",
+			"shoot": "h75/xel/Aethermancer_shoot",
+			"wince": "h75/xel/Aethermancer_wince",
+			"killed": "h75/xel/Aethermancer_killed",
+			"move": "h75/xel/Aethermancer_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelAethermancerExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelAethermancerExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h75XelAetherArchon": {
+		"name": {
+			"singular": "Aether Archon",
+			"plural": "Aether Archons"
+		},
+		"description": "Aether Archons have hastened their own evolution, filling their bodies and veins with a dangerous acid. It not only corrodes living flesh and eats away at any defense, but also damages constructs and buildings.",
+		"faction": "h75Xel",
+		"level": 4,
+		"cost": {
+			"gold": 300
+		},
+		"speed": 6,
+		"hitPoints": 40,
+		"attack": 18,
+		"defense": 11,
+		"damage": {
+			"min": 8,
+			"max": 10
+		},
+		"doubleWide": false,
+		"fightValue": 830,
+		"aiValue": 922,
+		"growth": 4,
+		"advMapAmount": {
+			"min": 10,
+			"max": 24
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"h75XelAccuracy": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelAccuracy",
+				"val": 0,
+				"addInfo": {
+					"kind": "accuracy"
+				},
+				"icon": "h75/abilities/h75XelAccuracy",
+				"description": "{Tracker Accuracy}\nNo range penalty when shooting Prey."
+			},
+			"h75XelXenostorm": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelXenostorm",
+				"val": 0,
+				"addInfo": {
+					"kind": "xenostorm",
+					"chance": 20,
+					"min": 3,
+					"max": 3
+				},
+				"icon": "h75/abilities/h75XelXenostorm",
+				"description": "{Xenostorm}\n20% chance each round: foes take 3×count Air."
+			},
+			"h75XelSupport": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelSupport",
+				"val": 10,
+				"addInfo": {
+					"kind": "support"
+				},
+				"icon": "h75/abilities/h75XelSupport",
+				"description": "{Military Support}\nAllied war machines deal +10% damage."
+			},
+			"h75XelAcid": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelAcid",
+				"val": 3,
+				"addInfo": {
+					"kind": "acid",
+					"chance": 20
+				},
+				"icon": "h75/abilities/h75XelAcid",
+				"description": "{Acid}\n20% chance on hit: Defense -3 for 2 rounds."
+			}
+		},
+		"shots": 15,
+		"graphics": {
+			"animation": "h75/AetherArchon/battle.json",
+			"map": "h75/AetherArchon/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/AetherArchon/map/atkL.png",
+			"mapAttackFromRight": "h75/AetherArchon/map/atkR.png",
+			"iconLarge": "h75/AetherArchon/iconLarge.png",
+			"iconSmall": "h75/AetherArchon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 22,
+					"upperY": -83,
+					"middleX": 43,
+					"middleY": -62,
+					"lowerX": 41,
+					"lowerY": -61
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/AetherArchon.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/AetherArchon_attack",
+			"shoot": "h75/xel/AetherArchon_shoot",
+			"wince": "h75/xel/AetherArchon_wince",
+			"killed": "h75/xel/AetherArchon_killed",
+			"move": "h75/xel/AetherArchon_move"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					4
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					0,
+					1,
+					1,
+					2,
+					2,
+					3,
+					3,
+					4,
+					4,
+					5
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelAetherArchonExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelAetherArchonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"stacking": "h75XelAetherArchonExpNoDistancePenalty",
+					"description": "{Sharpshooter}\nNo damage loss at long range"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelEmbalmed": {
+		"name": {
+			"singular": "Embalmed",
+			"plural": "Embalmed"
+		},
+		"description": "Gifted with a rare talent for Prime magic, the Embalmed can step through time and space, foresee their opponents' moves and often escape death. They have honed their killing skills like shadow assassins.",
+		"faction": "h75Xel",
+		"level": 5,
+		"cost": {
+			"gold": 510
+		},
+		"speed": 8,
+		"hitPoints": 62,
+		"attack": 13,
+		"defense": 9,
+		"damage": {
+			"min": 13,
+			"max": 18
+		},
+		"doubleWide": true,
+		"fightValue": 1278,
+		"aiValue": 1404,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 20
+		},
+		"upgrades": [
+			"h75XelPharaon"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"h75XelWalker": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelWalker",
+				"val": 50,
+				"addInfo": {
+					"kind": "walker"
+				},
+				"icon": "h75/abilities/h75XelWalker",
+				"description": "{Dimensional Walker}\nAfter moving: attack damage taken -50%."
+			},
+			"h75XelVoidHeart": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelVoidHeart",
+				"val": 0,
+				"addInfo": {
+					"kind": "voidheart",
+					"chance": 50,
+					"min": 4,
+					"max": 8
+				},
+				"icon": "h75/abilities/h75XelVoidHeart",
+				"description": "{Heart of the Void}\nMelee foe hit this round: 50% +4-8×count dmg"
+			}
+		},
+		"graphics": {
+			"animation": "h75/Embalmed/battle.json",
+			"map": "h75/Embalmed/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/Embalmed/map/atkL.png",
+			"mapAttackFromRight": "h75/Embalmed/map/atkR.png",
+			"iconLarge": "h75/Embalmed/iconLarge.png",
+			"iconSmall": "h75/Embalmed/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/Embalmed_attack",
+			"wince": "h75/xel/Embalmed_wince",
+			"killed": "h75/xel/Embalmed_killed",
+			"move": "h75/xel/Embalmed_move",
+			"startMoving": "h75/xel/Embalmed_startMoving",
+			"endMoving": "h75/xel/Embalmed_endMoving",
+			"shoot": "h75/xel/Embalmed_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelEmbalmedExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelEmbalmedExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		]
+	},
+	"h75XelPharaon": {
+		"name": {
+			"singular": "Xel Pharaon",
+			"plural": "Xel Pharaons"
+		},
+		"description": "Xel Pharaons have perfected the art of Prime magic. Besides stepping through space, they wrap themselves in a protective cloak that turns aside attacks, without even needing to concentrate.",
+		"faction": "h75Xel",
+		"level": 5,
+		"cost": {
+			"gold": 665
+		},
+		"speed": 9,
+		"hitPoints": 67,
+		"attack": 15,
+		"defense": 11,
+		"damage": {
+			"min": 13,
+			"max": 18
+		},
+		"doubleWide": true,
+		"fightValue": 1284,
+		"aiValue": 1411,
+		"growth": 3,
+		"advMapAmount": {
+			"min": 8,
+			"max": 20
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"h75XelWalker": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelWalker",
+				"val": 50,
+				"addInfo": {
+					"kind": "walker"
+				},
+				"icon": "h75/abilities/h75XelWalker",
+				"description": "{Dimensional Walker}\nAfter moving: attack damage taken -50%."
+			},
+			"h75XelVoidHeart": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelVoidHeart",
+				"val": 0,
+				"addInfo": {
+					"kind": "voidheart",
+					"chance": 50,
+					"min": 4,
+					"max": 8
+				},
+				"icon": "h75/abilities/h75XelVoidHeart",
+				"description": "{Heart of the Void}\nMelee foe hit this round: 50% +4-8×count dmg"
+			},
+			"h75XelCloak": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelCloak",
+				"val": 150,
+				"addInfo": {
+					"kind": "cloak"
+				},
+				"icon": "h75/abilities/h75XelCloak",
+				"description": "{Absorption Cloak}\nStarts with a 150 damage shield, 3 rounds."
+			}
+		},
+		"graphics": {
+			"animation": "h75/XelPharaon/battle.json",
+			"map": "h75/XelPharaon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/XelPharaon/map/atkL.png",
+			"mapAttackFromRight": "h75/XelPharaon/map/atkR.png",
+			"iconLarge": "h75/XelPharaon/iconLarge.png",
+			"iconSmall": "h75/XelPharaon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/XelPharaon_attack",
+			"wince": "h75/xel/XelPharaon_wince",
+			"killed": "h75/xel/XelPharaon_killed",
+			"move": "h75/xel/XelPharaon_move",
+			"startMoving": "h75/xel/XelPharaon_startMoving",
+			"endMoving": "h75/xel/XelPharaon_endMoving",
+			"shoot": "h75/xel/XelPharaon_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					3,
+					4,
+					4,
+					6,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					3,
+					4,
+					5,
+					6,
+					6,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					7
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelPharaonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelPharaonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75XelPharaonExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelMutantBeetle": {
+		"name": {
+			"singular": "Mutant Beetle",
+			"plural": "Mutant Beetles"
+		},
+		"description": "Mutant Beetles are among the higher life forms born of the Xel entity's mutations. At first they still ran on all fours, but over time they came to stand upright. The blindness caused by the mutation was replaced by a keen sense of smell and the ability to \"see\" radiation, which drives them into a frenzy when an enemy bears the Xel mark.",
+		"faction": "h75Xel",
+		"level": 6,
+		"cost": {
+			"gold": 945
+		},
+		"speed": 7,
+		"hitPoints": 94,
+		"attack": 17,
+		"defense": 13,
+		"damage": {
+			"min": 20,
+			"max": 24
+		},
+		"doubleWide": true,
+		"fightValue": 1731,
+		"aiValue": 2037,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"upgrades": [
+			"h75XelAlphaBeetle"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"h75XelEnrage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelEnrage",
+				"val": 0,
+				"addInfo": {
+					"kind": "enrage",
+					"chance": 30,
+					"atk": 6,
+					"dmg": 3,
+					"spd": 1
+				},
+				"icon": "h75/abilities/h75XelEnrage",
+				"description": "{Enraged}\n30% if hit: +6 Atk/+3 dmg/+1 Spd, 3 rds, max 5."
+			},
+			"h75XelPunish": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPunish",
+				"val": 0,
+				"addInfo": {
+					"kind": "punish",
+					"chance": 30,
+					"min": 9,
+					"max": 14
+				},
+				"icon": "h75/abilities/h75XelPunish",
+				"description": "{Punishment}\n30% chance on Prey: +9-14×count physical dmg."
+			}
+		},
+		"graphics": {
+			"animation": "h75/MutantBeetle/battle.json",
+			"map": "h75/MutantBeetle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/MutantBeetle/map/atkL.png",
+			"mapAttackFromRight": "h75/MutantBeetle/map/atkR.png",
+			"iconLarge": "h75/MutantBeetle/iconLarge.png",
+			"iconSmall": "h75/MutantBeetle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/MutantBeetle_attack",
+			"shoot": "h75/xel/MutantBeetle_shoot",
+			"wince": "h75/xel/MutantBeetle_wince",
+			"killed": "h75/xel/MutantBeetle_killed",
+			"move": "h75/xel/MutantBeetle_move",
+			"startMoving": "h75/xel/MutantBeetle_startMoving",
+			"endMoving": "h75/xel/MutantBeetle_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelMutantBeetleExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelMutantBeetleExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelAlphaBeetle": {
+		"name": {
+			"singular": "Alpha Beetle",
+			"plural": "Alpha Beetles"
+		},
+		"description": "The physical and mental resilience of the Alpha Beetles let the Xel entity run countless experiments to strengthen these behemoths. Their presence fills their kin with courage and their enemies with fear.",
+		"faction": "h75Xel",
+		"level": 6,
+		"cost": {
+			"gold": 1240
+		},
+		"speed": 7,
+		"hitPoints": 104,
+		"attack": 17,
+		"defense": 16,
+		"damage": {
+			"min": 22,
+			"max": 28
+		},
+		"doubleWide": true,
+		"fightValue": 1947,
+		"aiValue": 2291,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"flying": {
+				"type": "FLYING",
+				"subtype": "movementTeleporting"
+			},
+			"h75XelEnrage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelEnrage",
+				"val": 0,
+				"addInfo": {
+					"kind": "enrage",
+					"chance": 30,
+					"atk": 6,
+					"dmg": 3,
+					"spd": 1
+				},
+				"icon": "h75/abilities/h75XelEnrage",
+				"description": "{Enraged}\n30% if hit: +6 Atk/+3 dmg/+1 Spd, 3 rds, max 5."
+			},
+			"h75XelPunish": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPunish",
+				"val": 0,
+				"addInfo": {
+					"kind": "punish",
+					"chance": 30,
+					"min": 9,
+					"max": 14
+				},
+				"icon": "h75/abilities/h75XelPunish",
+				"description": "{Punishment}\n30% chance on Prey: +9-14×count physical dmg."
+			},
+			"h75XelPathogenSrc": {
+				"type": "H75_PATHOGEN_SRC_H75C",
+				"hidden": true
+			},
+			"h75XelPathogen": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPathogen",
+				"val": 7,
+				"addInfo": {
+					"debuff": 3
+				},
+				"icon": "h75/abilities/h75XelPathogen",
+				"description": "{Pathogen Field}\nAdjacent Xel +7 Atk/Def; living foes -3."
+			},
+			"cast_h75XelAbFury": {
+				"type": "SPELLCASTER",
+				"subtype": "h75XelAbFury",
+				"val": 0,
+				"icon": "h75/abilities/h75XelAbFury",
+				"description": "{Warrior Fury}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75XelAbFury": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75XelAbFury": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/AlphaBeetle/battle.json",
+			"map": "h75/AlphaBeetle/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/AlphaBeetle/map/atkL.png",
+			"mapAttackFromRight": "h75/AlphaBeetle/map/atkR.png",
+			"iconLarge": "h75/AlphaBeetle/iconLarge.png",
+			"iconSmall": "h75/AlphaBeetle/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/AlphaBeetle_attack",
+			"shoot": "h75/xel/AlphaBeetle_shoot",
+			"wince": "h75/xel/AlphaBeetle_wince",
+			"killed": "h75/xel/AlphaBeetle_killed",
+			"move": "h75/xel/AlphaBeetle_move",
+			"startMoving": "h75/xel/AlphaBeetle_startMoving",
+			"endMoving": "h75/xel/AlphaBeetle_endMoving"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelAlphaBeetleExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelAlphaBeetleExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MIND_IMMUNITY",
+					"stacking": "h75XelAlphaBeetleExpMindImmunity",
+					"description": "{Steadfast Mind}\nImmune to Mind spells"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelSwampDemon": {
+		"name": {
+			"singular": "Swamp Demon",
+			"plural": "Swamp Demons"
+		},
+		"description": "The Xel entity took control of many creatures living underground to rebuild its army. But one day, in the darkest depths, it met an ancient demon that lay there awaiting its own revenge. To this day no one knows who controls whom, but these mighty demons have joined the Xel ranks, to the misfortune of their enemies.",
+		"faction": "h75Xel",
+		"special": true,
+		"excludeFromRandomization": true,
+		"level": 6,
+		"cost": {
+			"gold": 1230,
+			"ore": 4
+		},
+		"speed": 10,
+		"hitPoints": 119,
+		"attack": 25,
+		"defense": 31,
+		"damage": {
+			"min": 22,
+			"max": 26
+		},
+		"doubleWide": true,
+		"fightValue": 2764,
+		"aiValue": 3752,
+		"growth": 2,
+		"advMapAmount": {
+			"min": 5,
+			"max": 12
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelBioplasma": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelBioplasma",
+				"val": 0,
+				"addInfo": {
+					"kind": "bioplasma",
+					"min": 3,
+					"max": 6
+				},
+				"icon": "h75/abilities/h75XelBioplasma",
+				"description": "{Bioplasma}\nLucky: foes take 3-6×count Prime; cooldown 3"
+			},
+			"h75XelPoisonSkin": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPoisonSkin",
+				"val": 10,
+				"addInfo": {
+					"kind": "poisonskin"
+				},
+				"icon": "h75/abilities/h75XelPoisonSkin",
+				"description": "{Poisoned Skin}\nMelee attackers take 10% of damage as Earth."
+			},
+			"regeneration": {
+				"type": "HP_REGENERATION",
+				"val": 20,
+				"icon": "h75/abilities/h75XelRegeneration",
+				"description": "{Regeneration}\nRegains 20 HP at round start."
+			},
+			"h75XelRegenFx": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelRegenFx",
+				"val": 0,
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h75/SwampDemon/battle.json",
+			"map": "h75/SwampDemon/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/SwampDemon/map/atkL.png",
+			"mapAttackFromRight": "h75/SwampDemon/map/atkR.png",
+			"iconLarge": "h75/SwampDemon/iconLarge.png",
+			"iconSmall": "h75/SwampDemon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/SwampDemon_attack",
+			"wince": "h75/xel/SwampDemon_wince",
+			"killed": "h75/xel/SwampDemon_killed",
+			"move": "h75/xel/SwampDemon_move",
+			"shoot": "h75/xel/SwampDemon_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					5,
+					6,
+					7,
+					8
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					8,
+					9
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelSwampDemonExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelSwampDemonExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			}
+		]
+	},
+	"h75XelMonstrosity": {
+		"name": {
+			"singular": "Xel Monstrosity",
+			"plural": "Xel Monstrosities"
+		},
+		"description": "Many enemies flee from the unnatural sight of this monstrosity long before the creatures come near them. With a horrific slither and shuffle, the creature drags itself across the battlefield, rearing to a towering height before slamming into enemy ranks like a thunderclap. Huge, block-sized fists shatter shield walls and send enemies flying through the air, while hungry jaws snap and greedily devour the shattered victims.",
+		"faction": "h75Xel",
+		"level": 7,
+		"cost": {
+			"gold": 2405,
+			"mercury": 1,
+			"gems": 2
+		},
+		"speed": 11,
+		"hitPoints": 225,
+		"attack": 18,
+		"defense": 14,
+		"damage": {
+			"min": 32,
+			"max": 48
+		},
+		"doubleWide": true,
+		"fightValue": 3448,
+		"aiValue": 4420,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"upgrades": [
+			"h75XelAbomination"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelTrackAttack": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTrackAttack",
+				"val": 4,
+				"addInfo": {
+					"kind": "attack"
+				},
+				"icon": "h75/abilities/h75XelTrackAttack",
+				"description": "{Tracker's Mark: Attack}\n+4 Attack against Prey."
+			},
+			"cast_h75XelAbSeizure": {
+				"type": "SPELLCASTER",
+				"subtype": "h75XelAbSeizure",
+				"val": 0,
+				"icon": "h75/abilities/h75XelAbSeizure",
+				"description": "{Epileptic Seizure}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75XelAbSeizure": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75XelAbSeizure": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/XelMonstrosity/battle.json",
+			"map": "h75/XelMonstrosity/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/XelMonstrosity/map/atkL.png",
+			"mapAttackFromRight": "h75/XelMonstrosity/map/atkR.png",
+			"iconLarge": "h75/XelMonstrosity/iconLarge.png",
+			"iconSmall": "h75/XelMonstrosity/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/XelMonstrosity_attack",
+			"wince": "h75/xel/XelMonstrosity_wince",
+			"killed": "h75/xel/XelMonstrosity_killed",
+			"move": "h75/xel/XelMonstrosity_move",
+			"shoot": "h75/xel/XelMonstrosity_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelMonstrosityExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelMonstrosityExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelMonstrosityExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"stacking": "h75XelMonstrosityExpBlocksRetaliation",
+					"description": "{No Retaliation}\nEnemies cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			}
+		]
+	},
+	"h75XelAbomination": {
+		"name": {
+			"singular": "Xel Abomination",
+			"plural": "Xel Abominations"
+		},
+		"description": "The abomination is a mountain of misshapen flesh that moves in a surging tide of unnatural convulsions, writhing wormlike and using its many limbs to pull and tug its vile mass forward. Various mechanical parts such as wheels, gears and fluid pumps have been implanted in the beast to ensure that it moves at optimum speed.",
+		"faction": "h75Xel",
+		"level": 7,
+		"cost": {
+			"gold": 3095,
+			"mercury": 2,
+			"gems": 2
+		},
+		"speed": 11,
+		"hitPoints": 256,
+		"attack": 21,
+		"defense": 18,
+		"damage": {
+			"min": 35,
+			"max": 50
+		},
+		"doubleWide": true,
+		"fightValue": 4490,
+		"aiValue": 5757,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelTrackAttack": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTrackAttack",
+				"val": 4,
+				"addInfo": {
+					"kind": "attack"
+				},
+				"icon": "h75/abilities/h75XelTrackAttack",
+				"description": "{Tracker's Mark: Attack}\n+4 Attack against Prey."
+			},
+			"thickSkin": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "defence",
+				"val": 7,
+				"icon": "h75/abilities/h75XelThickSkin",
+				"description": "{Thick Skin}\nDefense +7."
+			},
+			"h75XelPutrid": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelPutrid",
+				"val": 10,
+				"addInfo": {
+					"kind": "putrid",
+					"chance": 30
+				},
+				"icon": "h75/abilities/h75XelPutrid",
+				"description": "{Putrid Proliferation}\nWiped out: each Xel ally 30% chance of +10%."
+			},
+			"cast_h75XelAbSeizure2": {
+				"type": "SPELLCASTER",
+				"subtype": "h75XelAbSeizure2",
+				"val": 0,
+				"icon": "h75/abilities/h75XelAbSeizure2",
+				"description": "{Epileptic Seizure}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75XelAbSeizure2": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75XelAbSeizure2": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/XelAbomination/battle.json",
+			"map": "h75/XelAbomination/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/XelAbomination/map/atkL.png",
+			"mapAttackFromRight": "h75/XelAbomination/map/atkR.png",
+			"iconLarge": "h75/XelAbomination/iconLarge.png",
+			"iconSmall": "h75/XelAbomination/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"attack": "h75/xel/XelAbomination_attack",
+			"wince": "h75/xel/XelAbomination_wince",
+			"killed": "h75/xel/XelAbomination_killed",
+			"move": "h75/xel/XelAbomination_move",
+			"shoot": "h75/xel/XelAbomination_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelAbominationExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelAbominationExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelAbominationExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"stacking": "h75XelAbominationExpBlocksRetaliation",
+					"description": "{No Retaliation}\nEnemies cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			}
+		]
+	},
+	"h75XelScorpionGiant": {
+		"name": {
+			"singular": "Xel Giant Scorpion",
+			"plural": "Xel Giant Scorpions"
+		},
+		"description": "It is a blend of Xel giant, organic scorpion, machinery and magic. Legend says the body of a true Xel is locked inside.",
+		"faction": "h75Xel",
+		"level": 7,
+		"cost": {
+			"gold": 2405,
+			"sulfur": 1
+		},
+		"speed": 15,
+		"hitPoints": 202,
+		"attack": 18,
+		"defense": 18,
+		"damage": {
+			"min": 30,
+			"max": 35
+		},
+		"doubleWide": true,
+		"fightValue": 3494,
+		"aiValue": 4479,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"upgrades": [
+			"h75XelScorpion"
+		],
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"sharpBlades": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 25,
+				"icon": "h75/abilities/h75XelBlades",
+				"description": "{Sharp Blades}\nAttacks ignore 25% of the target's Defense."
+			},
+			"h75XelMotivate": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelMotivate",
+				"val": 1,
+				"addInfo": {
+					"kind": "morale"
+				},
+				"icon": "h75/abilities/h75XelMotivate",
+				"description": "{Motivating Strike}\nHits on Prey: Morale +1 until next round ends"
+			},
+			"shellResist": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 50,
+				"icon": "h75/abilities/h75XelShell",
+				"description": "{Protective Shell}\nImmune to status debuffs; half spell damage."
+			},
+			"xelH7MagicImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "xelH7MagicImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "any"
+				},
+				"hidden": true,
+				"description": "~"
+			}
+		},
+		"graphics": {
+			"animation": "h75/ScorpionGiant/battle.json",
+			"map": "h75/ScorpionGiant/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/ScorpionGiant/map/atkL.png",
+			"mapAttackFromRight": "h75/ScorpionGiant/map/atkR.png",
+			"iconLarge": "h75/ScorpionGiant/iconLarge.png",
+			"iconSmall": "h75/ScorpionGiant/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelScorpionGiantExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelScorpionGiantExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelScorpionGiantExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"stacking": "h75XelScorpionGiantExpBlocksRetaliation",
+					"description": "{No Retaliation}\nEnemies cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			}
+		]
+	},
+	"h75XelScorpion": {
+		"name": {
+			"singular": "Xel Scorpion",
+			"plural": "Xel Scorpions"
+		},
+		"description": "The Xel Scorpion can spray Xel enzymes on nearby creatures, driving their cells to multiply and causing mutations close to instant cloning.",
+		"faction": "h75Xel",
+		"level": 7,
+		"cost": {
+			"gold": 3095,
+			"sulfur": 2
+		},
+		"speed": 17,
+		"hitPoints": 225,
+		"attack": 18,
+		"defense": 20,
+		"damage": {
+			"min": 38,
+			"max": 42
+		},
+		"doubleWide": true,
+		"fightValue": 4323,
+		"aiValue": 5542,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"sharpBlades": {
+				"type": "ENEMY_DEFENCE_REDUCTION",
+				"val": 25,
+				"icon": "h75/abilities/h75XelBlades",
+				"description": "{Sharp Blades}\nAttacks ignore 25% of the target's Defense."
+			},
+			"h75XelMotivate": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelMotivate",
+				"val": 1,
+				"addInfo": {
+					"kind": "morale"
+				},
+				"icon": "h75/abilities/h75XelMotivate",
+				"description": "{Motivating Strike}\nHits on Prey: Morale +1 until next round ends"
+			},
+			"shellResist": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 50,
+				"icon": "h75/abilities/h75XelShell",
+				"description": "{Protective Shell}\nImmune to status debuffs; half spell damage."
+			},
+			"xelH7MagicImmunity": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "xelH7MagicImmunity",
+				"val": 0,
+				"addInfo": {
+					"school": "any"
+				},
+				"hidden": true,
+				"description": "~"
+			},
+			"h75XelProliferation": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelProliferation",
+				"val": 0,
+				"addInfo": {
+					"kind": "summon",
+					"per": 3.6
+				},
+				"icon": "h75/abilities/h75XelProliferation",
+				"description": "{Proliferation}\nSpawns 3.6×count Cocoons; burst in 3 rounds"
+			}
+		},
+		"graphics": {
+			"animation": "h75/ScorpionXel/battle.json",
+			"map": "h75/ScorpionXel/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/ScorpionXel/map/atkL.png",
+			"mapAttackFromRight": "h75/ScorpionXel/map/atkR.png",
+			"iconLarge": "h75/ScorpionXel/iconLarge.png",
+			"iconSmall": "h75/ScorpionXel/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [
+					5,
+					10,
+					15,
+					20,
+					25,
+					30,
+					35,
+					40,
+					45,
+					50
+				]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					1,
+					1,
+					2,
+					2,
+					2,
+					2,
+					3
+				]
+			},
+			{
+				"bonus": {
+					"type": "ADDITIONAL_RETALIATION",
+					"stacking": "h75XelScorpionExpAdditionalRetaliation",
+					"description": "{Nimbleness}\nExtra retaliation each round"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					1,
+					1,
+					1,
+					1,
+					1,
+					2
+				]
+			},
+			{
+				"bonus": {
+					"type": "CHARGE_IMMUNITY",
+					"stacking": "h75XelScorpionExpChargeImmunity",
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "BLOCKS_RETALIATION",
+					"stacking": "h75XelScorpionExpBlocksRetaliation",
+					"description": "{No Retaliation}\nEnemies cannot retaliate"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "MAGIC_RESISTANCE",
+					"stacking": "h75XelScorpionExpMagicResistance",
+					"description": "{Magic Resistance}\nChance to resist enemy spells"
+				},
+				"values": [
+					0,
+					0,
+					0,
+					0,
+					0,
+					10,
+					20,
+					30,
+					40,
+					50
+				]
+			}
+		]
+	},
+	"h75XelColossus": {
+		"name": {
+			"singular": "Xel Colossus",
+			"plural": "Xel Colossi"
+		},
+		"description": "The first humans enslaved by the Xel built mechanical creatures of formidable power in the image of the Xel gods. Once freed, some of them kept a trace of that knowledge and turned it to their own ends; legends say this is how the first Shantiri Titan came to be.",
+		"faction": "h75Xel",
+		"level": 8,
+		"special": true,
+		"excludeFromRandomization": true,
+		"cost": {
+			"gold": 3645,
+			"mercury": 5
+		},
+		"speed": 12,
+		"hitPoints": 261,
+		"attack": 12,
+		"defense": 25,
+		"damage": {
+			"min": 40,
+			"max": 60
+		},
+		"doubleWide": true,
+		"fightValue": 5748,
+		"aiValue": 7803,
+		"growth": 1,
+		"advMapAmount": {
+			"min": 3,
+			"max": 8
+		},
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"noMeleePenalty": {
+				"type": "NO_MELEE_PENALTY"
+			},
+			"mechanical": {
+				"type": "MECHANICAL",
+				"hidden": true
+			},
+			"nonLiving": {
+				"type": "NON_LIVING",
+				"description": "{Construct}\nImmune to poison, blind, mind and morale."
+			},
+			"mindImmunity": {
+				"type": "MIND_IMMUNITY",
+				"hidden": true
+			},
+			"cast_h75XelAbVoidShield": {
+				"type": "SPELLCASTER",
+				"subtype": "h75XelAbVoidShield",
+				"val": 0,
+				"icon": "h75/abilities/h75XelAbVoidShield",
+				"description": "{Shield of the Void}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75XelAbVoidShield": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75XelAbVoidShield": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"shots": 24,
+		"graphics": {
+			"animation": "h75/XelColossus/battle.json",
+			"map": "h75/XelColossus/map.json",
+			"mapMask": [
+				"VV",
+				"VA"
+			],
+			"mapAttackFromLeft": "h75/XelColossus/map/atkL.png",
+			"mapAttackFromRight": "h75/XelColossus/map/atkR.png",
+			"iconLarge": "h75/XelColossus/iconLarge.png",
+			"iconSmall": "h75/XelColossus/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 34,
+					"upperY": -158,
+					"middleX": 80,
+					"middleY": -135,
+					"lowerX": 64,
+					"lowerY": -115
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/XelColossus.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/XelColossus_attack",
+			"wince": "h75/xel/XelColossus_wince",
+			"killed": "h75/xel/XelColossus_killed",
+			"move": "h75/xel/XelColossus_move",
+			"shoot": "h75/xel/XelColossus_attack"
+		},
+		"stackExperience": [
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack"
+				},
+				"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]
+			},
+			{
+				"bonus": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "defence"
+				},
+				"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMin"
+				},
+				"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]
+			},
+			{
+				"bonus": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageMax"
+				},
+				"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 9]
+			},
+			{
+				"bonus": {
+					"type": "STACK_HEALTH",
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"values": [5, 10, 15, 20, 25, 30, 35, 40, 45, 45]
+			},
+			{
+				"bonus": {
+					"type": "STACKS_SPEED"
+				},
+				"values": [0, 0, 0, 1, 1, 2, 2, 2, 2, 2]
+			},
+			{
+				"bonus": {
+					"type": "SHOTS",
+					"stacking": "h75XelColossusExpShots",
+					"description": "{Ammunition}\nMore shots"
+				},
+				"values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 4]
+			},
+			{
+				"bonus": {
+					"type": "NO_WALL_PENALTY",
+					"stacking": "h75XelColossusExpNoWallPenalty",
+					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true,
+					true,
+					true
+				]
+			},
+			{
+				"bonus": {
+					"type": "NO_DISTANCE_PENALTY",
+					"stacking": "h75XelColossusExpNoDistancePenalty",
+					"description": "{Sharpshooter}\nNo damage loss at long range"
+				},
+				"values": [
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					false,
+					true,
+					true
+				]
+			}
+		]
+	},
+	"h75XelCocoon": {
+		"name": {
+			"singular": "Cocoon",
+			"plural": "Cocoons"
+		},
+		"description": "A cocoon spawned by the enzymes of the Xel Scorpion. It bursts before anything inside can take shape, splashing everything around with corrosive slime.",
+		"faction": "h75Xel",
+		"level": 1,
+		"cost": {
+			"gold": 0
+		},
+		"speed": 0,
+		"hitPoints": 10,
+		"attack": 0,
+		"defense": 0,
+		"damage": {
+			"min": 0,
+			"max": 0
+		},
+		"doubleWide": false,
+		"fightValue": 10,
+		"aiValue": 10,
+		"growth": 0,
+		"special": true,
+		"abilities": {
+			"h75Xel": {
+				"type": "H75_XEL_H75C",
+				"hidden": true
+			},
+			"h75XelTick": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelTick",
+				"hidden": true
+			},
+			"h75XelUnstable": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelUnstable",
+				"val": 5,
+				"addInfo": {
+					"kind": "unstable",
+					"rounds": 3
+				},
+				"icon": "h75/abilities/h75XelUnstable",
+				"description": "{Unstable}\nAfter 3 rounds bursts: adjacent 5×count Earth"
+			},
+			"notActive": {
+				"type": "NOT_ACTIVE",
+				"hidden": true
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/Cocoon/battle.json",
+			"iconLarge": "h75/Cocoon/iconLarge.png",
+			"iconSmall": "h75/Cocoon/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1
+		},
+		"sound": {
+			"wince": "h75/xel/Cocoon_wince",
+			"defend": "h75/xel/Cocoon_defend",
+			"killed": "h75/xel/Cocoon_killed",
+			"move": "h75/xel/Cocoon_move"
+		}
+	}
+}

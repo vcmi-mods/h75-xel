@@ -1,0 +1,1266 @@
+{
+	"h75XelCaliban": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Caliban",
+			"biography": "Caliban is the embalmer of the nest. He soaks the husks of the fallen in alchemical pools and lets the parasites take them over, making Embalmed guards that never fall. To him, death is merely a change of master.",
+			"specialty": {
+				"name": "Embalmed",
+				"tooltip": "Creature Bonus: Embalmed",
+				"description": "Increases the Attack and Defense skills of Embalmed and their upgrades by 20% for every 5 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelCaliban_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelCaliban_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelCaliban_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelCaliban_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 16,
+				"max": 33
+			},
+			{
+				"creature": "h75XelEmbalmed",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"creature": "h75XelEmbalmed"
+		},
+		"spellbook": [
+			"curse"
+		]
+	},
+	"h75XelKhorne": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Khorne",
+			"biography": "Khorne was once an archery master of a church of light. Captured by the Xel, his faith and the parasite somehow learned to live side by side. His archers tip their arrows with light that strips the blessings off their foes layer by layer.",
+			"specialty": {
+				"name": "Light Archery",
+				"tooltip": "Creature Bonus: Shooters",
+				"description": "Shooters in the armies of all your heroes dispel one random beneficial spell from each target they hit with a ranged attack."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelKhorne_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelKhorne_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelKhorne_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelKhorne_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"fanatic": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelFanatic",
+					"val": 100,
+					"hidden": true,
+					"addInfo": {
+						"kind": "fanatic"
+					},
+					"propagator": "PLAYER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					]
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"h75XelKoufor": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Koufor",
+			"biography": "Koufor is the artillery expert of the nest. He has spent half his life studying how a Scavenger should spit its acid to strike farther and truer, and has drilled them into complete firing formations. As long as Koufor stands at the rear, no enemy can form its lines in peace.",
+			"specialty": {
+				"name": "Scavengers",
+				"tooltip": "Creature Bonus: Scavengers",
+				"description": "Increases the Attack and Defense skills of Scavengers and their upgrades by 20% for every 3 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelKoufor_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelKoufor_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelKoufor_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelKoufor_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelScavenger",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 7,
+				"max": 13
+			}
+		],
+		"specialty": {
+			"creature": "h75XelScavenger"
+		},
+		"spellbook": [
+			"precision"
+		]
+	},
+	"h75XelMorskia": {
+		"class": "h75XelProphet",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Morskia",
+			"biography": "Morskia understands the winds of the deep. She knows which tunnel carries a draught and which is a dead end, and leads her troops through the underground maze without ever turning back. An army following her is always a step faster than the enemy.",
+			"specialty": {
+				"name": "Word of the Wind",
+				"tooltip": "Creature Bonus: Speed",
+				"description": "In combat, all creatures in the hero's army get +1 Speed."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelMorskia_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelMorskia_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelMorskia_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelMorskia_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"speed": {
+					"type": "STACKS_SPEED",
+					"val": 1
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"h75XelCornelius": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Cornalius",
+			"biography": "Cornalius breeds the Monstrosities, and is one of the few prophets who dares to walk into their lair. The bigger the monster, the better it obeys him; some say it is because he has left one of his own parasites inside every Monstrosity.",
+			"specialty": {
+				"name": "Xel Monstrosities",
+				"tooltip": "Creature Bonus: Xel Monstrosities",
+				"description": "Increases the Attack and Defense skills of Xel Monstrosities and their upgrades by 20% for every 7 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelCornelius_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelCornelius_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelCornelius_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelCornelius_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"creature": "h75XelMonstrosity"
+		},
+		"spellbook": [
+			"bloodlust"
+		]
+	},
+	"h75XelListeczek": {
+		"class": "h75XelProphet",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Listeczek",
+			"biography": "Listeczek has made a pact with the earth elementals: she guards the crystal clusters of the deep for them, and they fight for her. She never chants when she summons; she merely taps the ground, and the rock stands up to obey.",
+			"specialty": {
+				"name": "Earth Elemental",
+				"tooltip": "Spell Bonus: Earth Elemental",
+				"description": "Earth Elemental summons 3% more elementals per hero level. Starts with Stone Skin in the spellbook."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelListeczek_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelListeczek_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelListeczek_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelListeczek_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"power": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "earthElemental",
+					"val": 3,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"h75XelShifu": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Shifu",
+			"biography": "Shifu once led a tribe of the deep, and was the first to kneel when the Xel came. His people were not slaughtered but welcomed into the nest. In return, the tribe sends a jar of mercury from the quicksilver mines of the deep to the nest every day, and has never missed one.",
+			"specialty": {
+				"name": "+1 Mercury",
+				"tooltip": "Mercury Bonus: +1 per day",
+				"description": "Gives the kingdom an extra 1 mercury per day."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelShifu_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelShifu_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelShifu_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelShifu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"mercury": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "mercury",
+					"val": 1
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"h75XelSplinter": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Splinter",
+			"biography": "Splinter treats the mana of enemy mages as prey. His parasites can smell magic, and on the battlefield they quietly cling to the enemy's spells, making every incantation cost a little more, until the mage can no longer utter a word.",
+			"specialty": {
+				"name": "Magic Weakening",
+				"tooltip": "Spell Bonus: Enemy Spell Cost",
+				"description": "The enemy hero spends 3 more spell points on each spell cast in combat."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelSplinter_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelSplinter_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelSplinter_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelSplinter_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"drain": {
+					"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+					"val": 3
+				}
+			}
+		},
+		"spellbook": [
+			"dispel"
+		]
+	},
+	"h75XelQhuel": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Qhuel",
+			"biography": "Qhuel is a schemer of the shadows who never faces an enemy head-on. His troops always wear the thickest carapace and wait in the safest places until the foe is spent, then swarm all at once. The Xel call him dishonourable; he takes it as praise.",
+			"specialty": {
+				"name": "Armorer",
+				"tooltip": "Secondary Skill Bonus: Armorer",
+				"description": "Receives a 5% per level bonus to Armorer skill percentage."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelQhuel_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelQhuel_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelQhuel_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelQhuel_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"secondary": "armorer"
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"h75XelSrut": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Srut",
+			"biography": "Srut can make the earth itself speak. Pressing an ear to the rock, he hears footsteps miles away and the run of the ore veins. Half the tunnels of the nest were dug along the paths he heard.",
+			"specialty": {
+				"name": "Earth Magic",
+				"tooltip": "Spell Bonus: Earth Magic",
+				"description": "Increases the damage of Earth spells by 5% per hero level."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelSrut_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelSrut_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelSrut_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelSrut_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 5,
+				"max": 10
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"earth": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "earth",
+					"val": 5,
+					"updater": "TIMES_HERO_LEVEL"
+				}
+			}
+		},
+		"spellbook": [
+			"quicksand"
+		]
+	},
+	"h75XelZombie": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "The Nameless",
+			"biography": "No one remembers what this body was called in life. The Xel dragged it out of the swamp mud and woke it again. It speaks slowly and thinks slowly, but the demons of the swamp know the smell of mud on it: the Swamp Demons it calls fight more fiercely than anyone else's.",
+			"specialty": {
+				"name": "Swamp Demons",
+				"tooltip": "Creature Bonus: Swamp Demons",
+				"description": "Increases the Attack and Defense skills of Swamp Demons by 20% for every 6 levels attained. Speed +1. Knows Summon Swamp Demons from the start."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelZombie_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelZombie_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelZombie_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelZombie_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 9,
+				"max": 18
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 9,
+				"max": 18
+			}
+		],
+		"specialty": {
+			"creature": "h75XelSwampDemon",
+			"bonuses": {
+				"summonSpell": {
+					"type": "SPELL",
+					"subtype": "spell.h75XelSummonSwampDemon",
+					"val": 0
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"h75XelZurr": {
+		"class": "h75XelProphet",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Zurr",
+			"biography": "Zurr is a devotee of radiation. He lived for decades at the rim of a meteor crater, and the parasites inside him have long since fused with the poisonous glow of the stone. Nothing grows where he walks, and even the armour of his enemies slowly rusts through.",
+			"specialty": {
+				"name": "Fallout",
+				"tooltip": "Special Bonus: Fallout",
+				"description": "At the start of each round, all enemy units take Earth damage: 5 + hero level for small units, 10 + 2 × hero level for large units."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelZurr_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelZurr_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelZurr_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelZurr_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 23,
+				"max": 46
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"fallout": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelFallout",
+					"val": 1,
+					"hidden": true,
+					"limiters": [
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SIEGE_WEAPON"
+						}
+					]
+				},
+				"heroLevel": {
+					"type": "H75_HERO_LEVEL_H75C",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL",
+					"hidden": true
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"h75XelCrilk": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Crilk",
+			"biography": "Crilk grew up in the deepest hatcheries of the mines, falling asleep to the sound of hatching eggs. Other foremen drive their workers with the whip; he relies on patience, and can tell by touching a shell which clutch needs warmth and which needs ore slag. The largest scorpion eggs of the nest are left in his care, and the Giant Scorpions he hatches have harder shells and deadlier stings.",
+			"specialty": {
+				"name": "Xel Giant Scorpions",
+				"tooltip": "Creature Bonus: Xel Giant Scorpions",
+				"description": "Increases the Attack and Defense skills of Xel Giant Scorpions and their upgrades by 20% for every 7 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelCrilk_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelCrilk_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelCrilk_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelCrilk_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "logistics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 6,
+				"max": 11
+			}
+		],
+		"specialty": {
+			"creature": "h75XelScorpionGiant"
+		}
+	},
+	"h75XelDravenLeander": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Draven Leander",
+			"biography": "Draven Leander was a mercenary who reaped souls for bounty. Infested by the Xel, he forgot his homeland, his name and his oaths, but never his love of gold. Every day he brings another bag of coins to the treasury of the nest, and no one knows where it comes from.",
+			"specialty": {
+				"name": "+350 Gold",
+				"tooltip": "Gold Bonus: +350 per day",
+				"description": "Gives the kingdom an extra 350 gold per day."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelDravenLeander_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelDravenLeander_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelDravenLeander_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelDravenLeander_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "logistics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "h75XelScavenger",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gold": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gold",
+					"val": 350
+				}
+			}
+		}
+	},
+	"h75XelOtziack": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Otziack",
+			"biography": "Otziack is a guide who knows every tunnel. He carries a map of the whole underground in his head, and remembers clearly where the rock has fallen, where the water pools and where the shortcuts lie. With him leading, the Xel armies always arrive before the enemy.",
+			"specialty": {
+				"name": "Strategic Mobility",
+				"tooltip": "Bonus: Movement",
+				"description": "All your heroes get +300 movement points on land."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelOtziack_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelOtziack_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelOtziack_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelOtziack_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "logistics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 23,
+				"max": 46
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"move": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementLand",
+					"val": 300,
+					"propagator": "PLAYER"
+				}
+			}
+		}
+	},
+	"h75XelWatchdog": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Azrak",
+			"biography": "Azrak is the oldest of the Xel trackers, and no one knows how many years ago he was infested. His nose can pick out a scent left in a tunnel three days earlier; dwarven miners, lost caravans and runaway slaves have never escaped him. The young trackers call him \"the Watchdog\", a name he wears with pride.",
+			"specialty": {
+				"name": "Logistics",
+				"tooltip": "Secondary Skill Bonus: Logistics",
+				"description": "Receives a 5% per level bonus to Logistics skill percentage."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelWatchdog_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelWatchdog_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelWatchdog_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelWatchdog_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "logistics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelScavenger",
+				"min": 7,
+				"max": 13
+			},
+			{
+				"creature": "h75XelToxicGargoyle",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"secondary": "logistics"
+		}
+	},
+	"h75XelCernunnos": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Cernunnos",
+			"biography": "Cernunnos once guarded the roads of an underground tribe; infested, he became a Xel general. He holds every mine tunnel as if it were a city wall, and under his command the Mine Soldiers form wall after wall of chitin: the deeper the enemy digs, the more hopelessly it is trapped.",
+			"specialty": {
+				"name": "Mine Soldiers",
+				"tooltip": "Creature Bonus: Mine Soldiers",
+				"description": "Increases the Attack and Defense skills of Mine Soldiers and their upgrades by 20% for every 2 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelCernunnos_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelCernunnos_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelCernunnos_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelCernunnos_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"creature": "h75XelMineSoldier"
+		}
+	},
+	"h75XelEste": {
+		"class": "h75XelWarrior",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Este",
+			"biography": "Este is the youngest of the Aether Archons, and the most dangerous. She can gather the stray threads of aether in the deep into a blade, and the Aethermancers grow especially hungry at her side. The elders both rely on her and watch her closely, for there is ambition in the way she looks at the Heart of the nest.",
+			"specialty": {
+				"name": "Aethermancers",
+				"tooltip": "Creature Bonus: Aethermancers",
+				"description": "Increases the Attack and Defense skills of Aethermancers and their upgrades by 20% for every 4 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelEste_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelEste_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelEste_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelEste_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 18,
+				"max": 36
+			},
+			{
+				"creature": "h75XelAethermancer",
+				"min": 1,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "h75XelAethermancer"
+		}
+	},
+	"h75XelMaki": {
+		"class": "h75XelWarrior",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Maki",
+			"biography": "Maki tends the Gargoyles of the nest. She noticed that the more slag a Gargoyle swallows, the fiercer the venom it spits, so she moved an entire slag yard into the nest. Now her Toxic Gargoyles fly faster, and their venom is fiercer than anywhere else.",
+			"specialty": {
+				"name": "Toxic Gargoyles",
+				"tooltip": "Creature Bonus: Toxic Gargoyles",
+				"description": "Increases the Attack and Defense skills of Toxic Gargoyles and their upgrades by 20% for every 3 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelMaki_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelMaki_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelMaki_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelMaki_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelScavenger",
+				"min": 5,
+				"max": 11
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 13
+			}
+		],
+		"specialty": {
+			"creature": "h75XelToxicGargoyle"
+		}
+	},
+	"h75XelShakroon": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Shakroon",
+			"biography": "Shakroon spent ten years conquering seven tribes of the deep. He does not slay those who surrender; instead he makes them send their finest beasts of burden to the nest each year, to be remade by the parasites. The tribes still pay their tribute, and the Mutant Beetles that crawl out of his nest are stronger than any others.",
+			"specialty": {
+				"name": "Mutant Beetles",
+				"tooltip": "Creature Bonus: Mutant Beetles",
+				"description": "Increases the Attack and Defense skills of Mutant Beetles and their upgrades by 20% for every 6 levels attained. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelShakroon_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelShakroon_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelShakroon_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelShakroon_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelAethermancer",
+				"min": 1,
+				"max": 2
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 7,
+				"max": 15
+			}
+		],
+		"specialty": {
+			"creature": "h75XelMutantBeetle"
+		}
+	},
+	"h75XelDaryus": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Daryus",
+			"biography": "Daryus was one of the first tribal chiefs to be infested. The parasite did not erase his memories; it made his hunting skills ten times sharper. He still leads the Creeping Trackers on the hunt, just as he once led the hunters of his tribe.",
+			"specialty": {
+				"name": "Creeping Trackers",
+				"tooltip": "Creature Bonus: Creeping Trackers",
+				"description": "Increases the Attack and Defense skills of Creeping Trackers and their upgrades by 10% for every level. Speed +1."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelDaryus_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelDaryus_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelDaryus_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelDaryus_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 14,
+				"max": 30
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 4,
+				"max": 8
+			}
+		],
+		"specialty": {
+			"creature": "h75XelCreepingTracker",
+			"stepSize": 10
+		}
+	},
+	"h75XelJubi": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Jubi",
+			"biography": "Jubi crawled out as the only survivor of a battle in which his whole army fell. Ever since, each time his troops see a comrade go down they become tougher. Enemies who hope to wear them down bit by bit usually break first.",
+			"specialty": {
+				"name": "Survivalist",
+				"tooltip": "Creature Bonus: Health",
+				"description": "When an allied stack is destroyed, the other stacks get +15% Health until the end of the next round (does not stack; another loss restarts the timer)."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelJubi_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelJubi_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelJubi_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelJubi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"survivor": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "h75XelSurvivor",
+					"val": 15,
+					"hidden": true,
+					"addInfo": {
+						"kind": "survivor"
+					}
+				}
+			}
+		}
+	},
+	"h75XelLordGraa": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Lord Graa",
+			"biography": "Lord Graa is the mightiest Xel warrior, his carapace thicker than a city gate. He believes in one tactic only: crush everything head-on. Many have laughed at his simple mind, but they were never the ones laughing at the end of the battle. A Wormor always crouches behind him; when a wall stands in the way, he lets it blast the wall first.",
+			"specialty": {
+				"name": "Wormor",
+				"tooltip": "Creature Bonus: Wormor",
+				"description": "Starts with a Wormor. +20% Attack and Defense of the Wormor for every 5 levels."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelLordGraa_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelLordGraa_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelLordGraa_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelLordGraa_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "artillery",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelScavenger",
+				"min": 5,
+				"max": 11
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 13
+			},
+			{
+				"creature": "h75XelWormor",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"creature": "h75XelWormor",
+			"creatureLevel": 5
+		}
+	},
+	"h75XelTheGreyOne": {
+		"class": "h75XelWarrior",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Grey One",
+			"biography": "No one has seen the face under the Grey One's hood, and no one knows where he came from. He never gives orders; he only stands among the archers murmuring prayers, yet while he is there they grow fanatical, shooting harder and knowing no fear.",
+			"specialty": {
+				"name": "Fanaticism",
+				"tooltip": "Creature Bonus: Shooters",
+				"description": "Shooters in the hero's army get +1 Morale and +2 Attack."
+			}
+		},
+		"images": {
+			"large": "h75/xel/heroes/portrait/h75XelTheGreyOne_large.png",
+			"small": "h75/xel/heroes/portrait/h75XelTheGreyOne_small.png",
+			"specialtyLarge": "h75/xel/heroes/specialty/h75XelTheGreyOne_large.png",
+			"specialtySmall": "h75/xel/heroes/specialty/h75XelTheGreyOne_small.png"
+		},
+		"skills": [
+			{
+				"skill": "h75XelMutagenesis",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "h75XelCreepingTracker",
+				"min": 12,
+				"max": 24
+			},
+			{
+				"creature": "h75XelMineSoldier",
+				"min": 6,
+				"max": 12
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"morale": {
+					"type": "MORALE",
+					"val": 1,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					]
+				},
+				"attack": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 2,
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					]
+				}
+			}
+		}
+	}
+}

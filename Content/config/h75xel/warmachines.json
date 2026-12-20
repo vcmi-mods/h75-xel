@@ -1,0 +1,310 @@
+{
+	"h75XelSealstone": {
+		"name": {
+			"singular": "Sealstone",
+			"plural": "Sealstones"
+		},
+		"description": "The Sealstones date back to the age when the Sur guarded Mondaral: they used them to send messages over great distances and as beacons to teleport to. In time they fell out of use and stood in the wilds as mere monuments, until the night the Xel entity awoke and a great storm swept the world. The stones lit up on their own, and Xel radiation turned them into fearsome weapons.\n\nWar machine whose damage grows with the hero's Attack. Its shots afflict the target with a random harmful effect; at the start of round 3 it releases an Overload that afflicts every enemy stack. With Artillery the hero aims it himself.",
+		"faction": "h75Xel",
+		"level": 5,
+		"special": true,
+		"cost": {
+			"gold": 2000
+		},
+		"speed": 0,
+		"hitPoints": 300,
+		"attack": 10,
+		"defense": 12,
+		"damage": {
+			"min": 2,
+			"max": 3
+		},
+		"shots": 24,
+		"doubleWide": false,
+		"growth": 0,
+		"aiValue": 700,
+		"fightValue": 650,
+		"abilities": {
+			"warMachine": {
+				"type": "SIEGE_WEAPON",
+				"val": 0
+			},
+			"shooter": {
+				"type": "SHOOTER",
+				"val": 0
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"val": 0
+			},
+			"blocksRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"val": 0,
+				"hidden": true
+			},
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"val": 0,
+				"hidden": true
+			},
+			"heroAttackDamage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ballistaDamage",
+				"val": 5
+			},
+			"xel": {
+				"type": "H75_XEL_H75C",
+				"val": 0,
+				"hidden": true
+			},
+			"sealstone": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "h75XelSealstone",
+				"val": 0,
+				"addInfo": {
+					"charge": 2
+				},
+				"icon": "h75/abilities/h75XelSealstone",
+				"description": "{Mark of Doom / Overload}\nShots debuff; on round 3 debuffs all enemies"
+			}
+		},
+		"graphics": {
+			"animation": "h75/sealstone/battle.json",
+			"map": "h75/sealstone/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"iconLarge": "h75/sealstone/iconLarge.png",
+			"iconSmall": "h75/sealstone/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"attackClimaxFrame": 7,
+				"ray": [
+					{
+						"start": [
+							60,
+							90,
+							255,
+							255
+						],
+						"end": [
+							140,
+							70,
+							255,
+							64
+						]
+					},
+					{
+						"start": [
+							110,
+							150,
+							255,
+							255
+						],
+						"end": [
+							170,
+							110,
+							255,
+							128
+						]
+					},
+					{
+						"start": [
+							220,
+							235,
+							255,
+							255
+						],
+						"end": [
+							215,
+							190,
+							255,
+							255
+						]
+					},
+					{
+						"start": [
+							110,
+							150,
+							255,
+							255
+						],
+						"end": [
+							170,
+							110,
+							255,
+							128
+						]
+					},
+					{
+						"start": [
+							60,
+							90,
+							255,
+							255
+						],
+						"end": [
+							140,
+							70,
+							255,
+							64
+						]
+					}
+				],
+				"offset": {
+					"upperX": 31,
+					"upperY": -112,
+					"middleX": 48,
+					"middleY": -87,
+					"lowerX": 45,
+					"lowerY": -76
+				}
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/sealstone_attack",
+			"shoot": "h75/xel/sealstone_shoot",
+			"killed": "h75/xel/sealstone_killed",
+			"wince": "BALLWNCE.wav"
+		}
+	},
+	"h75XelWormor": {
+		"name": {
+			"singular": "Wormor",
+			"plural": "Wormors"
+		},
+		"description": "Wormors are astral worms the Xel summoned to Mondaral once they regained their full power. They focus their energy into powerful blasts that batter town walls, though they are far less accurate against moving targets. When a Wormor gives up its body it sinks into the rift it tore open, and regrows in time for the next battle.\n\nWar machine that takes the First Aid Tent slot. Its damage grows with the hero's Attack. Once per battle, Astral Sacrifice: the Wormor leaves the battle and heals and resurrects allies; it returns for the next battle. With Artillery the hero aims it himself, and only then can it shoot walls and towers and use Astral Sacrifice; on auto-fire it shoots only creatures.",
+		"faction": "h75Xel",
+		"level": 5,
+		"special": true,
+		"cost": {
+			"gold": 1500
+		},
+		"speed": 0,
+		"hitPoints": 400,
+		"attack": 6,
+		"defense": 10,
+		"damage": {
+			"min": 1,
+			"max": 2
+		},
+		"shots": 16,
+		"doubleWide": false,
+		"growth": 0,
+		"aiValue": 650,
+		"fightValue": 600,
+		"abilities": {
+			"cpuControlled": {
+				"type": "CPU_CONTROLLED",
+				"val": 0,
+				"hidden": true
+			},
+			"warMachine": {
+				"type": "SIEGE_WEAPON",
+				"val": 0
+			},
+			"shooter": {
+				"type": "SHOOTER",
+				"val": 0
+			},
+			"noRetaliation": {
+				"type": "NO_RETALIATION",
+				"val": 0
+			},
+			"blocksRangedRetaliation": {
+				"type": "BLOCKS_RANGED_RETALIATION",
+				"val": 0,
+				"hidden": true
+			},
+			"catapult": {
+				"type": "CATAPULT",
+				"subtype": "catapultShot"
+			},
+			"heroAttackDamage": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "ballistaDamage",
+				"val": 5
+			},
+			"xel": {
+				"type": "H75_XEL_H75C",
+				"val": 0,
+				"hidden": true
+			},
+			"cast_h75XelAbSacrifice": {
+				"type": "SPELLCASTER",
+				"subtype": "h75XelAbSacrifice",
+				"val": 0,
+				"icon": "h75/abilities/h75XelAbSacrifice",
+				"description": "{Astral Sacrifice}\nOnce per battle; see the cast panel"
+			},
+			"casts_h75XelAbSacrifice": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"noDefault_h75XelAbSacrifice": {
+				"type": "NO_SPELLCAST_BY_DEFAULT",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"animation": "h75/wormor/battle.json",
+			"map": "h75/wormor/map.json",
+			"mapMask": [
+				"VA"
+			],
+			"iconLarge": "h75/wormor/iconLarge.png",
+			"iconSmall": "h75/wormor/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/wormor.json",
+				"offset": {
+					"upperX": 48,
+					"upperY": -125,
+					"middleX": 63,
+					"middleY": -126,
+					"lowerX": 62,
+					"lowerY": -121
+				}
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/wormor_attack",
+			"shoot": "h75/xel/wormor_shoot",
+			"wince": "h75/xel/wormor_wince",
+			"killed": "h75/xel/wormor_killed"
+		}
+	}
+}

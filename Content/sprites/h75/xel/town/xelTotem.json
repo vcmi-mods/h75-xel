@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelTotem_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelTotem_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelTotem_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelTotem_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelTotem_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelTotem_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelTotem_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelTotem_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelTotem_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelTotem_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelTotem_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelTotem_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelTotem_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelTotem_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelTotem_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelTotem_15.png"
+		}
+	]
+}

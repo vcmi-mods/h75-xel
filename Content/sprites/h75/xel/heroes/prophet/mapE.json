@@ -1,0 +1,11 @@
+{
+	"basepath": "h75/xel/heroes/prophet/mapE/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"g00_00.png"
+			]
+		}
+	]
+}

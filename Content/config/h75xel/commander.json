@@ -1,0 +1,88 @@
+{
+	"h75XelCommander": {
+		"name": {
+			"singular": "Grey Seer",
+			"plural": "Grey Seers"
+		},
+		"description": "The Grey Seer is the commander of Xel heroes, wrapped in a rotting robe and leaning on a staff studded with warpstone. It speaks for the Xel entity, weakens foes with plague and warp-energy, and calls rat swarms out of the cracks to guard its master.",
+		"faction": "h75Xel",
+		"level": 0,
+		"special": true,
+		"excludeFromRandomization": true,
+		"cost": {
+			"gold": 550
+		},
+		"speed": 5,
+		"hitPoints": 50,
+		"attack": 5,
+		"defense": 5,
+		"damage": {
+			"min": 8,
+			"max": 16
+		},
+		"doubleWide": false,
+		"fightValue": 810,
+		"aiValue": 866,
+		"growth": 1,
+		"shots": 0,
+		"graphics": {
+			"animation": "h75/XelSeer/battle.json",
+			"iconLarge": "h75/XelSeer/iconLarge.png",
+			"iconSmall": "h75/XelSeer/iconSmall.png",
+			"animationTime": {
+				"walk": 1,
+				"attack": 1,
+				"idle": 10
+			},
+			"timeBetweenFidgets": 1,
+			"missile": {
+				"frameAngles": [
+					90,
+					60,
+					45,
+					30,
+					0,
+					-30,
+					-45,
+					-60,
+					-90
+				],
+				"offset": {
+					"upperX": 135,
+					"upperY": -132,
+					"middleX": 195,
+					"middleY": -80,
+					"lowerX": 99,
+					"lowerY": -15
+				},
+				"attackClimaxFrame": 7,
+				"projectile": "h75/projectiles/XelSeer.json"
+			}
+		},
+		"sound": {
+			"attack": "h75/xel/Screamer_attack",
+			"shoot": "h75/xel/Aethermancer_shoot",
+			"wince": "h75/xel/Screamer_wince",
+			"killed": "h75/xel/Screamer_killed",
+			"move": "h75/xel/CreepingTracker_move"
+		},
+		"abilities": {
+			"shooter": {
+				"type": "SHOOTER"
+			},
+			"castsAmount": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"spellpower": {
+				"type": "CREATURE_SPELL_POWER",
+				"val": 100
+			},
+			"canCast": {
+				"type": "SPELLCASTER",
+				"subtype": "weakness",
+				"val": 3
+			}
+		}
+	}
+}

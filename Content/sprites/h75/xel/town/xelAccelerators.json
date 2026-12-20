@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelAccelerators_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelAccelerators_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelAccelerators_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelAccelerators_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelAccelerators_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelAccelerators_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelAccelerators_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelAccelerators_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelAccelerators_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelAccelerators_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelAccelerators_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelAccelerators_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelAccelerators_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelAccelerators_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelAccelerators_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelAccelerators_15.png"
+		}
+	]
+}

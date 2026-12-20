@@ -1,0 +1,230 @@
+{
+	"core:artillery": {
+		"base": {
+			"effects": {
+				"h75XelSealstoneChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h75XelSealstone",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelSealstonePower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h75XelSealstone",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelSealstoneAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelSealstone",
+							"includeUpgrades": true
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelSealstoneManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h75XelSealstone",
+					"val": 100
+				},
+				"comboArtilleryArcheryH75Xel": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 5,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype": "damageTypeRanged",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "archery"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelSealstone",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboArtilleryBallisticsH75Xel": {
+					"type": "ADDITIONAL_ATTACK",
+					"val": 1,
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "CATAPULT_EXTRA_SHOTS",
+							"bonusSubtype": "catapultShot",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "ballistics"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelSealstone",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboArtilleryArcheryH75XelWormor": {
+					"type": "CREATURE_DAMAGE",
+					"subtype": "creatureDamageBoth",
+					"val": 5,
+					"valueType": "ADDITIVE_VALUE",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "PERCENTAGE_DAMAGE_BOOST",
+							"bonusSubtype": "damageTypeRanged",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "archery"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelWormor",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"comboArtilleryBallisticsH75XelWormor": {
+					"type": "ADDITIONAL_ATTACK",
+					"val": 1,
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "CATAPULT_EXTRA_SHOTS",
+							"bonusSubtype": "catapultShot",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "ballistics"
+						},
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelWormor",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"h75XelSealstoneDamageCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"valueType": "AT_MOST",
+					"val": 40,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelSealstone",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"h75XelWormorManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "h75XelWormor",
+					"val": 100
+				},
+				"h75XelWormorChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "h75XelWormor",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelWormorPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "h75XelWormor",
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelWormorAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelWormor",
+							"includeUpgrades": true
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"h75XelWormorDamageCapArt": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"valueType": "AT_MOST",
+					"val": 40,
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "h75XelWormor",
+							"includeUpgrades": true
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"effects": {
+				"h75XelSealstoneChance": {
+					"val": 50
+				},
+				"h75XelSealstonePower": {
+					"val": 100
+				},
+				"h75XelSealstoneAttacks": {
+					"val": 0
+				},
+				"h75XelWormorChance": {
+					"val": 50
+				},
+				"h75XelWormorPower": {
+					"val": 100
+				},
+				"h75XelWormorAttacks": {
+					"val": 0
+				}
+			}
+		},
+		"advanced": {
+			"effects": {
+				"h75XelSealstoneChance": {
+					"val": 75
+				},
+				"h75XelSealstonePower": {
+					"val": 100
+				},
+				"h75XelSealstoneAttacks": {
+					"val": 1
+				},
+				"h75XelWormorChance": {
+					"val": 75
+				},
+				"h75XelWormorPower": {
+					"val": 100
+				},
+				"h75XelWormorAttacks": {
+					"val": 1
+				}
+			}
+		},
+		"expert": {
+			"effects": {
+				"h75XelSealstoneChance": {
+					"val": 100
+				},
+				"h75XelSealstonePower": {
+					"val": 150
+				},
+				"h75XelSealstoneAttacks": {
+					"val": 1
+				},
+				"h75XelWormorChance": {
+					"val": 100
+				},
+				"h75XelWormorPower": {
+					"val": 150
+				},
+				"h75XelWormorAttacks": {
+					"val": 1
+				}
+			}
+		}
+	}
+}

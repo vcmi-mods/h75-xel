@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelArcaneGenerator_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelArcaneGenerator_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelArcaneGenerator_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelArcaneGenerator_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelArcaneGenerator_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelArcaneGenerator_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelArcaneGenerator_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelArcaneGenerator_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelArcaneGenerator_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelArcaneGenerator_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelArcaneGenerator_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelArcaneGenerator_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelArcaneGenerator_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelArcaneGenerator_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelArcaneGenerator_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelArcaneGenerator_15.png"
+		}
+	]
+}

@@ -1,0 +1,2039 @@
+{
+	"h75Xel": {
+		"name": "Xel",
+		"description": "{Xel}\nAlignment: Evil, Chaotic\nNative terrain: Spoiled Land\nLocation: Ashan - beneath Mondaral\nLong ago a meteorite fell on Ashan, carrying a parasite of rare intelligence. It survives and breeds inside hosts, and the first human it controlled was called Pa'Raktos. The creatures it bred were too aggressive; after coming close to extinction more than once, the parasite hid underground and reshaped the creatures of the depths into soldiers, sentinels and monsters. The night of the great storm woke it, and the Xel nests now creep closer to the surface, layer by layer.",
+		"alignment": "evil",
+		"boat": "boatH75Xel",
+		"puzzleMap": {
+			"prefix": "h75/xel/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 38,
+					"index": 3
+				},
+				{
+					"x": 7,
+					"y": 8,
+					"index": 2
+				},
+				{
+					"x": 50,
+					"y": 46,
+					"index": 16
+				},
+				{
+					"x": 58,
+					"y": 8,
+					"index": 8
+				},
+				{
+					"x": 157,
+					"y": 11,
+					"index": 22
+				},
+				{
+					"x": 209,
+					"y": 24,
+					"index": 30
+				},
+				{
+					"x": 291,
+					"y": 8,
+					"index": 21
+				},
+				{
+					"x": 398,
+					"y": 8,
+					"index": 18
+				},
+				{
+					"x": 439,
+					"y": 8,
+					"index": 9
+				},
+				{
+					"x": 510,
+					"y": 8,
+					"index": 1
+				},
+				{
+					"x": 47,
+					"y": 112,
+					"index": 27
+				},
+				{
+					"x": 127,
+					"y": 86,
+					"index": 35
+				},
+				{
+					"x": 185,
+					"y": 15,
+					"index": 40
+				},
+				{
+					"x": 373,
+					"y": 88,
+					"index": 32
+				},
+				{
+					"x": 468,
+					"y": 65,
+					"index": 11
+				},
+				{
+					"x": 494,
+					"y": 131,
+					"index": 12
+				},
+				{
+					"x": 7,
+					"y": 114,
+					"index": 13
+				},
+				{
+					"x": 144,
+					"y": 218,
+					"index": 43
+				},
+				{
+					"x": 247,
+					"y": 111,
+					"index": 45
+				},
+				{
+					"x": 341,
+					"y": 208,
+					"index": 44
+				},
+				{
+					"x": 433,
+					"y": 197,
+					"index": 34
+				},
+				{
+					"x": 7,
+					"y": 249,
+					"index": 17
+				},
+				{
+					"x": 33,
+					"y": 221,
+					"index": 29
+				},
+				{
+					"x": 133,
+					"y": 245,
+					"index": 41
+				},
+				{
+					"x": 187,
+					"y": 271,
+					"index": 46
+				},
+				{
+					"x": 261,
+					"y": 303,
+					"index": 47
+				},
+				{
+					"x": 292,
+					"y": 268,
+					"index": 48
+				},
+				{
+					"x": 312,
+					"y": 294,
+					"index": 42
+				},
+				{
+					"x": 414,
+					"y": 252,
+					"index": 38
+				},
+				{
+					"x": 455,
+					"y": 329,
+					"index": 24
+				},
+				{
+					"x": 501,
+					"y": 179,
+					"index": 19
+				},
+				{
+					"x": 7,
+					"y": 363,
+					"index": 15
+				},
+				{
+					"x": 7,
+					"y": 381,
+					"index": 20
+				},
+				{
+					"x": 111,
+					"y": 341,
+					"index": 33
+				},
+				{
+					"x": 170,
+					"y": 376,
+					"index": 39
+				},
+				{
+					"x": 153,
+					"y": 362,
+					"index": 36
+				},
+				{
+					"x": 320,
+					"y": 374,
+					"index": 37
+				},
+				{
+					"x": 409,
+					"y": 358,
+					"index": 31
+				},
+				{
+					"x": 435,
+					"y": 388,
+					"index": 25
+				},
+				{
+					"x": 473,
+					"y": 361,
+					"index": 10
+				},
+				{
+					"x": 7,
+					"y": 465,
+					"index": 6
+				},
+				{
+					"x": 18,
+					"y": 497,
+					"index": 4
+				},
+				{
+					"x": 90,
+					"y": 500,
+					"index": 14
+				},
+				{
+					"x": 232,
+					"y": 449,
+					"index": 28
+				},
+				{
+					"x": 299,
+					"y": 433,
+					"index": 26
+				},
+				{
+					"x": 383,
+					"y": 422,
+					"index": 23
+				},
+				{
+					"x": 440,
+					"y": 497,
+					"index": 7
+				},
+				{
+					"x": 464,
+					"y": 411,
+					"index": 5
+				}
+			]
+		},
+		"nativeTerrain": [
+			"subterra"
+		],
+		"creatureBackground": {
+			"120px": "h75/xel/town/crbkg120.png",
+			"130px": "h75/xel/town/crbkg130.png"
+		},
+		"town": {
+			"names": [
+				"Crater Nest",
+				"Black Abyss",
+				"Rift Pit",
+				"Miasma Mine",
+				"Brood Mother Hollow",
+				"Rotting Marsh",
+				"Dark Vein",
+				"Echo Cavern",
+				"Acid Pool",
+				"Spore Grotto",
+				"Crawling Deep",
+				"Carapace City",
+				"Radiation Vale",
+				"Bonedust Pit",
+				"Void Well",
+				"Flesh Workshop"
+			],
+			"creatures": [
+				[
+					"h75XelCreepingTracker",
+					"h75XelScreamer"
+				],
+				[
+					"h75XelMineSoldier",
+					"h75XelMineSentinel"
+				],
+				[
+					"h75XelScavenger",
+					"h75XelIronChewer",
+					"h75XelToxicGargoyle",
+					"h75XelContaminatedGargoyle"
+				],
+				[
+					"h75XelAethermancer",
+					"h75XelAetherArchon"
+				],
+				[
+					"h75XelEmbalmed",
+					"h75XelPharaon"
+				],
+				[
+					"h75XelMutantBeetle",
+					"h75XelAlphaBeetle"
+				],
+				[
+					"h75XelMonstrosity",
+					"h75XelAbomination",
+					"h75XelScorpionGiant",
+					"h75XelScorpion"
+				]
+			],
+			"horde": [
+				0,
+				1
+			],
+			"primaryResource": "mercury",
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "castleMoat",
+			"hallSlots": [
+				[
+					["villageHall", "tavern", "blacksmith", "marketplace", "townHall", "resourceSilo", "cityHall", "special4", "extraTownHall", "extraCityHall", "capitol", "horde2Upgr5"],
+					["fort", "mageGuild1", "citadel", "mageGuild2", "mageGuild3", "castle", "special1", "horde2Upgr4", "mageGuild4", "mageGuild5"],
+					["extraCapitol"],
+					["horde1Upgr2"]
+				],
+				[
+					["horde1"],
+					["horde2"],
+					["special2"],
+					["special3"]
+				],
+				[
+					["horde1Upgr5"],
+					["horde2Upgr2"],
+					["dwellingLvl1", "dwellingUpLvl1"],
+					["dwellingLvl2", "dwellingUpLvl2"]
+				],
+				[
+					["dwellingLvl3", "dwellingUpLvl3", "horde1Upgr3"],
+					["dwellingUp2Lvl3", "dwellingUp3Lvl3", "horde1Upgr4"],
+					["dwellingLvl4", "dwellingUpLvl4"],
+					["dwellingLvl5", "dwellingUpLvl5"]
+				],
+				[
+					["dwellingLvl6", "dwellingUpLvl6", "horde2Upgr3"],
+					["dwellingLvl7", "dwellingUpLvl7"],
+					["dwellingUp2Lvl7", "dwellingUp3Lvl7"],
+					["horde1Upgr"]
+				]
+			],
+			"buildings": {
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall allows you to purchase town buildings and provides you with 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall allows you to purchase town buildings and provides you with 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall allows you to purchase town buildings and provides you with 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"tavern_thieves": {
+					"name": "Thieves Guild",
+					"description": "The Thieves Guild behind the Tavern appears automatically once the Tavern is built. To hear rumours about your rivals, click the Tavern.",
+					"requires": [
+						"tavern"
+					],
+					"mode": "auto",
+					"id": 160
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides you with 4000 gold per day. You may own only one Capitol.",
+					"cost": {
+						"gold": 10000,
+						"ore": 10,
+						"wood": 10
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort provides your town with walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases the base growth of creatures by 50% and strengthens the town's defenses.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds two arrow towers to the town's defenses and doubles the base growth of creatures.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern increases the morale of the garrison; you can also recruit heroes and gather news of your rivals there.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace allows you to trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides you with 1 extra mercury per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"requires": [
+						"marketplace"
+					],
+					"produce": {
+						"mercury": 1
+					}
+				},
+				"mageGuild1": {
+					"name": "Mage Guild Level 1",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					}
+				},
+				"mageGuild2": {
+					"name": "Mage Guild Level 2",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					}
+				},
+				"mageGuild3": {
+					"name": "Mage Guild Level 3",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					}
+				},
+				"mageGuild4": {
+					"name": "Mage Guild Level 4",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					}
+				},
+				"mageGuild5": {
+					"name": "Mage Guild Level 5",
+					"description": "Visiting heroes can learn the spells in the Mage Guild.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					}
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith provides your army with Sealstones.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"warMachine": "h75XelSealstoneArt"
+				},
+				"special1": {
+					"name": "Storm Generator",
+					"description": "While defending the town, the garrison and its hero get +2 Attack and +3 Defense.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"mercury": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"citadel"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "attack",
+							"val": 2,
+							"propagator": "TOWN_AND_VISITOR"
+						},
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "defence",
+							"val": 3,
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					]
+				},
+				"grail": {
+					"name": "Pa'Raktos",
+					"description": "Pa'Raktos adds 5000 gold per day and raises creature growth by 50%.\nWill of the Hive: every enemy hit by any of your Xel units (attack or retaliation) becomes Prey for 3 rounds; your heroes' Parasitism ratio +10% (needs Parasitism).",
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75XelPrey",
+							"val": 100,
+							"hidden": true,
+							"propagator": "PLAYER",
+							"limiters": [
+								{
+									"type": "HAS_ANOTHER_BONUS_LIMITER",
+									"parameters": [
+										"H75_XEL_H75C"
+									]
+								}
+							],
+							"stacking": "h75XelGrail"
+						},
+						{
+							"type": "H75_PARASITE_H75C",
+							"val": 10,
+							"hidden": true,
+							"propagator": "PLAYER",
+							"stacking": "h75XelGrailParasite"
+						}
+					]
+				},
+				"horde1": {
+					"name": "Observatory",
+					"description": "Creeping Tracker and Screamer growth +7 per week. Excludes the Drive Shafts.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl1"
+						],
+						[
+							"noneOf",
+							[
+								"horde2"
+							]
+						]
+					]
+				},
+				"horde2": {
+					"name": "Drive shafts",
+					"description": "Mine Soldier and Mine Sentinel growth +4 per week. Excludes the Observatory.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"noneOf",
+							[
+								"horde1"
+							]
+						]
+					]
+				},
+				"special2": {
+					"name": "Door of the Rift",
+					"description": "At the start of the visiting hero's next battle, each of its units gets a Rift Cape that absorbs damage equal to 15% of its total Health for 3 rounds (once per week). The garrison gets it in sieges too. Excludes the Recycling Pits.",
+					"cost": {
+						"gold": 1500,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"special3"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75XelRiftCape",
+							"val": 15,
+							"hidden": true,
+							"addInfo": {
+								"kind": "riftcape"
+							},
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true
+						},
+						"rewards": [
+							{
+								"message": "The shimmer of the Rift wraps around your troops. (Rift Cape at the start of the next battle)",
+								"bonuses": [
+									{
+										"type": "BATTLE_EVENT_TRIGGER",
+										"subtype": "h75XelRiftCape",
+										"val": 15,
+										"hidden": true,
+										"addInfo": {
+											"kind": "riftcape"
+										},
+										"duration": "ONE_BATTLE"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"special3": {
+					"name": "Recycling Pits",
+					"description": "The Recycling Pits provide 500 gold per day. Excludes the Door of the Rift.",
+					"cost": {
+						"gold": 1500,
+						"mercury": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"tavern"
+						],
+						[
+							"noneOf",
+							[
+								"special2"
+							]
+						]
+					],
+					"produce": {
+						"gold": 500
+					},
+					"mode": "normal"
+				},
+				"special4": {
+					"name": "Lookout of the Warden",
+					"description": "Visiting heroes regain 15 spell points and get +300 land movement for the rest of the week (once per week).",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					],
+					"configuration": {
+						"visitMode": "bonus",
+						"rewards": [
+							{
+								"message": "The Lookout shows you a shortcut through the deep. (+15 spell points, +300 movement this week)",
+								"manaPoints": 15,
+								"movePoints": 300,
+								"bonuses": [
+									{
+										"type": "MOVEMENT",
+										"subtype": "heroMovementLand",
+										"val": 300,
+										"duration": "ONE_WEEK"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"extraTownHall": {
+					"name": "Deposit",
+					"description": "The Deposit provides 2 ore per day.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"special4"
+						],
+						[
+							"anyOf",
+							[
+								"special2"
+							],
+							[
+								"special3"
+							]
+						]
+					],
+					"produce": {
+						"ore": 2
+					},
+					"mode": "normal"
+				},
+				"extraCityHall": {
+					"name": "Arcane Generator",
+					"description": "Heroes in or visiting the town cast Earth spells at Expert level.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"gems": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"extraTownHall"
+						],
+						[
+							"mageGuild2"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "MAGIC_SCHOOL_SKILL",
+							"subtype": "earth",
+							"val": 3,
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"mode": "normal"
+				},
+				"extraCapitol": {
+					"name": "Pox Kettle",
+					"description": "Enemy units besieging the town get -3 Attack and -3 Defense, with or without a defending hero. Excludes the Totem Protector.",
+					"cost": {
+						"gold": 3000,
+						"ore": 2,
+						"wood": 2,
+						"mercury": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"resourceSilo"
+						],
+						[
+							"noneOf",
+							[
+								"horde1Upgr2"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75XelKettle",
+							"val": 3,
+							"hidden": true,
+							"addInfo": {
+								"kind": "kettle"
+							},
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr2": {
+					"name": "Totem Protector",
+					"description": "At the start of the visiting hero's next battle, the Protection Ritual is cast on 2 random allied units: +5 Defense for 3 rounds (once per week). The garrison gets it in sieges too. While defending the town, the garrison and its hero also get +2 Defense and +1 Luck. Excludes the Pox Kettle.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5
+					},
+					"requires": ["allOf", ["anyOf", ["dwellingLvl3"], ["dwellingUp2Lvl3"]], ["noneOf", ["extraCapitol"]]],
+					"bonuses": [
+						{
+							"type": "PRIMARY_SKILL",
+							"subtype": "defence",
+							"val": 2,
+							"propagator": "TOWN_AND_VISITOR"
+						},
+						{
+							"type": "LUCK",
+							"val": 1,
+							"propagator": "TOWN_AND_VISITOR"
+						},
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "h75XelTotem",
+							"val": 5,
+							"hidden": true,
+							"addInfo": {
+								"kind": "totem"
+							},
+							"propagator": "TOWN_AND_VISITOR"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true
+						},
+						"rewards": [
+							{
+								"message": "The hum of the Totem shields your troops. (+5 Defense for 2 units at the start of the next battle)",
+								"bonuses": [
+									{
+										"type": "BATTLE_EVENT_TRIGGER",
+										"subtype": "h75XelTotem",
+										"val": 5,
+										"hidden": true,
+										"addInfo": {
+											"kind": "totem"
+										},
+										"duration": "ONE_BATTLE"
+									}
+								]
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"horde1Upgr3": {
+					"name": "Support Tanks",
+					"description": "Growth of Scavengers and Iron Chewers +3 per week. Requires the Dark Laboratory (with the Nightmare Den, build the Gheist Hatchery instead).",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"wood": 5
+					},
+					"requires": ["dwellingLvl3"],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 3,
+							"description": "Support Tanks %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr4": {
+					"name": "Gheist Hatchery",
+					"description": "Growth of Toxic Gargoyles and Contaminated Gargoyles +5 per week. Requires the Nightmare Den (with the Dark Laboratory, build the Support Tanks instead).",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"mercury": 2
+					},
+					"requires": ["dwellingUp2Lvl3"],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel3",
+							"val": 5,
+							"description": "Gheist Hatchery %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde1Upgr5": {
+					"name": "Storage Disks",
+					"description": "Aethermancer and Aether Archon growth +2 per week. Excludes the Torture Chamber.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl4"
+						],
+						[
+							"noneOf",
+							[
+								"horde2Upgr2"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel4",
+							"val": 2,
+							"description": "Storage Disk %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde2Upgr2": {
+					"name": "Torture Chamber",
+					"description": "Embalmed and Xel Pharaon growth +2 per week. Excludes the Storage Disk.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5,
+						"mercury": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"noneOf",
+							[
+								"horde1Upgr5"
+							]
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel5",
+							"val": 2,
+							"description": "Torture Chamber %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde2Upgr3": {
+					"name": "Accelerators",
+					"description": "Growth of the level 6 creatures (Mutant Beetle, Alpha Beetle) +1 per week.",
+					"cost": {
+						"gold": 4000,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl6"
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"subtype": "creatureLevel6",
+							"val": 1,
+							"description": "Accelerators %+d"
+						}
+					],
+					"mode": "normal"
+				},
+				"horde2Upgr4": {
+					"name": "Return Portal",
+					"description": "Visiting heroes with a spellbook and enough Wisdom for level 4 spells learn Town Portal (those who cannot may come back later).",
+					"cost": {
+						"gold": 1500,
+						"ore": 2,
+						"wood": 2,
+						"crystal": 2
+					},
+					"requires": [
+						"mageGuild2"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "The runes of the portal are inscribed in your spellbook. (You learn Town Portal)",
+								"spells": [
+									"townPortal"
+								],
+								"limiter": {
+									"canLearnSpells": [
+										"townPortal"
+									]
+								}
+							}
+						]
+					},
+					"mode": "normal"
+				},
+				"dwellingLvl1": {
+					"name": "Monitoring Centre",
+					"description": "The Monitoring Centre lets you recruit Creeping Trackers.",
+					"cost": {
+						"gold": 400
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Monitoring Centre",
+					"description": "The Upg. Monitoring Centre lets you recruit Xel Screamers.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingLvl2": {
+					"name": "Incubator",
+					"description": "The Incubator lets you recruit Mine Soldiers.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Incubator",
+					"description": "The Upg. Incubator lets you recruit Mine Sentinels.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"mercury": 2
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingLvl3": {
+					"name": "Dark Laboratory",
+					"description": "The Dark Laboratory lets you recruit Scavengers.\nYou can build either the Dark Laboratory or the Nightmare Den, not both.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"wood": 5
+					},
+					"requires": ["allOf", ["dwellingLvl2"], ["noneOf", ["dwellingUp2Lvl3"]]]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Dark Laboratory",
+					"description": "The Upg. Dark Laboratory lets you recruit Iron Chewers.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"mercury": 3
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingUp2Lvl3": {
+					"name": "Nightmare Den",
+					"description": "The Nightmare Den lets you recruit Toxic Gargoyles.\nYou can build either the Dark Laboratory or the Nightmare Den, not both.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"mercury": 2
+					},
+					"requires": ["allOf", ["dwellingLvl2"], ["blacksmith"], ["noneOf", ["dwellingLvl3"]]]
+				},
+				"dwellingUp3Lvl3": {
+					"name": "Upg. Nightmare Den",
+					"description": "The Upg. Nightmare Den lets you recruit Contaminated Gargoyles.",
+					"cost": {
+						"gold": 2000,
+						"ore": 5,
+						"mercury": 4
+					},
+					"upgrades": "dwellingUp2Lvl3"
+				},
+				"dwellingLvl4": {
+					"name": "Xenostation",
+					"description": "The Xenostation lets you recruit Aethermancers.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5,
+						"wood": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"anyOf",
+							[
+								"dwellingLvl3"
+							],
+							[
+								"dwellingUp2Lvl3"
+							]
+						],
+						[
+							"mageGuild1"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Xenostation",
+					"description": "The Upg. Xenostation lets you recruit Aether Archons.",
+					"cost": {
+						"gold": 3500,
+						"ore": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingLvl5": {
+					"name": "Hall of Pain",
+					"description": "The Hall of Pain lets you recruit Embalmed.",
+					"cost": {
+						"gold": 3500,
+						"ore": 5,
+						"wood": 5,
+						"mercury": 5
+					},
+					"requires": [
+						"dwellingLvl4"
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Hall of Pain",
+					"description": "The Upg. Hall of Pain lets you recruit Xel Pharaons.",
+					"cost": {
+						"gold": 5000,
+						"sulfur": 5,
+						"gems": 5
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingLvl6": {
+					"name": "Temple of Death",
+					"description": "The Temple of Death lets you recruit Mutant Beetles.",
+					"cost": {
+						"gold": 6000,
+						"ore": 10,
+						"gems": 5
+					},
+					"requires": [
+						"dwellingLvl5"
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Temple of Death",
+					"description": "The Upg. Temple of Death lets you recruit Alpha Beetles.",
+					"cost": {
+						"gold": 8000,
+						"crystal": 5,
+						"sulfur": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingLvl7": {
+					"name": "Tower of Malice",
+					"description": "The Tower of Malice lets you recruit Xel Monstrosities.\nYou can build either the Tower of Malice or the Black Palace, not both.",
+					"cost": {
+						"gold": 10000,
+						"ore": 10,
+						"wood": 10,
+						"crystal": 10
+					},
+					"requires": ["allOf", ["dwellingLvl6"], ["mageGuild3"], ["noneOf", ["dwellingUp2Lvl7"]]]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Tower of Malice",
+					"description": "The Upg. Tower of Malice lets you recruit Xel Abominations.",
+					"cost": {
+						"gold": 15000,
+						"crystal": 10,
+						"mercury": 10
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Black Palace",
+					"description": "The Black Palace lets you recruit Xel Giant Scorpions.\nYou can build either the Tower of Malice or the Black Palace, not both.",
+					"cost": {
+						"gold": 10000,
+						"ore": 15,
+						"crystal": 5,
+						"sulfur": 5
+					},
+					"requires": ["allOf", ["dwellingLvl6"], ["mageGuild3"], ["noneOf", ["dwellingLvl7"]]]
+				},
+				"dwellingUp3Lvl7": {
+					"name": "Upg. Black Palace",
+					"description": "The Upg. Black Palace lets you recruit Xel Scorpions.",
+					"cost": {
+						"gold": 15000,
+						"sulfur": 10,
+						"mercury": 5
+					},
+					"upgrades": "dwellingUp2Lvl7"
+				},
+				"horde1Upgr": {
+					"name": "Nuclear Power Plant",
+					"description": "While your kingdom has a Nuclear Power Plant, the first time one of your Xel stacks is wiped out in a battle (clones, summoned units and war machines do not count), Xel Colossi are summoned next to it: 1 per 10 hero levels, at least 1. Once per battle; they leave after the battle.",
+					"cost": {
+						"gold": 20000,
+						"ore": 20,
+						"mercury": 15,
+						"gems": 15
+					},
+					"requires": ["allOf", ["castle"], ["mageGuild4"], ["anyOf", ["dwellingUpLvl7"], ["dwellingUp3Lvl7"]]],
+					"mode": "normal",
+					"bonuses": [
+						{"type": "BATTLE_EVENT_TRIGGER", "subtype": "h75XelReactor", "val": 1, "hidden": true, "addInfo": {"kind": "reactor"}, "propagator": "PLAYER"},
+						{"type": "H75_REACTOR_H75C", "val": 1, "valueType": "BASE_NUMBER", "updater": "TIMES_HERO_LEVEL", "hidden": true, "stacking": "h75Reactor", "propagator": "PLAYER"}
+					]
+				},
+				"horde2Upgr5": {
+					"name": "Village of Radiation",
+					"description": "Visiting heroes learn Summon Swamp Demons: summons a stack of Swamp Demons equal to Spell Power. Wisdom is not needed, but casting requires a spellbook.",
+					"cost": {
+						"gold": 8000,
+						"ore": 15,
+						"mercury": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl5"
+						],
+						[
+							"resourceSilo"
+						]
+					],
+					"mode": "normal",
+					"configuration": {
+						"visitMode": "hero",
+						"rewards": [
+							{
+								"message": "Deep in the swamps of the Village of Radiation, an ancient demon answers your call. (You learn Summon Swamp Demons)",
+								"bonuses": [
+									{
+										"type": "SPELL",
+										"subtype": "h75XelSummonSwampDemon",
+										"val": 0,
+										"duration": "PERMANENT",
+										"stacking": "h75XelSummonSwampDemon"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			"guildSpells": {
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 10,
+				"landMine": 16,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 10,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 19,
+				"implosion": 20,
+				"chainLightning": 10,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 20,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 7,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 18,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 20,
+				"bless": 7,
+				"curse": 1,
+				"precision": 5,
+				"weakness": 4,
+				"stoneSkin": 14,
+				"disruptingRay": 5,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 10,
+				"fortune": 5,
+				"misfortune": 4,
+				"haste": 7,
+				"slow": 16,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 7,
+				"berserk": 5,
+				"hypnotize": 5,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 20,
+				"waterElemental": 10,
+				"airElemental": 5,
+				"animateDead": 5,
+				"armageddon": 5,
+				"bloodlust": 5,
+				"deathRipple": 5,
+				"fireElemental": 5,
+				"sacrifice": 5
+			},
+			"siege": {
+				"shooter": "h75XelScavenger",
+				"imagePrefix": "h75/xel/siege/SgXl",
+				"gate": {
+					"arch": {
+						"x": 471,
+						"y": 165
+					},
+					"gate": {
+						"x": 395,
+						"y": 260
+					}
+				},
+				"moat": {
+					"bank": {
+						"x": 284,
+						"y": 94
+					},
+					"moat": {
+						"x": 284,
+						"y": 94
+					}
+				},
+				"static": {
+					"background": {
+						"x": 608,
+						"y": 50
+					},
+					"bottom": {
+						"x": 522,
+						"y": 306
+					},
+					"top": {
+						"x": 494,
+						"y": 53
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 595,
+							"y": 496
+						},
+						"creature": {
+							"x": 410,
+							"y": 293
+						},
+						"tower": {
+							"x": 595,
+							"y": 496
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 732,
+							"y": 162
+						},
+						"creature": {
+							"x": 570,
+							"y": -50
+						},
+						"tower": {
+							"x": 732,
+							"y": 162
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 562,
+							"y": 15
+						},
+						"creature": {
+							"x": 381,
+							"y": -187
+						},
+						"tower": {
+							"x": 562,
+							"y": 15
+						}
+					}
+				},
+				"walls": {
+					"bottom": {
+						"x": 559,
+						"y": 448
+					},
+					"bottomMid": {
+						"x": 471,
+						"y": 296
+					},
+					"upper": {
+						"x": 523,
+						"y": 56
+					},
+					"upperMid": {
+						"x": 478,
+						"y": 181
+					}
+				},
+				"towerIconSmall": "h75/xel/town/icons/tower-small.png",
+				"towerIconLarge": "h75/xel/town/icons/tower-large.png"
+			},
+			"structures": {
+				"special4": {
+					"animation": "h75/xel/town/xelLookout.json",
+					"area": "h75/xel/town/area/xelLookout.png",
+					"border": "h75/xel/town/border/xelLookout.png",
+					"x": 235,
+					"y": 0,
+					"z": 1
+				},
+				"dwellingLvl5": {
+					"animation": "h75/xel/town/dwellingLvl5.json",
+					"area": "h75/xel/town/area/dwellingLvl5.png",
+					"border": "h75/xel/town/border/dwellingLvl5.png",
+					"x": 163,
+					"y": 49,
+					"z": 2
+				},
+				"dwellingUpLvl5": {
+					"animation": "h75/xel/town/dwellingUpLvl5.json",
+					"area": "h75/xel/town/area/dwellingUpLvl5.png",
+					"border": "h75/xel/town/border/dwellingUpLvl5.png",
+					"x": 156,
+					"y": 30,
+					"z": 3
+				},
+				"extraTownHall": {
+					"animation": "h75/xel/town/xelDeposit.json",
+					"area": "h75/xel/town/area/xelDeposit.png",
+					"border": "h75/xel/town/border/xelDeposit.png",
+					"x": 26,
+					"y": 56,
+					"z": 4
+				},
+				"grail": {
+					"animation": "h75/xel/town/grail.json",
+					"area": "h75/xel/town/area/grail.png",
+					"border": "h75/xel/town/border/grail.png",
+					"x": 102,
+					"y": 46,
+					"z": 5
+				},
+				"dwellingUp2Lvl3": {
+					"animation": "h75/xel/town/dwellingUp2Lvl3.json",
+					"area": "h75/xel/town/area/dwellingUp2Lvl3.png",
+					"border": "h75/xel/town/border/dwellingUp2Lvl3.png",
+					"x": 339,
+					"y": 50,
+					"z": 6
+				},
+				"dwellingLvl3": {
+					"animation": "h75/xel/town/dwellingLvl3.json",
+					"area": "h75/xel/town/area/dwellingLvl3.png",
+					"border": "h75/xel/town/border/dwellingLvl3.png",
+					"x": 580,
+					"y": 34,
+					"z": 7
+				},
+				"dwellingUpLvl3": {
+					"animation": "h75/xel/town/dwellingUpLvl3.json",
+					"area": "h75/xel/town/area/dwellingUpLvl3.png",
+					"border": "h75/xel/town/border/dwellingUpLvl3.png",
+					"x": 546,
+					"y": 0,
+					"z": 8
+				},
+				"dwellingUp3Lvl3": {
+					"animation": "h75/xel/town/dwellingUp3Lvl3.json",
+					"area": "h75/xel/town/area/dwellingUp3Lvl3.png",
+					"border": "h75/xel/town/border/dwellingUp3Lvl3.png",
+					"x": 332,
+					"y": 46,
+					"z": 9
+				},
+				"special3": {
+					"animation": "h75/xel/town/xelRecyclingPit.json",
+					"area": "h75/xel/town/area/xelRecyclingPit.png",
+					"border": "h75/xel/town/border/xelRecyclingPit.png",
+					"x": 696,
+					"y": 21,
+					"z": 10
+				},
+				"tavern": {
+					"animation": "h75/xel/town/tavern.json",
+					"area": "h75/xel/town/area/tavern.png",
+					"border": "h75/xel/town/border/tavern.png",
+					"x": 639,
+					"y": 118,
+					"z": 11
+				},
+				"dwellingLvl4": {
+					"animation": "h75/xel/town/dwellingLvl4.json",
+					"area": "h75/xel/town/area/dwellingLvl4.png",
+					"border": "h75/xel/town/border/dwellingLvl4.png",
+					"x": 111,
+					"y": 162,
+					"z": 12
+				},
+				"dwellingUpLvl4": {
+					"animation": "h75/xel/town/dwellingUpLvl4.json",
+					"area": "h75/xel/town/area/dwellingUpLvl4.png",
+					"border": "h75/xel/town/border/dwellingUpLvl4.png",
+					"x": 107,
+					"y": 150,
+					"z": 13
+				},
+				"extraCityHall": {
+					"animation": "h75/xel/town/xelArcaneGenerator.json",
+					"area": "h75/xel/town/area/xelArcaneGenerator.png",
+					"border": "h75/xel/town/border/xelArcaneGenerator.png",
+					"x": 54,
+					"y": 170,
+					"z": 14
+				},
+				"special1": {
+					"animation": "h75/xel/town/special1.json",
+					"area": "h75/xel/town/area/special1.png",
+					"border": "h75/xel/town/border/special1.png",
+					"x": 584,
+					"y": 193,
+					"z": 15
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "h75/xel/town/dwellingUp2Lvl7.json",
+					"area": "h75/xel/town/area/dwellingUp2Lvl7.png",
+					"border": "h75/xel/town/border/dwellingUp2Lvl7.png",
+					"x": 324,
+					"y": 157,
+					"z": 16
+				},
+				"dwellingUp3Lvl7": {
+					"animation": "h75/xel/town/dwellingUp3Lvl7.json",
+					"area": "h75/xel/town/area/dwellingUp3Lvl7.png",
+					"border": "h75/xel/town/border/dwellingUp3Lvl7.png",
+					"x": 321,
+					"y": 133,
+					"z": 17
+				},
+				"fort": {
+					"animation": "h75/xel/town/fort.json",
+					"area": "h75/xel/town/area/fort.png",
+					"border": "h75/xel/town/border/fort.png",
+					"x": 309,
+					"y": 195,
+					"z": 18
+				},
+				"citadel": {
+					"animation": "h75/xel/town/citadel.json",
+					"area": "h75/xel/town/area/citadel.png",
+					"border": "h75/xel/town/border/citadel.png",
+					"x": 308,
+					"y": 197,
+					"z": 19
+				},
+				"castle": {
+					"animation": "h75/xel/town/castle.json",
+					"area": "h75/xel/town/area/castle.png",
+					"border": "h75/xel/town/border/castle.png",
+					"x": 307,
+					"y": 198,
+					"z": 20
+				},
+				"dwellingUpLvl1": {
+					"animation": "h75/xel/town/dwellingUpLvl1.json",
+					"area": "h75/xel/town/area/dwellingUpLvl1.png",
+					"border": "h75/xel/town/border/dwellingUpLvl1.png",
+					"x": 653,
+					"y": 231,
+					"z": 21
+				},
+				"dwellingLvl1": {
+					"animation": "h75/xel/town/dwellingLvl1.json",
+					"area": "h75/xel/town/area/dwellingLvl1.png",
+					"border": "h75/xel/town/border/dwellingLvl1.png",
+					"x": 655,
+					"y": 223,
+					"z": 22
+				},
+				"resourceSilo": {
+					"animation": "h75/xel/town/resourceSilo.json",
+					"area": "h75/xel/town/area/resourceSilo.png",
+					"border": "h75/xel/town/border/resourceSilo.png",
+					"x": 25,
+					"y": 240,
+					"z": 23
+				},
+				"marketplace": {
+					"animation": "h75/xel/town/marketplace.json",
+					"area": "h75/xel/town/area/marketplace.png",
+					"border": "h75/xel/town/border/marketplace.png",
+					"x": 79,
+					"y": 225,
+					"z": 24
+				},
+				"mageGuild1": {
+					"animation": "h75/xel/town/mageGuild1.json",
+					"area": "h75/xel/town/area/mageGuild1.png",
+					"border": "h75/xel/town/border/mageGuild1.png",
+					"x": 489,
+					"y": 223,
+					"z": 25
+				},
+				"villageHall": {
+					"animation": "h75/xel/town/villageHall.json",
+					"area": "h75/xel/town/area/villageHall.png",
+					"border": "h75/xel/town/border/villageHall.png",
+					"x": 237,
+					"y": 238,
+					"z": 26
+				},
+				"mageGuild2": {
+					"animation": "h75/xel/town/mageGuild2.json",
+					"area": "h75/xel/town/area/mageGuild2.png",
+					"border": "h75/xel/town/border/mageGuild2.png",
+					"x": 481,
+					"y": 198,
+					"z": 27
+				},
+				"mageGuild3": {
+					"animation": "h75/xel/town/mageGuild3.json",
+					"area": "h75/xel/town/area/mageGuild3.png",
+					"border": "h75/xel/town/border/mageGuild3.png",
+					"x": 470,
+					"y": 165,
+					"z": 28
+				},
+				"townHall": {
+					"animation": "h75/xel/town/townHall.json",
+					"area": "h75/xel/town/area/townHall.png",
+					"border": "h75/xel/town/border/townHall.png",
+					"x": 215,
+					"y": 201,
+					"z": 29
+				},
+				"mageGuild4": {
+					"animation": "h75/xel/town/mageGuild4.json",
+					"area": "h75/xel/town/area/mageGuild4.png",
+					"border": "h75/xel/town/border/mageGuild4.png",
+					"x": 461,
+					"y": 152,
+					"z": 30
+				},
+				"cityHall": {
+					"animation": "h75/xel/town/cityHall.json",
+					"area": "h75/xel/town/area/cityHall.png",
+					"border": "h75/xel/town/border/cityHall.png",
+					"x": 218,
+					"y": 181,
+					"z": 31
+				},
+				"capitol": {
+					"animation": "h75/xel/town/capitol.json",
+					"area": "h75/xel/town/area/capitol.png",
+					"border": "h75/xel/town/border/capitol.png",
+					"x": 204,
+					"y": 154,
+					"z": 32
+				},
+				"mageGuild5": {
+					"animation": "h75/xel/town/mageGuild5.json",
+					"area": "h75/xel/town/area/mageGuild5.png",
+					"border": "h75/xel/town/border/mageGuild5.png",
+					"x": 460,
+					"y": 117,
+					"z": 33
+				},
+				"dwellingLvl2": {
+					"animation": "h75/xel/town/dwellingLvl2.json",
+					"area": "h75/xel/town/area/dwellingLvl2.png",
+					"border": "h75/xel/town/border/dwellingLvl2.png",
+					"x": 376,
+					"y": 249,
+					"z": 34
+				},
+				"horde1": {
+					"animation": "h75/xel/town/horde1.json",
+					"area": "h75/xel/town/area/horde1.png",
+					"border": "h75/xel/town/border/horde1.png",
+					"x": 622,
+					"y": 242,
+					"z": 35
+				},
+				"dwellingUpLvl2": {
+					"animation": "h75/xel/town/dwellingUpLvl2.json",
+					"area": "h75/xel/town/area/dwellingUpLvl2.png",
+					"border": "h75/xel/town/border/dwellingUpLvl2.png",
+					"x": 372,
+					"y": 248,
+					"z": 36
+				},
+				"horde2": {
+					"animation": "h75/xel/town/horde2.json",
+					"area": "h75/xel/town/area/horde2.png",
+					"border": "h75/xel/town/border/horde2.png",
+					"x": 624,
+					"y": 246,
+					"z": 37
+				},
+				"special2": {
+					"animation": "h75/xel/town/xelRiftGate.json",
+					"area": "h75/xel/town/area/xelRiftGate.png",
+					"border": "h75/xel/town/border/xelRiftGate.png",
+					"x": 428,
+					"y": 250,
+					"z": 38
+				},
+				"dwellingLvl6": {
+					"animation": "h75/xel/town/dwellingLvl6.json",
+					"area": "h75/xel/town/area/dwellingLvl6.png",
+					"border": "h75/xel/town/border/dwellingLvl6.png",
+					"x": 709,
+					"y": 237,
+					"z": 39
+				},
+				"dwellingUpLvl6": {
+					"animation": "h75/xel/town/dwellingUpLvl6.json",
+					"area": "h75/xel/town/area/dwellingUpLvl6.png",
+					"border": "h75/xel/town/border/dwellingUpLvl6.png",
+					"x": 704,
+					"y": 210,
+					"z": 40
+				},
+				"extraCapitol": {
+					"animation": "h75/xel/town/xelPoxKettle.json",
+					"area": "h75/xel/town/area/xelPoxKettle.png",
+					"border": "h75/xel/town/border/xelPoxKettle.png",
+					"x": 326,
+					"y": 255,
+					"z": 41
+				},
+				"tavern_thieves": {
+					"animation": "h75/xel/town/tavern_thieves.json",
+					"area": "h75/xel/town/area/tavern_thieves.png",
+					"border": "h75/xel/town/border/tavern_thieves.png",
+					"x": 591,
+					"y": 264,
+					"z": 42
+				},
+				"horde1Upgr2": {
+					"animation": "h75/xel/town/xelTotem.json",
+					"area": "h75/xel/town/area/xelTotem.png",
+					"border": "h75/xel/town/border/xelTotem.png",
+					"x": 405,
+					"y": 291,
+					"z": 43
+				},
+				"blacksmith": {
+					"animation": "h75/xel/town/blacksmith.json",
+					"area": "h75/xel/town/area/blacksmith.png",
+					"border": "h75/xel/town/border/blacksmith.png",
+					"x": 123,
+					"y": 250,
+					"z": 44
+				},
+				"horde2Upgr4": {
+					"animation": "h75/xel/town/xelReturnPortal.json",
+					"area": "h75/xel/town/area/xelReturnPortal.png",
+					"border": "h75/xel/town/border/xelReturnPortal.png",
+					"x": 234,
+					"y": 308,
+					"z": 45
+				},
+				"horde1Upgr4": {
+					"animation": "h75/xel/town/xelGheistHatchery.json",
+					"area": "h75/xel/town/area/xelGheistHatchery.png",
+					"border": "h75/xel/town/border/xelGheistHatchery.png",
+					"x": 658,
+					"y": 340,
+					"z": 46
+				},
+				"horde1Upgr3": {
+					"animation": "h75/xel/town/xelSupportTanks.json",
+					"area": "h75/xel/town/area/xelSupportTanks.png",
+					"border": "h75/xel/town/border/xelSupportTanks.png",
+					"x": 657,
+					"y": 334,
+					"z": 47
+				},
+				"horde1Upgr5": {
+					"animation": "h75/xel/town/xelStorageDisk.json",
+					"area": "h75/xel/town/area/xelStorageDisk.png",
+					"border": "h75/xel/town/border/xelStorageDisk.png",
+					"x": 368,
+					"y": 340,
+					"z": 48
+				},
+				"dwellingLvl7": {
+					"animation": "h75/xel/town/dwellingLvl7.json",
+					"area": "h75/xel/town/area/dwellingLvl7.png",
+					"border": "h75/xel/town/border/dwellingLvl7.png",
+					"x": 483,
+					"y": 280,
+					"z": 49
+				},
+				"horde2Upgr2": {
+					"animation": "h75/xel/town/xelTortureChamber.json",
+					"area": "h75/xel/town/area/xelTortureChamber.png",
+					"border": "h75/xel/town/border/xelTortureChamber.png",
+					"x": 368,
+					"y": 339,
+					"z": 50
+				},
+				"horde2Upgr3": {
+					"animation": "h75/xel/town/xelAccelerators.json",
+					"area": "h75/xel/town/area/xelAccelerators.png",
+					"border": "h75/xel/town/border/xelAccelerators.png",
+					"x": 442,
+					"y": 338,
+					"z": 51
+				},
+				"dwellingUpLvl7": {
+					"animation": "h75/xel/town/dwellingUpLvl7.json",
+					"area": "h75/xel/town/area/dwellingUpLvl7.png",
+					"border": "h75/xel/town/border/dwellingUpLvl7.png",
+					"x": 480,
+					"y": 275,
+					"z": 53
+				},
+				"horde1Upgr": {
+					"animation": "h75/xel/town/dwellingLvl8.json",
+					"area": "h75/xel/town/area/dwellingLvl8.png",
+					"border": "h75/xel/town/border/dwellingLvl8.png",
+					"x": 701,
+					"y": 282,
+					"z": 54
+				},
+				"horde2Upgr5": {
+					"animation": "h75/xel/town/dwellingUp2Lvl6.json",
+					"area": "h75/xel/town/area/dwellingUp2Lvl6.png",
+					"border": "h75/xel/town/border/dwellingUp2Lvl6.png",
+					"x": 13,
+					"y": 298,
+					"z": 52
+				}
+			},
+			"mapObject": {
+				"templates": {
+					"village": {
+						"animation": "h75/xel/map/h75XelTownVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "h75/xel/map/h75XelTownFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"citadel": {
+						"animation": "h75/xel/map/h75XelTownCitadel.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "h75/xel/map/h75XelTownCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "h75/xel/map/h75XelTownCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				},
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"citadel": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"castle"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				}
+			},
+			"musicTheme": [
+				"music/h75/xelTown"
+			],
+			"tavernVideo": "h75XelTavern.ogv",
+			"guildBackground": [
+				"TPMAGE.bmp"
+			],
+			"guildWindow": [
+				"h75/xel/town/guild-window.png"
+			],
+			"hallBackground": "h75/xel/town/hall-bg",
+			"townBackground": "h75/xel/town/background.png",
+			"buildingsIcons": "h75/xel/town/hall.json",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "h75/xel/town/icons/village-large.png",
+						"small": "h75/xel/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "h75/xel/town/icons/village-large-built.png",
+						"small": "h75/xel/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "h75/xel/town/icons/fort-large.png",
+						"small": "h75/xel/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "h75/xel/town/icons/fort-large-built.png",
+						"small": "h75/xel/town/icons/fort-small-built.png"
+					}
+				}
+			}
+		}
+	}
+}

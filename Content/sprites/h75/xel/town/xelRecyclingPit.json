@@ -1,0 +1,69 @@
+{
+	"basepath": "h75/xel/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "xelRecyclingPit_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "xelRecyclingPit_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "xelRecyclingPit_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "xelRecyclingPit_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "xelRecyclingPit_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "xelRecyclingPit_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "xelRecyclingPit_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "xelRecyclingPit_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "xelRecyclingPit_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "xelRecyclingPit_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "xelRecyclingPit_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "xelRecyclingPit_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "xelRecyclingPit_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "xelRecyclingPit_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "xelRecyclingPit_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "xelRecyclingPit_15.png"
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+	"language": "english",
+	"name": "Heroes 7.5: Xel",
+	"description": "The Xel town of Heroes VII 7.5 (v1.45): seven creature lines plus second groups (gargoyles, giant scorpions), the summoned Swamp Demon and the level 8 Xel Colossus summoned by the Nuclear Power Plant, 21 creature forms with the original 7.5 models; 54 buildings (13 unique to the Xel) and the original 7.5 town screen; two hero classes, Mutant Warrior and Mutant Prophet, with 24 heroes; the faction skills Mutagenesis (6 mutagens and the Gene Link ultimate) and Parasitism, and the faction spells Pathology and Summon Swamp Demons; the war machines Sealstone and Wormor, and the artifact Heart of Pa'Raktos; 9 adventure-map dwellings and the Meteor Crater.\n\nCredits: the creatures, heroes, buildings, town screen, effects, sounds and music come from Might & Magic Heroes VII (© Ubisoft) and the fan-made Heroes of Might and Magic 7.5 Ultimate Edition (v1.45) by its community team; they were rendered and converted for VCMI by the author, and some images (loading screen, a few buildings, icons and cursors) were made with AI (OpenArt). This is a non-commercial fan-made mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.",
+	"chinese": {
+		"name": "英雄无敌7.5：秽巢",
+		"description": "英雄无敌7.5（1.45版）的秽巢城镇：7级兵种线加第二组（石像鬼、巨蝎）、召唤兵沼泽恶魔和核电站召来的8级秽巢巨像，共21种兵种形态，模型取自7.5原版；54座建筑（13座秽巢特有）、7.5原版城镇画面；变异战士、变异先知两个职业，24位英雄；种族技能变异术（6种变异剂、终极基因链接）和寄生，特色魔法病原感染、沼魔召唤；战争器械封印石、蠕魔，宝物帕拉克托斯之心；9座城外巢穴和陨石坑。\n\n素材来源：兵种、英雄、建筑、城镇画面、特效、音效和音乐取自《魔法门之英雄无敌7》（© Ubisoft）和社区同人作品《英雄无敌7.5终极版》（1.45版，7.5制作组）；由作者渲染转换到 VCMI，部分图片（载入画面、几座建筑、图标和光标）用 AI（OpenArt）绘制。本 mod 是非商业的同人作品，与 Ubisoft 和 7.5 制作组无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/h75-xel",
+	"modType": "Town",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.0": [
+			"First public release"
+		]
+	},
+	"factions": [
+		"config/h75xel/faction.json"
+	],
+	"creatures": [
+		"config/h75xel/creatures.json",
+		"config/h75xel/warmachines.json",
+		"config/h75xel/commander.json"
+	],
+	"heroClasses": [
+		"config/h75xel/heroClasses.json"
+	],
+	"heroes": [
+		"config/h75xel/heroes.json"
+	],
+	"skills": [
+		"config/h75xel/skills.json",
+		"config/h75xel/artillery.json"
+	],
+	"spells": [
+		"config/h75xel/spells.json",
+		"config/h75xel/mutagens.json"
+	],
+	"artifacts": [
+		"config/h75xel/artifacts.json"
+	],
+	"scripts": [
+		"config/xelh7/scripts.json",
+		"config/h75xel/scripts.json"
+	],
+	"bonuses": [
+		"config/xelh7/bonuses.json",
+		"config/h75xel/bonuses.json"
+	],
+	"rumors": [
+		"config/rumors/h75XelRumors.json",
+		"config/rumors/h75XelCommonRumors.json"
+	],
+	"objects": [
+		"config/h75xel/dwellings.json",
+		"config/h75xel/boats.json",
+		"config/h75xel/crater.json"
+	]
+}

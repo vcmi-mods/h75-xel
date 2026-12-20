@@ -1,0 +1,95 @@
+{
+	"h75XelCrater": {
+		"name": "Meteor Crater",
+		"handler": "configurable",
+		"types": {
+			"h75XelCrater": {
+				"name": "Meteor Crater",
+				"rmg": {
+					"value": 1500,
+					"rarity": 40,
+					"zoneLimit": 1,
+					"mapLimit": 4
+				},
+				"sounds": {
+					"ambient": [
+						"LOOPSWAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"visitMode": "once",
+				"guardsLayout": "creatureBankNarrow",
+				"onGuardedMessage": "{Meteor Crater}\n\nThe meteor at the bottom glows green. A pack of parasites guards the cracks: Creeping Trackers lurk in the shadows and Screamers bare their teeth at you. Will you climb down?",
+				"resetParameters": {
+					"days": 7,
+					"visitors": true,
+					"rewards": true
+				},
+				"rewards": [
+					{
+						"limiter": {
+							"anyOf": [
+								{
+									"secondary": {
+										"h75XelMutagenesis": 1
+									}
+								},
+								{
+									"secondary": {
+										"h75XelParasitism": 1
+									}
+								}
+							]
+						},
+						"creatures": [
+							{
+								"type": "h75XelCreepingTracker",
+								"amount": 8
+							}
+						],
+						"resources": {
+							"mercury": 2
+						},
+						"message": "{Meteor Crater}\n\nOnce the guarding parasites scatter, the rest crawl out of the cracks and recognise the scent of their kin on you: 8 Creeping Trackers join your army, bringing 2 mercury."
+					},
+					{
+						"guards": [
+							{
+								"type": "h75XelCreepingTracker",
+								"amount": 12
+							},
+							{
+								"type": "h75XelScreamer",
+								"amount": 6
+							}
+						],
+						"creatures": [
+							{
+								"type": "h75XelCreepingTracker",
+								"amount": 4
+							}
+						],
+						"message": "{Meteor Crater}\n\nThe meteor at the bottom still glows green. A few Creeping Trackers crawl out of its cracks and follow your army (4)."
+					}
+				],
+				"onVisitedMessage": "{Meteor Crater}\n\nThe parasites have all left. Come back next week.",
+				"templates": {
+					"default": {
+						"animation": "h75/xel/map/h75XelCrater.def",
+						"mask": [
+							"VBV",
+							"BBA"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			}
+		}
+	}
+}

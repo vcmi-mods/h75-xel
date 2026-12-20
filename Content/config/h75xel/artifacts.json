@@ -1,0 +1,82 @@
+{
+	"h75XelSealstoneArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "h75XelSealstone",
+		"class": "SPECIAL",
+		"slot": "MACH1",
+		"value": 2000,
+		"text": {
+			"name": "Sealstone",
+			"description": "{Sealstone}\n\nWar machine whose damage grows with the hero's Attack. Its shots afflict the target with a random harmful effect; at the start of round 3 it releases an Overload that afflicts every enemy stack. With Artillery the hero aims it himself.",
+			"event": "A stone covered in spiral carvings stands in the wilds, glowing a dull green. As you approach, it starts to follow your army. You have found the Sealstone."
+		},
+		"graphics": {
+			"image": "h75/xel/artifacts/backpack/h75XelSealstoneArt.png",
+			"scenarioBonus": "h75/xel/artifacts/bonus/h75XelSealstoneArt.png",
+			"map": "h75/sealstone/map.json"
+		}
+	},
+	"h75XelWormorArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "h75XelWormor",
+		"class": "SPECIAL",
+		"slot": "MACH3",
+		"value": 1500,
+		"text": {
+			"name": "Wormor",
+			"description": "{Wormor}\n\nWar machine that takes the First Aid Tent slot. Its damage grows with the hero's Attack. Once per battle, Astral Sacrifice: the Wormor leaves the battle and heals and resurrects allies; it returns for the next battle. With Artillery the hero aims it himself, and only then can it shoot walls and towers and use Astral Sacrifice; on auto-fire it shoots only creatures.",
+			"event": "A glowing crack opens in the ground, and a huge astral worm crawls out of it and settles meekly behind your wagons. You have found the Wormor."
+		},
+		"graphics": {
+			"image": "h75/xel/artifacts/backpack/h75XelWormorArt.png",
+			"scenarioBonus": "h75/xel/artifacts/bonus/h75XelWormorArt.png",
+			"map": "h75/wormor/map.json"
+		}
+	},
+	"h75XelHeart": {
+		"type": [
+			"HERO"
+		],
+		"slot": "NECK",
+		"class": "RELIC",
+		"value": 20000,
+		"text": {
+			"name": "Heart of Pa'Raktos",
+			"description": "{Heart of Pa'Raktos}\n\nA legendary artifact shrouded in myth, holding a shard of the Messiah and, some say, the soul of the Architect himself.\n\nAttack +6, Defense +6, Morale +2, Luck +2.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"event": "Deep in the ruins you find a heart that is still beating, wrapped in a black carapace with a ghostly blue light shining through. As you grasp it, you hear countless voices whispering. You have found the Heart of Pa'Raktos."
+		},
+		"graphics": {
+			"image": "h75/xel/artifacts/backpack/h75XelHeart.png",
+			"scenarioBonus": "h75/xel/artifacts/bonus/h75XelHeart.png",
+			"map": "h75/xel/artifacts/map/h75XelHeart.json"
+		},
+		"bonuses": {
+			"attack": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "attack",
+				"val": 6,
+				"valueType": "BASE_NUMBER"
+			},
+			"defence": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "defence",
+				"val": 6,
+				"valueType": "BASE_NUMBER"
+			},
+			"morale": {
+				"type": "MORALE",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			},
+			"luck": {
+				"type": "LUCK",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		}
+	}
+}

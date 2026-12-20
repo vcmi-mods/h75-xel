@@ -1,0 +1,1180 @@
+{
+	"h75XelMutagenPower": {
+		"type": "combat",
+		// Power Mutagen
+		"name": "Power Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenPower_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenPower_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenPower_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenPower_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Power Mutagen}\n\nOne friendly unit (not undead or constructs): Attack +60%; drawback: Defense -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 60,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"defCost": {
+								"type": "PRIMARY_SKILL",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Power Mutagen}\n\nOne friendly unit (not undead or constructs): Attack +60%; drawback: Defense -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 60,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"defCost": {
+								"type": "PRIMARY_SKILL",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Power Mutagen}\n\nOne friendly unit (not undead or constructs): Attack +60%; drawback: Defense -50%, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 60,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							},
+							"defCost": {
+								"type": "PRIMARY_SKILL",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Power Mutagen}\n\nOne friendly unit (not undead or constructs): Attack +60%, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"atk": {
+								"type": "PRIMARY_SKILL",
+								"val": 60,
+								"duration": "N_TURNS",
+								"subtype": "attack",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelMutagenToughness": {
+		"type": "combat",
+		// Robustness Mutagen
+		"name": "Robustness Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenToughness_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenToughness_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenToughness_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenToughness_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Robustness Mutagen}\n\nOne friendly unit (not undead or constructs): Defense +50%; drawback: Speed -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Robustness Mutagen}\n\nOne friendly unit (not undead or constructs): Defense +50%; drawback: Speed -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Robustness Mutagen}\n\nOne friendly unit (not undead or constructs): Defense +50%; drawback: Speed -50%, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Robustness Mutagen}\n\nOne friendly unit (not undead or constructs): Defense +50%, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"def": {
+								"type": "PRIMARY_SKILL",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "defence",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelMutagenVigilance": {
+		"type": "combat",
+		// Vigilance Mutagen
+		"name": "Vigilance Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenVigilance_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenVigilance_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenVigilance_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenVigilance_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Vigilance Mutagen}\n\nOne friendly unit (not undead or constructs): +1 retaliation, melee damage taken -15%; drawback: Speed -3, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"ret": {
+								"type": "ADDITIONAL_RETALIATION",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 2
+							},
+							"red": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 15,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 2
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -3,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Vigilance Mutagen}\n\nOne friendly unit (not undead or constructs): +1 retaliation, melee damage taken -15%; drawback: Speed -3, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"ret": {
+								"type": "ADDITIONAL_RETALIATION",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 2
+							},
+							"red": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 15,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 2
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -3,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Vigilance Mutagen}\n\nOne friendly unit (not undead or constructs): +1 retaliation, melee damage taken -15%; drawback: Speed -3, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"ret": {
+								"type": "ADDITIONAL_RETALIATION",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 3
+							},
+							"red": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 15,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 3
+							},
+							"spdCost": {
+								"type": "STACKS_SPEED",
+								"val": -3,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Vigilance Mutagen}\n\nOne friendly unit (not undead or constructs): +1 retaliation, melee damage taken -15%, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"ret": {
+								"type": "ADDITIONAL_RETALIATION",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 4
+							},
+							"red": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 15,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeMelee",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelMutagenAgility": {
+		"type": "combat",
+		// Agility Mutagen
+		"name": "Agility Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenAgility_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenAgility_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenAgility_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenAgility_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Agility Mutagen}\n\nOne friendly unit (not undead or constructs): Speed +50%; drawback: Damage dealt -15%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"dmgCost": {
+								"type": "GENERAL_DAMAGE_PREMY",
+								"val": -15,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Agility Mutagen}\n\nOne friendly unit (not undead or constructs): Speed +50%; drawback: Damage dealt -15%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"dmgCost": {
+								"type": "GENERAL_DAMAGE_PREMY",
+								"val": -15,
+								"duration": "N_TURNS",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Agility Mutagen}\n\nOne friendly unit (not undead or constructs): Speed +50%; drawback: Damage dealt -15%, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							},
+							"dmgCost": {
+								"type": "GENERAL_DAMAGE_PREMY",
+								"val": -15,
+								"duration": "N_TURNS",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Agility Mutagen}\n\nOne friendly unit (not undead or constructs): Speed +50%, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"spd": {
+								"type": "STACKS_SPEED",
+								"val": 50,
+								"duration": "N_TURNS",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelMutagenProtection": {
+		"type": "combat",
+		// Anti-Magic Mutagen
+		"name": "Anti-Magic Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenProtection_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenProtection_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenProtection_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenProtection_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Anti-Magic Mutagen}\n\nOne friendly unit (not undead or constructs): Spell damage taken -25%, 25% chance to resist spells; drawback: Damage taken from attacks +25%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"res": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 2
+							},
+							"mr": {
+								"type": "MAGIC_RESISTANCE",
+								"val": 25,
+								"duration": "N_TURNS",
+								"turns": 2
+							},
+							"phyCost": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": -25,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Anti-Magic Mutagen}\n\nOne friendly unit (not undead or constructs): Spell damage taken -25%, 25% chance to resist spells; drawback: Damage taken from attacks +25%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"res": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 2
+							},
+							"mr": {
+								"type": "MAGIC_RESISTANCE",
+								"val": 25,
+								"duration": "N_TURNS",
+								"turns": 2
+							},
+							"phyCost": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": -25,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Anti-Magic Mutagen}\n\nOne friendly unit (not undead or constructs): Spell damage taken -25%, 25% chance to resist spells; drawback: Damage taken from attacks +25%, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"res": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 3
+							},
+							"mr": {
+								"type": "MAGIC_RESISTANCE",
+								"val": 25,
+								"duration": "N_TURNS",
+								"turns": 3
+							},
+							"phyCost": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": -25,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Anti-Magic Mutagen}\n\nOne friendly unit (not undead or constructs): Spell damage taken -25%, 25% chance to resist spells, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"res": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 25,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 4
+							},
+							"mr": {
+								"type": "MAGIC_RESISTANCE",
+								"val": 25,
+								"duration": "N_TURNS",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelMutagenFury": {
+		"type": "combat",
+		// Fury Mutagen
+		"name": "Fury Mutagen",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"targetType": "CREATURE",
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.UNDEAD": "absolute",
+				"bonus.NON_LIVING": "absolute",
+				"bonus.MECHANICAL": "absolute",
+				"bonus.GARGOYLE": "absolute",
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelMutagenFury_book",
+			"iconScroll": "h75/xel/spells/h75XelMutagenFury_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelMutagenFury_bonus",
+			"iconEffect": "h75/xel/spells/h75XelMutagenFury_effect"
+		},
+		"animation": {
+			"affect": [
+				"C01SPE0"
+			]
+		},
+		"sounds": {
+			"cast": "BLOODLUS"
+		},
+		"levels": {
+			"none": {
+				"description": "{Fury Mutagen}\n\nOne friendly unit (not undead or constructs): Maximum damage +50%; drawback: Minimum damage -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"max": {
+								"type": "CREATURE_DAMAGE",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMax",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"minCost": {
+								"type": "CREATURE_DAMAGE",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMin",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"basic": {
+				"description": "{Fury Mutagen}\n\nOne friendly unit (not undead or constructs): Maximum damage +50%; drawback: Minimum damage -50%, for 2 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"max": {
+								"type": "CREATURE_DAMAGE",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMax",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							},
+							"minCost": {
+								"type": "CREATURE_DAMAGE",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMin",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 2
+							}
+						}
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Fury Mutagen}\n\nOne friendly unit (not undead or constructs): Maximum damage +50%; drawback: Minimum damage -50%, for 3 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"max": {
+								"type": "CREATURE_DAMAGE",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMax",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							},
+							"minCost": {
+								"type": "CREATURE_DAMAGE",
+								"val": -50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMin",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 3
+							}
+						}
+					}
+				}
+			},
+			"expert": {
+				"description": "{Fury Mutagen}\n\nOne friendly unit (not undead or constructs): Maximum damage +50%, for 4 rounds.",
+				"cost": 5,
+				"power": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"mutagen": {
+						"type": "core:timed",
+						"bonus": {
+							"max": {
+								"type": "CREATURE_DAMAGE",
+								"val": 50,
+								"duration": "N_TURNS",
+								"subtype": "creatureDamageMax",
+								"valueType": "PERCENT_TO_ALL",
+								"turns": 4
+							}
+						}
+					}
+				}
+			}
+		}
+	},
+	"h75XelPathology": {
+		"type": "combat",
+		// Pathology
+		"name": "Pathology",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {
+			"h75Xel": 40
+		},
+		"targetType": "CREATURE",
+		"flags": {
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"graphics": {
+			"iconBook": "h75/xel/spells/h75XelPathology_book",
+			"iconScroll": "h75/xel/spells/h75XelPathology_scroll",
+			"iconScenarioBonus": "h75/xel/spells/h75XelPathology_bonus",
+			"iconEffect": "h75/xel/spells/h75XelPathology_effect"
+		},
+		"animation": {
+			"affect": [
+				"h75/fx/h75Prey"
+			]
+		},
+		"sounds": {
+			"cast": "POISON"
+		},
+		"levels": {
+			"none": {
+				"description": "{Pathology}\n\nThe target enemy becomes {#C5FFA5|Prey} and is infected for Spell Power rounds: at the start of each round it takes Spell Power × 4 + 10 Earth damage.",
+				"cost": 12,
+				"power": 10,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"tick": {
+						"type": "core:timed",
+						"bonus": {
+							"tick": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "h75XelPlague",
+								"val": 0,
+								"hidden": true,
+								"addInfo": {
+									"kind": "plague"
+								},
+								"duration": "N_TURNS"
+							}
+						}
+					},
+					"plague": {
+						"type": "h75XelPathology",
+						"base": 10,
+						"perPower": 4,
+						"spread": false
+					}
+				}
+			},
+			"basic": {
+				"description": "{Pathology}\n\nThe target enemy becomes {#C5FFA5|Prey} and is infected for Spell Power rounds: at the start of each round it takes Spell Power × 4 + 10 Earth damage.",
+				"cost": 12,
+				"power": 10,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"tick": {
+						"type": "core:timed",
+						"bonus": {
+							"tick": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "h75XelPlague",
+								"val": 0,
+								"hidden": true,
+								"addInfo": {
+									"kind": "plague"
+								},
+								"duration": "N_TURNS"
+							}
+						}
+					},
+					"plague": {
+						"type": "h75XelPathology",
+						"base": 10,
+						"perPower": 4,
+						"spread": false
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Pathology}\n\nThe target enemy becomes {#C5FFA5|Prey} and is infected for Spell Power rounds: at the start of each round it takes Spell Power × 4 + 20 Earth damage.",
+				"cost": 10,
+				"power": 20,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"tick": {
+						"type": "core:timed",
+						"bonus": {
+							"tick": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "h75XelPlague",
+								"val": 0,
+								"hidden": true,
+								"addInfo": {
+									"kind": "plague"
+								},
+								"duration": "N_TURNS"
+							}
+						}
+					},
+					"plague": {
+						"type": "h75XelPathology",
+						"base": 20,
+						"perPower": 4,
+						"spread": false
+					}
+				}
+			},
+			"expert": {
+				"description": "{Pathology}\n\nThe target enemy becomes {#C5FFA5|Prey} and is infected for Spell Power rounds: at the start of each round it takes Spell Power × 4 + 30 Earth damage. At Expert, when the victim dies the pathogen spreads to one adjacent enemy (2 rounds).",
+				"cost": 10,
+				"power": 30,
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"tick": {
+						"type": "core:timed",
+						"bonus": {
+							"tick": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "h75XelPlague",
+								"val": 0,
+								"hidden": true,
+								"addInfo": {
+									"kind": "plague"
+								},
+								"duration": "N_TURNS"
+							}
+						}
+					},
+					"plague": {
+						"type": "h75XelPathology",
+						"base": 30,
+						"perPower": 4,
+						"spread": true
+					}
+				}
+			}
+		}
+	}
+}
