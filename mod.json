@@ -9,7 +9,7 @@
 			"config/translations/chinese.json"
 		]
 	},
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"author": "yche2990",
 	"contact": "https://github.com/yche2990/h75-xel",
 	"modType": "Town",
@@ -19,6 +19,15 @@
 	"changelog": {
 		"0.1.0": [
 			"First public release"
+		],
+		"0.1.1": [
+			"Adventure map towns redrawn: no more hard base plate; the town sits on an original-style earth mound with a short road and two player-coloured flags at the gate (a third flag on the capitol); the small town in the creature backgrounds of the town screen matches",
+			"Battle creatures now cast ground shadows",
+			"Ready-made outline images added for the remaining battle animations",
+			"Creeping Tracker and Xel Screamer scaled to 0.85x and centred, so these one-hex creatures no longer spill far into the next hex",
+			"Wormor: its siege shots use their own projectile and land on the wall correctly",
+			"Sound effects and town music re-exported (slightly shorter, same loudness)",
+			"Removed two unused capital guardian icons"
 		]
 	},
 	"factions": [

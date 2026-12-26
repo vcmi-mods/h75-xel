@@ -277,19 +277,9 @@
 			},
 			"timeBetweenFidgets": 1,
 			"missile": {
-				"frameAngles": [
-					90,
-					60,
-					45,
-					30,
-					0,
-					-30,
-					-45,
-					-60,
-					-90
-				],
+				"frameAngles": [ 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 90, 60, 45, 30, -30, -45, -60, -90 ],
 				"attackClimaxFrame": 7,
-				"projectile": "h75/projectiles/wormor.json",
+				"projectile": "h75/projectiles/wormor_siege.json",
 				"offset": {
 					"upperX": 48,
 					"upperY": -125,
