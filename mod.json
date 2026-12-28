@@ -1,10 +1,10 @@
 {
 	"language": "english",
 	"name": "Heroes 7.5: Xel",
-	"description": "The Xel town of Heroes VII 7.5 (v1.45): seven creature lines plus second groups (gargoyles, giant scorpions), the summoned Swamp Demon and the level 8 Xel Colossus summoned by the Nuclear Power Plant, 21 creature forms with the original 7.5 models; 54 buildings (13 unique to the Xel) and the original 7.5 town screen; two hero classes, Mutant Warrior and Mutant Prophet, with 24 heroes; the faction skills Mutagenesis (6 mutagens and the Gene Link ultimate) and Parasitism, and the faction spells Pathology and Summon Swamp Demons; the war machines Sealstone and Wormor, and the artifact Heart of Pa'Raktos; 9 adventure-map dwellings and the Meteor Crater.\n\nCredits: the creatures, heroes, buildings, town screen, effects, sounds and music come from Might & Magic Heroes VII (© Ubisoft) and the fan-made Heroes of Might and Magic 7.5 Ultimate Edition (v1.45) by its community team; they were rendered and converted for VCMI by the author, and some images (loading screen, a few buildings, icons and cursors) were made with AI (OpenArt). This is a non-commercial fan-made mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.",
+	"description": "The Xel town of **Heroes 7.5**: a parasite that fell to Ashan with a meteor and reshaped the creatures of the deep into its army.\n\n- **2 classes, 24 heroes**: Mutant Warrior and Mutant Prophet.\n- **Mutagenesis**: six mutagens and the Gene Link ultimate.\n- **Parasitism**: destroyed Prey grow into friendly Cocoons.\n- **Faction spells**: Pathology and Summon Swamp Demons.\n\n*Non-commercial fan mod, not affiliated with or endorsed by Ubisoft or the Heroes 7.5 team.*",
 	"chinese": {
 		"name": "英雄无敌7.5：秽巢",
-		"description": "英雄无敌7.5（1.45版）的秽巢城镇：7级兵种线加第二组（石像鬼、巨蝎）、召唤兵沼泽恶魔和核电站召来的8级秽巢巨像，共21种兵种形态，模型取自7.5原版；54座建筑（13座秽巢特有）、7.5原版城镇画面；变异战士、变异先知两个职业，24位英雄；种族技能变异术（6种变异剂、终极基因链接）和寄生，特色魔法病原感染、沼魔召唤；战争器械封印石、蠕魔，宝物帕拉克托斯之心；9座城外巢穴和陨石坑。\n\n素材来源：兵种、英雄、建筑、城镇画面、特效、音效和音乐取自《魔法门之英雄无敌7》（© Ubisoft）和社区同人作品《英雄无敌7.5终极版》（1.45版，7.5制作组）；由作者渲染转换到 VCMI，部分图片（载入画面、几座建筑、图标和光标）用 AI（OpenArt）绘制。本 mod 是非商业的同人作品，与 Ubisoft 和 7.5 制作组无关，也未获其认可。",
+		"description": "**英雄无敌7.5** 的秽巢城镇：随陨石坠入亚山的寄生体，把地底生物改造成自己的军队。\n\n- **2个职业、24位英雄**：变异战士、变异先知。\n- **变异术**：6种变异剂和终极技能基因链接。\n- **寄生**：被消灭的猎物长成友方的茧。\n- **特色魔法**：病原感染、沼魔召唤。\n\n*非商业同人作品，与 Ubisoft 和 7.5 制作组无关，也未获其认可。*",
 		"translations": [
 			"config/translations/chinese.json"
 		]

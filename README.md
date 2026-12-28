@@ -2,7 +2,9 @@
 
 **英雄无敌7.5：秽巢** — the Xel town of the fan-made *Heroes of Might and Magic 7.5* (v1.45) for [VCMI](https://vcmi.eu): a parasite that fell to Ashan with a meteor and reshaped the creatures of the deep into its army.
 
-![Loading screen](screenshots/01-xel-loading.png)
+![Town](screenshots/01-town.png)
+
+![Creatures and their upgrades](screenshots/03-creatures-high.png)
 
 ## Contents
 
