@@ -782,7 +782,7 @@
 			"specialty": {
 				"name": "Strategic Mobility",
 				"tooltip": "Bonus: Movement",
-				"description": "All your heroes get +300 movement points on land."
+				"description": "He gets +300 movement points on land."
 			}
 		},
 		"images": {
@@ -813,8 +813,7 @@
 				"move": {
 					"type": "MOVEMENT",
 					"subtype": "heroMovementLand",
-					"val": 300,
-					"propagator": "PLAYER"
+					"val": 300
 				}
 			}
 		}

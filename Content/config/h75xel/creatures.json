@@ -1482,7 +1482,7 @@
 					"ranged": true
 				},
 				"icon": "h75/abilities/h75XelToxicShot",
-				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Secret: Atk ≥10."
+				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Hero Attack ≥10:\n+3 Health, extra 50% shot at a prey after its turn."
 			},
 			"h75XelToxicShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1743,7 +1743,7 @@
 					"ranged": true
 				},
 				"icon": "h75/abilities/h75XelToxicShot",
-				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Secret: Atk ≥10."
+				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Hero Attack ≥10:\n+3 Health, extra 50% shot at a prey after its turn."
 			},
 			"h75XelToxicShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3400,7 +3400,7 @@
 				"subtype": "h75XelAbFury",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbFury",
-				"description": "{Warrior Fury}\nOnce per battle; see the cast panel"
+				"description": "{Warrior Fury}\nOnce per battle:\nheals 30%, then strikes twice for 3 rounds"
 			},
 			"casts_h75XelAbFury": {
 				"type": "CASTS",
@@ -3911,7 +3911,7 @@
 				"subtype": "h75XelAbSeizure",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSeizure",
-				"description": "{Epileptic Seizure}\nOnce per battle; see the cast panel"
+				"description": "{Epileptic Seizure}\nOnce per battle:\nhits all single-hex stacks but Xel, friend or foe"
 			},
 			"casts_h75XelAbSeizure": {
 				"type": "CASTS",
@@ -4205,7 +4205,7 @@
 				"subtype": "h75XelAbSeizure2",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSeizure2",
-				"description": "{Epileptic Seizure}\nOnce per battle; see the cast panel"
+				"description": "{Epileptic Seizure}\nOnce per battle:\nhits all single-hex stacks but Xel, friend or foe"
 			},
 			"casts_h75XelAbSeizure2": {
 				"type": "CASTS",
@@ -5058,7 +5058,7 @@
 				"subtype": "h75XelAbVoidShield",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbVoidShield",
-				"description": "{Shield of the Void}\nOnce per battle; see the cast panel"
+				"description": "{Shield of the Void}\nOnce per battle:\none ally: immune to hostile magic,\nMorale and Luck +2, 3 rounds"
 			},
 			"casts_h75XelAbVoidShield": {
 				"type": "CASTS",
