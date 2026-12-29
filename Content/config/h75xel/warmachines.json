@@ -251,7 +251,7 @@
 				"subtype": "h75XelAbSacrifice",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSacrifice",
-				"description": "{Astral Sacrifice}\nOnce per battle; see the cast panel"
+				"description": "{Astral Sacrifice}\nOnce per battle:\nsacrifices itself; all allies heal, can resurrect"
 			},
 			"casts_h75XelAbSacrifice": {
 				"type": "CASTS",
