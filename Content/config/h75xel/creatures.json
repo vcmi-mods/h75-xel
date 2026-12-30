@@ -183,7 +183,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelCreepingTrackerExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -202,7 +202,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75XelCreepingTrackerExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -273,7 +273,7 @@
 				"subtype": "h75XelRoar",
 				"val": 2,
 				"icon": "h75/abilities/h75XelRoar",
-				"description": "{Terrifying Roar}\nNo retaliation; hit living Morale -2, 3 rds"
+				"description": "{Terrifying Roar}\nEnemies cannot retaliate. Living targets lose 2 morale for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -412,7 +412,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelScreamerExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -431,7 +431,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75XelScreamerExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -497,7 +497,7 @@
 					"mana": 5
 				},
 				"icon": "h75/abilities/h75XelAncientMiasma",
-				"description": "{Ancient Miasma}\nLucky: adj. foes 1×count dmg; hero +5 mana"
+				"description": "{Ancient Miasma}\nLucky strikes deal 1 damage per creature nearby and restore 5 spell points."
 			}
 		},
 		"graphics": {
@@ -636,7 +636,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelMineSoldierExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -655,7 +655,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelMineSoldierExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -718,7 +718,7 @@
 					"mana": 5
 				},
 				"icon": "h75/abilities/h75XelAncientMiasma",
-				"description": "{Ancient Miasma}\nLucky: adj. foes 1×count dmg; hero +5 mana"
+				"description": "{Ancient Miasma}\nLucky strikes deal 1 damage per creature nearby and restore 5 spell points."
 			},
 			"h75XelDevour": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -728,7 +728,7 @@
 					"devour": true
 				},
 				"icon": "h75/abilities/h75XelDevouringMiasma",
-				"description": "{Devouring Miasma}\nMorale: adj. foes take, allies heal 1×count"
+				"description": "{Devouring Miasma}\nGood morale hurts adjacent enemies and heals adjacent allies, 1 hit point per creature."
 			}
 		},
 		"graphics": {
@@ -856,7 +856,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelMineSentinelExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -875,7 +875,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelMineSentinelExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -950,7 +950,7 @@
 					"dmg": 10
 				},
 				"icon": "h75/abilities/h75XelChem",
-				"description": "{Chemical Amplifications}\nSecret: hero Knowledge ≥10: +3 HP, +10% dmg."
+				"description": "{Chemical Amplifications}\nWith hero Knowledge 10 or more, gains +3 health and +10% damage."
 			}
 		},
 		"shots": 21,
@@ -1115,7 +1115,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelScavengerExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1134,7 +1134,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75XelScavengerExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -1205,7 +1205,7 @@
 					"dmg": 10
 				},
 				"icon": "h75/abilities/h75XelChem",
-				"description": "{Chemical Amplifications}\nSecret: hero Knowledge ≥10: +3 HP, +10% dmg."
+				"description": "{Chemical Amplifications}\nWith hero Knowledge 10 or more, gains +3 health and +10% damage."
 			},
 			"forceArrows": {
 				"type": "ENEMY_DEFENCE_REDUCTION",
@@ -1376,7 +1376,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelIronChewerExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1395,7 +1395,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75XelIronChewerExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -1414,7 +1414,7 @@
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
 					"stacking": "h75XelIronChewerExpNoDistancePenalty",
-					"description": "{Sharpshooter}\nNo damage loss at long range"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -1482,7 +1482,7 @@
 					"ranged": true
 				},
 				"icon": "h75/abilities/h75XelToxicShot",
-				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Hero Attack ≥10:\n+3 Health, extra 50% shot at a prey after its turn."
+				"description": "{Toxic Shot}\nShots have a 30% chance to mark Prey. Hero Attack 10: +3 health, extra 50% shot."
 			},
 			"h75XelToxicShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1659,7 +1659,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelToxicGargoyleExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1678,7 +1678,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75XelToxicGargoyleExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -1743,7 +1743,7 @@
 					"ranged": true
 				},
 				"icon": "h75/abilities/h75XelToxicShot",
-				"description": "{Toxic Shot}\nShots: 30% chance of Prey. Hero Attack ≥10:\n+3 Health, extra 50% shot at a prey after its turn."
+				"description": "{Toxic Shot}\nShots have a 30% chance to mark Prey. Hero Attack 10: +3 health, extra 50% shot."
 			},
 			"h75XelToxicShot": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -1926,7 +1926,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelContaminatedGargoyleExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -1945,7 +1945,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75XelContaminatedGargoyleExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [
 					0,
@@ -1964,7 +1964,7 @@
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
 					"stacking": "h75XelContaminatedGargoyleExpNoDistancePenalty",
-					"description": "{Sharpshooter}\nNo damage loss at long range"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2032,7 +2032,7 @@
 					"kind": "accuracy"
 				},
 				"icon": "h75/abilities/h75XelAccuracy",
-				"description": "{Tracker Accuracy}\nNo range penalty when shooting Prey."
+				"description": "{Tracker Accuracy}\nShots at Prey always deal full damage, regardless of distance."
 			},
 			"h75XelXenostorm": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2045,7 +2045,7 @@
 					"max": 3
 				},
 				"icon": "h75/abilities/h75XelXenostorm",
-				"description": "{Xenostorm}\n20% chance each round: foes take 3×count Air."
+				"description": "{Xenostorm}\nEach round has a 20% chance to deal 3 air damage per creature to all enemies."
 			},
 			"h75XelSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2055,7 +2055,7 @@
 					"kind": "support"
 				},
 				"icon": "h75/abilities/h75XelSupport",
-				"description": "{Military Support}\nAllied war machines deal +10% damage."
+				"description": "{Military Support}\nAllied war machines deal 10% extra damage."
 			}
 		},
 		"shots": 15,
@@ -2218,7 +2218,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelAethermancerExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2237,7 +2237,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelAethermancerExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2302,7 +2302,7 @@
 					"kind": "accuracy"
 				},
 				"icon": "h75/abilities/h75XelAccuracy",
-				"description": "{Tracker Accuracy}\nNo range penalty when shooting Prey."
+				"description": "{Tracker Accuracy}\nShots at Prey always deal full damage, regardless of distance."
 			},
 			"h75XelXenostorm": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2315,7 +2315,7 @@
 					"max": 3
 				},
 				"icon": "h75/abilities/h75XelXenostorm",
-				"description": "{Xenostorm}\n20% chance each round: foes take 3×count Air."
+				"description": "{Xenostorm}\nEach round has a 20% chance to deal 3 air damage per creature to all enemies."
 			},
 			"h75XelSupport": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2325,7 +2325,7 @@
 					"kind": "support"
 				},
 				"icon": "h75/abilities/h75XelSupport",
-				"description": "{Military Support}\nAllied war machines deal +10% damage."
+				"description": "{Military Support}\nAllied war machines deal 10% extra damage."
 			},
 			"h75XelAcid": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2336,7 +2336,7 @@
 					"chance": 20
 				},
 				"icon": "h75/abilities/h75XelAcid",
-				"description": "{Acid}\n20% chance on hit: Defense -3 for 2 rounds."
+				"description": "{Acid}\nHas a 20% chance to reduce the target's Defense by 3 for 2 rounds."
 			}
 		},
 		"shots": 15,
@@ -2499,7 +2499,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelAetherArchonExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -2518,7 +2518,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelAetherArchonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2537,7 +2537,7 @@
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
 					"stacking": "h75XelAetherArchonExpNoDistancePenalty",
-					"description": "{Sharpshooter}\nNo damage loss at long range"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -2606,7 +2606,7 @@
 					"kind": "walker"
 				},
 				"icon": "h75/abilities/h75XelWalker",
-				"description": "{Dimensional Walker}\nAfter moving: attack damage taken -50%."
+				"description": "{Dimensional Walker}\nAfter moving, reduces damage taken from attacks by 50% until the next round."
 			},
 			"h75XelVoidHeart": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2619,7 +2619,7 @@
 					"max": 8
 				},
 				"icon": "h75/abilities/h75XelVoidHeart",
-				"description": "{Heart of the Void}\nMelee foe hit this round: 50% +4-8×count dmg"
+				"description": "{Heart of the Void}\nEnemies already hit this round have a 50% chance to take 4-8 more per creature."
 			}
 		},
 		"graphics": {
@@ -2761,7 +2761,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelEmbalmedExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -2780,7 +2780,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelEmbalmedExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -2846,7 +2846,7 @@
 					"kind": "walker"
 				},
 				"icon": "h75/abilities/h75XelWalker",
-				"description": "{Dimensional Walker}\nAfter moving: attack damage taken -50%."
+				"description": "{Dimensional Walker}\nAfter moving, reduces damage taken from attacks by 50% until the next round."
 			},
 			"h75XelVoidHeart": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2859,7 +2859,7 @@
 					"max": 8
 				},
 				"icon": "h75/abilities/h75XelVoidHeart",
-				"description": "{Heart of the Void}\nMelee foe hit this round: 50% +4-8×count dmg"
+				"description": "{Heart of the Void}\nEnemies already hit this round have a 50% chance to take 4-8 more per creature."
 			},
 			"h75XelCloak": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -2869,7 +2869,7 @@
 					"kind": "cloak"
 				},
 				"icon": "h75/abilities/h75XelCloak",
-				"description": "{Absorption Cloak}\nStarts with a 150 damage shield, 3 rounds."
+				"description": "{Absorption Cloak}\nStarts battle with a shield that absorbs 150 damage for 3 rounds."
 			}
 		},
 		"graphics": {
@@ -3011,7 +3011,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelPharaonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3030,7 +3030,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelPharaonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3049,7 +3049,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75XelPharaonExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3122,7 +3122,7 @@
 					"spd": 1
 				},
 				"icon": "h75/abilities/h75XelEnrage",
-				"description": "{Enraged}\n30% if hit: +6 Atk/+3 dmg/+1 Spd, 3 rds, max 5."
+				"description": "{Enraged}\nWhen hurt, 30% chance of +6 Attack, +3 damage and +1 Speed, up to 5 times."
 			},
 			"h75XelPunish": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3135,7 +3135,7 @@
 					"max": 14
 				},
 				"icon": "h75/abilities/h75XelPunish",
-				"description": "{Punishment}\n30% chance on Prey: +9-14×count physical dmg."
+				"description": "{Punishment}\nHas a 30% chance to deal 9-14 extra damage per creature to Prey."
 			}
 		},
 		"graphics": {
@@ -3277,7 +3277,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelMutantBeetleExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3296,7 +3296,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelMutantBeetleExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -3366,7 +3366,7 @@
 					"spd": 1
 				},
 				"icon": "h75/abilities/h75XelEnrage",
-				"description": "{Enraged}\n30% if hit: +6 Atk/+3 dmg/+1 Spd, 3 rds, max 5."
+				"description": "{Enraged}\nWhen hurt, 30% chance of +6 Attack, +3 damage and +1 Speed, up to 5 times."
 			},
 			"h75XelPunish": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3379,7 +3379,7 @@
 					"max": 14
 				},
 				"icon": "h75/abilities/h75XelPunish",
-				"description": "{Punishment}\n30% chance on Prey: +9-14×count physical dmg."
+				"description": "{Punishment}\nHas a 30% chance to deal 9-14 extra damage per creature to Prey."
 			},
 			"h75XelPathogenSrc": {
 				"type": "H75_PATHOGEN_SRC_H75C",
@@ -3393,14 +3393,14 @@
 					"debuff": 3
 				},
 				"icon": "h75/abilities/h75XelPathogen",
-				"description": "{Pathogen Field}\nAdjacent Xel +7 Atk/Def; living foes -3."
+				"description": "{Pathogen Field}\nAdjacent Xel allies gain +7 Attack and Defense. Adjacent living enemies lose 3."
 			},
 			"cast_h75XelAbFury": {
 				"type": "SPELLCASTER",
 				"subtype": "h75XelAbFury",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbFury",
-				"description": "{Warrior Fury}\nOnce per battle:\nheals 30%, then strikes twice for 3 rounds"
+				"description": "{Warrior Fury}\nOnce per battle, heals 30% of its health and strikes twice for 3 rounds."
 			},
 			"casts_h75XelAbFury": {
 				"type": "CASTS",
@@ -3550,7 +3550,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelAlphaBeetleExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3569,7 +3569,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelAlphaBeetleExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -3588,7 +3588,7 @@
 				"bonus": {
 					"type": "MIND_IMMUNITY",
 					"stacking": "h75XelAlphaBeetleExpMindImmunity",
-					"description": "{Steadfast Mind}\nImmune to Mind spells"
+					"description": "{Steadfast Mind}\nThis unit cannot be targeted by spells that affect its mind."
 				},
 				"values": [
 					false,
@@ -3655,7 +3655,7 @@
 					"max": 6
 				},
 				"icon": "h75/abilities/h75XelBioplasma",
-				"description": "{Bioplasma}\nLucky: foes take 3-6×count Prime; cooldown 3"
+				"description": "{Bioplasma}\nLucky strikes deal 3-6 damage per creature to all enemies. Recharges for 3 rounds."
 			},
 			"h75XelPoisonSkin": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3665,13 +3665,13 @@
 					"kind": "poisonskin"
 				},
 				"icon": "h75/abilities/h75XelPoisonSkin",
-				"description": "{Poisoned Skin}\nMelee attackers take 10% of damage as Earth."
+				"description": "{Poisoned Skin}\nMelee attackers take 10% of the damage they deal as earth damage."
 			},
 			"regeneration": {
 				"type": "HP_REGENERATION",
 				"val": 20,
 				"icon": "h75/abilities/h75XelRegeneration",
-				"description": "{Regeneration}\nRegains 20 HP at round start."
+				"description": "{Regeneration}\nHeals 20 hit points every round."
 			},
 			"h75XelRegenFx": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -3818,7 +3818,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelSwampDemonExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -3837,7 +3837,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelSwampDemonExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -3904,14 +3904,14 @@
 					"kind": "attack"
 				},
 				"icon": "h75/abilities/h75XelTrackAttack",
-				"description": "{Tracker's Mark: Attack}\n+4 Attack against Prey."
+				"description": "{Tracker's Mark: Attack}\nIncreases Attack by 4 against Prey."
 			},
 			"cast_h75XelAbSeizure": {
 				"type": "SPELLCASTER",
 				"subtype": "h75XelAbSeizure",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSeizure",
-				"description": "{Epileptic Seizure}\nOnce per battle:\nhits all single-hex stacks but Xel, friend or foe"
+				"description": "{Epileptic Seizure}\nOnce per battle, damages all one-hex units on both sides except Xel."
 			},
 			"casts_h75XelAbSeizure": {
 				"type": "CASTS",
@@ -4059,7 +4059,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelMonstrosityExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -4078,7 +4078,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelMonstrosityExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4097,7 +4097,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelMonstrosityExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4116,7 +4116,7 @@
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
 					"stacking": "h75XelMonstrosityExpBlocksRetaliation",
-					"description": "{No Retaliation}\nEnemies cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4180,14 +4180,14 @@
 					"kind": "attack"
 				},
 				"icon": "h75/abilities/h75XelTrackAttack",
-				"description": "{Tracker's Mark: Attack}\n+4 Attack against Prey."
+				"description": "{Tracker's Mark: Attack}\nIncreases Attack by 4 against Prey."
 			},
 			"thickSkin": {
 				"type": "PRIMARY_SKILL",
 				"subtype": "defence",
 				"val": 7,
 				"icon": "h75/abilities/h75XelThickSkin",
-				"description": "{Thick Skin}\nDefense +7."
+				"description": "{Thick Skin}\nIncreases Defense by 7."
 			},
 			"h75XelPutrid": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4198,14 +4198,14 @@
 					"chance": 30
 				},
 				"icon": "h75/abilities/h75XelPutrid",
-				"description": "{Putrid Proliferation}\nWiped out: each Xel ally 30% chance of +10%."
+				"description": "{Putrid Proliferation}\nWhen this stack dies, each Xel ally has a 30% chance to grow by 10% for this battle."
 			},
 			"cast_h75XelAbSeizure2": {
 				"type": "SPELLCASTER",
 				"subtype": "h75XelAbSeizure2",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSeizure2",
-				"description": "{Epileptic Seizure}\nOnce per battle:\nhits all single-hex stacks but Xel, friend or foe"
+				"description": "{Epileptic Seizure}\nOnce per battle, damages all one-hex units on both sides except Xel."
 			},
 			"casts_h75XelAbSeizure2": {
 				"type": "CASTS",
@@ -4353,7 +4353,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelAbominationExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -4372,7 +4372,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelAbominationExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4391,7 +4391,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelAbominationExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4410,7 +4410,7 @@
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
 					"stacking": "h75XelAbominationExpBlocksRetaliation",
-					"description": "{No Retaliation}\nEnemies cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4472,7 +4472,7 @@
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 25,
 				"icon": "h75/abilities/h75XelBlades",
-				"description": "{Sharp Blades}\nAttacks ignore 25% of the target's Defense."
+				"description": "{Sharp Blades}\nWhen attacking, ignores 25% of the defender's Defense skill."
 			},
 			"h75XelMotivate": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4482,14 +4482,14 @@
 					"kind": "morale"
 				},
 				"icon": "h75/abilities/h75XelMotivate",
-				"description": "{Motivating Strike}\nHits on Prey: Morale +1 until next round ends"
+				"description": "{Motivating Strike}\nAttacking Prey increases morale by 1 until the end of the next round."
 			},
 			"shellResist": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
 				"icon": "h75/abilities/h75XelShell",
-				"description": "{Protective Shell}\nImmune to status debuffs; half spell damage."
+				"description": "{Protective Shell}\nImmune to negative status spells. Reduces damage from spells by half."
 			},
 			"xelH7MagicImmunity": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4633,7 +4633,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelScorpionGiantExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4652,7 +4652,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelScorpionGiantExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -4671,7 +4671,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelScorpionGiantExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -4690,7 +4690,7 @@
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
 					"stacking": "h75XelScorpionGiantExpBlocksRetaliation",
-					"description": "{No Retaliation}\nEnemies cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4749,7 +4749,7 @@
 				"type": "ENEMY_DEFENCE_REDUCTION",
 				"val": 25,
 				"icon": "h75/abilities/h75XelBlades",
-				"description": "{Sharp Blades}\nAttacks ignore 25% of the target's Defense."
+				"description": "{Sharp Blades}\nWhen attacking, ignores 25% of the defender's Defense skill."
 			},
 			"h75XelMotivate": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4759,14 +4759,14 @@
 					"kind": "morale"
 				},
 				"icon": "h75/abilities/h75XelMotivate",
-				"description": "{Motivating Strike}\nHits on Prey: Morale +1 until next round ends"
+				"description": "{Motivating Strike}\nAttacking Prey increases morale by 1 until the end of the next round."
 			},
 			"shellResist": {
 				"type": "SPELL_DAMAGE_REDUCTION",
 				"subtype": "any",
 				"val": 50,
 				"icon": "h75/abilities/h75XelShell",
-				"description": "{Protective Shell}\nImmune to status debuffs; half spell damage."
+				"description": "{Protective Shell}\nImmune to negative status spells. Reduces damage from spells by half."
 			},
 			"xelH7MagicImmunity": {
 				"type": "BATTLE_EVENT_TRIGGER",
@@ -4787,7 +4787,7 @@
 					"per": 3.6
 				},
 				"icon": "h75/abilities/h75XelProliferation",
-				"description": "{Proliferation}\nSpawns 3.6×count Cocoons; burst in 3 rounds"
+				"description": "{Proliferation}\nSpawns 3.6 cocoons per creature when battle starts. They burst after 3 rounds."
 			}
 		},
 		"graphics": {
@@ -4921,7 +4921,7 @@
 				"bonus": {
 					"type": "ADDITIONAL_RETALIATION",
 					"stacking": "h75XelScorpionExpAdditionalRetaliation",
-					"description": "{Nimbleness}\nExtra retaliation each round"
+					"description": "{Nimbleness}\nGrants extra retaliations each round."
 				},
 				"values": [
 					0,
@@ -4940,7 +4940,7 @@
 				"bonus": {
 					"type": "CHARGE_IMMUNITY",
 					"stacking": "h75XelScorpionExpChargeImmunity",
-					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage"
+					"description": "{Steady Ranks}\nEnemy charges deal no bonus damage."
 				},
 				"values": [
 					false,
@@ -4959,7 +4959,7 @@
 				"bonus": {
 					"type": "BLOCKS_RETALIATION",
 					"stacking": "h75XelScorpionExpBlocksRetaliation",
-					"description": "{No Retaliation}\nEnemies cannot retaliate"
+					"description": "{No Retaliation}\nEnemies cannot retaliate."
 				},
 				"values": [
 					false,
@@ -4978,7 +4978,7 @@
 				"bonus": {
 					"type": "MAGIC_RESISTANCE",
 					"stacking": "h75XelScorpionExpMagicResistance",
-					"description": "{Magic Resistance}\nChance to resist enemy spells"
+					"description": "{Magic Resistance}\nHas a chance to resist a hostile spell."
 				},
 				"values": [
 					0,
@@ -5047,7 +5047,7 @@
 			},
 			"nonLiving": {
 				"type": "NON_LIVING",
-				"description": "{Construct}\nImmune to poison, blind, mind and morale."
+				"description": "{Construct}\nImmune to poison, blindness, mind spells and morale."
 			},
 			"mindImmunity": {
 				"type": "MIND_IMMUNITY",
@@ -5058,7 +5058,7 @@
 				"subtype": "h75XelAbVoidShield",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbVoidShield",
-				"description": "{Shield of the Void}\nOnce per battle:\none ally: immune to hostile magic,\nMorale and Luck +2, 3 rounds"
+				"description": "{Shield of the Void}\nOnce per battle, an ally ignores enemy spells and gains +2 morale and luck."
 			},
 			"casts_h75XelAbVoidShield": {
 				"type": "CASTS",
@@ -5164,7 +5164,7 @@
 				"bonus": {
 					"type": "SHOTS",
 					"stacking": "h75XelColossusExpShots",
-					"description": "{Ammunition}\nMore shots"
+					"description": "{Ammunition}\nHas more shots."
 				},
 				"values": [0, 1, 1, 2, 2, 3, 3, 4, 4, 4]
 			},
@@ -5172,7 +5172,7 @@
 				"bonus": {
 					"type": "NO_WALL_PENALTY",
 					"stacking": "h75XelColossusExpNoWallPenalty",
-					"description": "{Siege Shooter}\nNo damage loss when shooting over walls"
+					"description": "{Siege Shooter}\nRanged attacks deal full damage to units behind walls."
 				},
 				"values": [
 					false,
@@ -5191,7 +5191,7 @@
 				"bonus": {
 					"type": "NO_DISTANCE_PENALTY",
 					"stacking": "h75XelColossusExpNoDistancePenalty",
-					"description": "{Sharpshooter}\nNo damage loss at long range"
+					"description": "{Sharpshooter}\nRanged attacks always deal full damage, regardless of distance."
 				},
 				"values": [
 					false,
@@ -5251,7 +5251,7 @@
 					"rounds": 3
 				},
 				"icon": "h75/abilities/h75XelUnstable",
-				"description": "{Unstable}\nAfter 3 rounds bursts: adjacent 5×count Earth"
+				"description": "{Unstable}\nBursts after 3 rounds, dealing 5 earth damage per creature to adjacent units."
 			},
 			"notActive": {
 				"type": "NOT_ACTIVE",

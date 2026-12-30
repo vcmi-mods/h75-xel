@@ -65,7 +65,7 @@
 					"charge": 2
 				},
 				"icon": "h75/abilities/h75XelSealstone",
-				"description": "{Mark of Doom / Overload}\nShots debuff; on round 3 debuffs all enemies"
+				"description": "{Mark of Doom / Overload}\nShots cast a random negative spell. Affects all enemies in the third round."
 			}
 		},
 		"graphics": {
@@ -251,7 +251,7 @@
 				"subtype": "h75XelAbSacrifice",
 				"val": 0,
 				"icon": "h75/abilities/h75XelAbSacrifice",
-				"description": "{Astral Sacrifice}\nOnce per battle:\nsacrifices itself; all allies heal, can resurrect"
+				"description": "{Astral Sacrifice}\nOnce per battle, sacrifices itself to heal all allies and raise their dead."
 			},
 			"casts_h75XelAbSacrifice": {
 				"type": "CASTS",
