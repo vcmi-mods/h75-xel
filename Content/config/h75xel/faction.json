@@ -319,34 +319,106 @@
 			"moatAbility": "castleMoat",
 			"hallSlots": [
 				[
-					["villageHall", "tavern", "blacksmith", "marketplace", "townHall", "resourceSilo", "cityHall", "special4", "extraTownHall", "extraCityHall", "capitol", "horde2Upgr5"],
-					["fort", "mageGuild1", "citadel", "mageGuild2", "mageGuild3", "castle", "special1", "horde2Upgr4", "mageGuild4", "mageGuild5"],
-					["extraCapitol"],
-					["horde1Upgr2"]
+					[
+						"villageHall",
+						"tavern",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle",
+						"horde1Upgr"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"marketplace",
+						"resourceSilo",
+						"extraCapitol"
+					]
 				],
 				[
-					["horde1"],
-					["horde2"],
-					["special2"],
-					["special3"]
+					[
+						"horde1"
+					],
+					[
+						"horde2"
+					],
+					[
+						"horde1Upgr5"
+					],
+					[
+						"horde2Upgr2"
+					]
 				],
 				[
-					["horde1Upgr5"],
-					["horde2Upgr2"],
-					["dwellingLvl1", "dwellingUpLvl1"],
-					["dwellingLvl2", "dwellingUpLvl2"]
+					[
+						"special2"
+					],
+					[
+						"special3"
+					],
+					[
+						"blacksmith",
+						"special1",
+						"horde1Upgr2"
+					],
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"special4",
+						"extraTownHall",
+						"extraCityHall"
+					]
 				],
 				[
-					["dwellingLvl3", "dwellingUpLvl3", "horde1Upgr3"],
-					["dwellingUp2Lvl3", "dwellingUp3Lvl3", "horde1Upgr4"],
-					["dwellingLvl4", "dwellingUpLvl4"],
-					["dwellingLvl5", "dwellingUpLvl5"]
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3",
+						"horde1Upgr3"
+					],
+					[
+						"dwellingUp2Lvl3",
+						"dwellingUp3Lvl3",
+						"horde1Upgr4"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4",
+						"horde2Upgr4"
+					]
 				],
 				[
-					["dwellingLvl6", "dwellingUpLvl6", "horde2Upgr3"],
-					["dwellingLvl7", "dwellingUpLvl7"],
-					["dwellingUp2Lvl7", "dwellingUp3Lvl7"],
-					["horde1Upgr"]
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"horde2Upgr5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"horde2Upgr3"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7"
+					],
+					[
+						"dwellingUp2Lvl7",
+						"dwellingUp3Lvl7"
+					]
 				]
 			],
 			"buildings": {
