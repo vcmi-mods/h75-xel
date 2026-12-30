@@ -9,7 +9,7 @@
 			"specialty": {
 				"name": "Embalmed",
 				"tooltip": "Creature Bonus: Embalmed",
-				"description": "Increases the Attack and Defense skills of Embalmed and their upgrades by 20% for every 5 levels attained. Speed +1."
+				"description": "Increases the Speed of Embalmed and their upgrades by 1, and their Attack and Defense skills by 20% for every 5 levels attained."
 			}
 		},
 		"images": {
@@ -122,7 +122,7 @@
 			"specialty": {
 				"name": "Scavengers",
 				"tooltip": "Creature Bonus: Scavengers",
-				"description": "Increases the Attack and Defense skills of Scavengers and their upgrades by 20% for every 3 levels attained. Speed +1."
+				"description": "Increases the Speed of Scavengers and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained."
 			}
 		},
 		"images": {
@@ -223,7 +223,7 @@
 			"specialty": {
 				"name": "Xel Monstrosities",
 				"tooltip": "Creature Bonus: Xel Monstrosities",
-				"description": "Increases the Attack and Defense skills of Xel Monstrosities and their upgrades by 20% for every 7 levels attained. Speed +1."
+				"description": "Increases the Speed of Xel Monstrosities and their upgrades by 1, and their Attack and Defense skills by 20% for every 7 levels attained."
 			}
 		},
 		"images": {
@@ -335,7 +335,7 @@
 			"specialty": {
 				"name": "+1 Mercury",
 				"tooltip": "Mercury Bonus: +1 per day",
-				"description": "Gives the kingdom an extra 1 mercury per day."
+				"description": "Adds 1 mercury to the kingdom each day."
 			}
 		},
 		"images": {
@@ -563,7 +563,7 @@
 			"specialty": {
 				"name": "Swamp Demons",
 				"tooltip": "Creature Bonus: Swamp Demons",
-				"description": "Increases the Attack and Defense skills of Swamp Demons by 20% for every 6 levels attained. Speed +1. Knows Summon Swamp Demons from the start."
+				"description": "Increases the Speed of Swamp Demons by 1, and their Attack and Defense skills by 20% for every 6 levels attained. Knows Summon Swamp Demons from the start."
 			}
 		},
 		"images": {
@@ -686,7 +686,7 @@
 			"specialty": {
 				"name": "Xel Giant Scorpions",
 				"tooltip": "Creature Bonus: Xel Giant Scorpions",
-				"description": "Increases the Attack and Defense skills of Xel Giant Scorpions and their upgrades by 20% for every 7 levels attained. Speed +1."
+				"description": "Increases the Speed of Xel Giant Scorpions and their upgrades by 1, and their Attack and Defense skills by 20% for every 7 levels attained."
 			}
 		},
 		"images": {
@@ -731,7 +731,7 @@
 			"specialty": {
 				"name": "+350 Gold",
 				"tooltip": "Gold Bonus: +350 per day",
-				"description": "Gives the kingdom an extra 350 gold per day."
+				"description": "Adds 350 gold to the kingdom each day."
 			}
 		},
 		"images": {
@@ -873,7 +873,7 @@
 			"specialty": {
 				"name": "Mine Soldiers",
 				"tooltip": "Creature Bonus: Mine Soldiers",
-				"description": "Increases the Attack and Defense skills of Mine Soldiers and their upgrades by 20% for every 2 levels attained. Speed +1."
+				"description": "Increases the Speed of Mine Soldiers and their upgrades by 1, and their Attack and Defense skills by 20% for every 2 levels attained."
 			}
 		},
 		"images": {
@@ -918,7 +918,7 @@
 			"specialty": {
 				"name": "Aethermancers",
 				"tooltip": "Creature Bonus: Aethermancers",
-				"description": "Increases the Attack and Defense skills of Aethermancers and their upgrades by 20% for every 4 levels attained. Speed +1."
+				"description": "Increases the Speed of Aethermancers and their upgrades by 1, and their Attack and Defense skills by 20% for every 4 levels attained."
 			}
 		},
 		"images": {
@@ -963,7 +963,7 @@
 			"specialty": {
 				"name": "Toxic Gargoyles",
 				"tooltip": "Creature Bonus: Toxic Gargoyles",
-				"description": "Increases the Attack and Defense skills of Toxic Gargoyles and their upgrades by 20% for every 3 levels attained. Speed +1."
+				"description": "Increases the Speed of Toxic Gargoyles and their upgrades by 1, and their Attack and Defense skills by 20% for every 3 levels attained."
 			}
 		},
 		"images": {
@@ -1008,7 +1008,7 @@
 			"specialty": {
 				"name": "Mutant Beetles",
 				"tooltip": "Creature Bonus: Mutant Beetles",
-				"description": "Increases the Attack and Defense skills of Mutant Beetles and their upgrades by 20% for every 6 levels attained. Speed +1."
+				"description": "Increases the Speed of Mutant Beetles and their upgrades by 1, and their Attack and Defense skills by 20% for every 6 levels attained."
 			}
 		},
 		"images": {
@@ -1053,7 +1053,7 @@
 			"specialty": {
 				"name": "Creeping Trackers",
 				"tooltip": "Creature Bonus: Creeping Trackers",
-				"description": "Increases the Attack and Defense skills of Creeping Trackers and their upgrades by 10% for every level. Speed +1."
+				"description": "Increases the Speed of Creeping Trackers and their upgrades by 1, and their Attack and Defense skills by 10% for every level attained."
 			}
 		},
 		"images": {

@@ -73,28 +73,28 @@
 		"graphics": {
 			"icon": "h75/abilities/h75XelPrey"
 		},
-		"description": "{Prey}\n${val} rounds left; Xel elites get bonuses."
+		"description": "{Prey}\nMarked for ${val} rounds. Xel elites and champions are stronger against this unit."
 	},
 	"H75_ROAR_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelRoar"
 		},
-		"description": "{Terrified}\nMorale -2, ${val} rounds left."
+		"description": "{Terrified}\nReduces morale by 2 for ${val} rounds."
 	},
 	"H75_SECRET_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelSecret"
 		},
-		"description": "{Secret Ability}\nHero meets the requirement: ability active."
+		"description": "{Secret Ability}\nThe hero meets the requirement. This ability is active."
 	},
 	"H75_WALKER_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelWalker"
 		},
-		"description": "{Dimensional Walker}\nMoved this round: attack damage taken -${val}%."
+		"description": "{Dimensional Walker}\nMoved this round. Reduces damage taken from attacks by ${val}%."
 	},
 	"H75_CLOAK_H75C": {
 		"creatureNature": false,
@@ -108,7 +108,7 @@
 		"graphics": {
 			"icon": "h75/abilities/h75XelAcid"
 		},
-		"description": "{Acid}\nDefense -3, ${val} rounds left."
+		"description": "{Acid}\nReduces Defense by 3 for ${val} rounds."
 	},
 	"H75_EXHAUSTED_H75C": {
 		"creatureNature": false,
@@ -122,35 +122,35 @@
 		"graphics": {
 			"icon": "h75/abilities/h75XelUnstable"
 		},
-		"description": "{Self-destruct}\n${val} rounds left; hurts adjacent non-Xel."
+		"description": "{Self-destruct}\nExplodes in ${val} rounds, hurting adjacent units except Xel."
 	},
 	"H75_ENRAGE_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelEnrage"
 		},
-		"description": "{Enraged}\n${val} stacks: each +6 Attack, +3 dmg, +1 Speed."
+		"description": "{Enraged}\nHas ${val} stacks, each granting +6 Attack, +3 damage and +1 Speed."
 	},
 	"H75_PATHOGEN_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelPathogen"
 		},
-		"description": "{Pathogen Field}\nAttack and Defense +${val}."
+		"description": "{Pathogen Field}\nIncreases Attack and Defense by ${val}."
 	},
 	"H75_PATHOGEN_BAD_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelPathogen"
 		},
-		"description": "{Pathogen Field}\nAttack and Defense -${val}."
+		"description": "{Pathogen Field}\nReduces Attack and Defense by ${val}."
 	},
 	"H75_SEIZURE_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelSeizure"
 		},
-		"description": "{Seizure}\nDefense and Speed -${val}%."
+		"description": "{Seizure}\nReduces Defense and Speed by ${val}%."
 	},
 	"H75_PARASITE_H75C": {
 		"creatureNature": false,
@@ -187,27 +187,27 @@
 		"graphics": {
 			"icon": "h75/abilities/h75XelTotem"
 		},
-		"description": "{Protection Ritual}\nDefense +${val}."
+		"description": "{Protection Ritual}\nIncreases Defense by ${val}."
 	},
 	"H75_SURVIVOR_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelSurvivor"
 		},
-		"description": "{Survivalist}\nHealth +${val}%."
+		"description": "{Survivalist}\nIncreases health by ${val}%."
 	},
 	"H75_KETTLE_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelPoxKettle"
 		},
-		"description": "{Pox Kettle}\nAttack and Defense -${val}."
+		"description": "{Pox Kettle}\nReduces Attack and Defense by ${val}."
 	},
 	"H75_SUPPORT_H75C": {
 		"creatureNature": false,
 		"graphics": {
 			"icon": "h75/abilities/h75XelSupport"
 		},
-		"description": "{Military Support}\nDamage +${val}%."
+		"description": "{Military Support}\nIncreases damage by ${val}%."
 	}
 }

@@ -87,7 +87,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen} on friendly units for 2 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"description": "{Basic Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen} on friendly units for 2 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: increases the hero's Knowledge by 1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the hero's Spell Power by 2.\n {#D7D7D7|Parasitism}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelMutagenesis_basic_32",
 				"medium": "h75/xel/skills/h75XelMutagenesis_basic_44",
@@ -116,7 +116,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen} on friendly units for 3 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"description": "{Advanced Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen} on friendly units for 3 rounds. Each mutagen has a drawback.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: increases the hero's Knowledge by 1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the hero's Spell Power by 2.\n {#D7D7D7|Parasitism}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelMutagenesis_advanced_32",
 				"medium": "h75/xel/skills/h75XelMutagenesis_advanced_44",
@@ -157,7 +157,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen}, {#C5FFA5|Fury Mutagen} on friendly units for 4 rounds. The drawbacks no longer apply.\n{#C5FFA5|Gene Link}: from hero level 20, every mutagen also affects one adjacent Xel stack.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: hero Knowledge +1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: hero Spell Power +2.\n {#D7D7D7|Parasitism}: parasitism ratio +5% more.",
+			"description": "{Expert Mutagenesis}\n\nThe hero can cast {#C5FFA5|Power Mutagen}, {#C5FFA5|Robustness Mutagen}, {#C5FFA5|Vigilance Mutagen}, {#C5FFA5|Agility Mutagen}, {#C5FFA5|Anti-Magic Mutagen}, {#C5FFA5|Fury Mutagen} on friendly units for 4 rounds. The drawbacks no longer apply.\n{#C5FFA5|Gene Link}: from hero level 20, every mutagen also affects one adjacent Xel stack.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Earth Magic}: increases the hero's Knowledge by 1.\n {#D7D7D7|Wisdom}: the hero regains 2 more spell points per day.\n {#002366|Xel Colossus}: Xel Colossi get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the hero's Spell Power by 2.\n {#D7D7D7|Parasitism}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelMutagenesis_expert_32",
 				"medium": "h75/xel/skills/h75XelMutagenesis_expert_44",
@@ -309,7 +309,7 @@
 			}
 		},
 		"basic": {
-			"description": "{Basic Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 5% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"description": "{Basic Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 5% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: increases the parasitism ratio by 5%.\n {#D7D7D7|Earth Magic}: increases the hero's Spell Power by 1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelParasitism_basic_32",
 				"medium": "h75/xel/skills/h75XelParasitism_basic_44",
@@ -334,7 +334,7 @@
 			}
 		},
 		"advanced": {
-			"description": "{Advanced Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 10% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"description": "{Advanced Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 10% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: increases the parasitism ratio by 5%.\n {#D7D7D7|Earth Magic}: increases the hero's Spell Power by 1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelParasitism_advanced_32",
 				"medium": "h75/xel/skills/h75XelParasitism_advanced_44",
@@ -359,7 +359,7 @@
 			}
 		},
 		"expert": {
-			"description": "{Expert Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 15% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds. These Cocoons also explode if killed early.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: parasitism ratio +5% more.\n {#D7D7D7|Earth Magic}: hero Spell Power +1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: parasitism ratio +5% more.",
+			"description": "{Expert Parasitism}\n\nWhen an enemy stack marked as Prey is destroyed, a friendly {#002366|Cocoon} stack grows in its place, sized at 15% of that stack's total Health (as of the last action; 10 Health per Cocoon). It explodes after 3 rounds. These Cocoons also explode if killed early.\n\n {#F800F8|Combo effects} \n {#D7D7D7|Mutagenesis}: increases the parasitism ratio by 5%.\n {#D7D7D7|Earth Magic}: increases the hero's Spell Power by 1.\n {#002366|Xel Scorpion}: Xel Scorpions get +2 Attack and Defense.\n {#FFE4B9|Heart of Pa'Raktos}: increases the parasitism ratio by 5%.",
 			"images": {
 				"small": "h75/xel/skills/h75XelParasitism_expert_32",
 				"medium": "h75/xel/skills/h75XelParasitism_expert_44",
